@@ -1,0 +1,648 @@
+{
+ "version": "v1-practice",
+ "walkthrough": "practice.md",
+ "questions_version": "d-q2",
+ "steps": {
+  "S01": {
+   "line": 1,
+   "page": "P0",
+   "tool": "sign_in",
+   "label": "Sign in",
+   "source": "line 1",
+   "id": "S01",
+   "text": "Sign in."
+  },
+  "S02": {
+   "line": 1,
+   "page": "P1",
+   "tool": "enter_code",
+   "label": "One-time code",
+   "source": "line 1",
+   "id": "S02",
+   "text": "Enter the one-time code."
+  },
+  "S03": {
+   "line": 2,
+   "page": "P2",
+   "element": "p2-new",
+   "label": "New authorization",
+   "tool": "click",
+   "when": "what the page shows",
+   "id": "S03",
+   "text": "On Home, click \u00abNew authorization\u00bb.",
+   "source": "line 2"
+  },
+  "S04": {
+   "line": 3,
+   "page": "P3",
+   "element": "p3-member-id",
+   "label": "Member ID",
+   "tool": "fill",
+   "source": "case field member_id",
+   "id": "S04",
+   "text": "On Member search, fill \u00abMember ID\u00bb with the case's member id."
+  },
+  "S05": {
+   "line": 3,
+   "page": "P3",
+   "element": "p3-last-name",
+   "label": "Last name",
+   "tool": "fill",
+   "source": "case field patient_name",
+   "id": "S05",
+   "text": "On Member search, fill \u00abLast name\u00bb with the case's patient name."
+  },
+  "S06": {
+   "line": 3,
+   "page": "P3",
+   "element": "p3-dob",
+   "label": "Date of birth",
+   "tool": "fill",
+   "source": "case field date_of_birth",
+   "id": "S06",
+   "text": "On Member search, fill \u00abDate of birth\u00bb with the case's date of birth."
+  },
+  "S07": {
+   "line": 5,
+   "page": "P4",
+   "element": "p4-start",
+   "label": "Start a request",
+   "tool": "click",
+   "id": "S07",
+   "text": "On Member summary, click \u00abStart a request\u00bb.",
+   "source": "line 5"
+  },
+  "S08": {
+   "line": 6,
+   "page": "P5",
+   "element": "p5-category",
+   "label": "Service category",
+   "tool": "fill",
+   "source": "a fixed choice the line itself names",
+   "fixed": "Physical therapy",
+   "id": "S08",
+   "text": "On Request details, fill \u00abService category\u00bb with \u00abPhysical therapy\u00bb."
+  },
+  "S09": {
+   "line": 6,
+   "page": "P5",
+   "element": "p5-type",
+   "label": "Request type",
+   "tool": "fill",
+   "source": "a fixed choice the line itself names",
+   "fixed": "New request",
+   "id": "S09",
+   "text": "On Request details, fill \u00abRequest type\u00bb with \u00abNew request\u00bb."
+  },
+  "S10": {
+   "line": 6,
+   "page": "P5",
+   "element": "p5-urgency",
+   "label": "Urgency",
+   "tool": "fill",
+   "source": "a fixed choice the line itself names",
+   "fixed": "Standard",
+   "id": "S10",
+   "text": "On Request details, fill \u00abUrgency\u00bb with \u00abStandard\u00bb."
+  },
+  "S11": {
+   "line": 6,
+   "page": "P5",
+   "element": "p5-place",
+   "label": "Place of service",
+   "tool": "fill",
+   "source": "a fixed choice the line itself names",
+   "fixed": "Office",
+   "id": "S11",
+   "text": "On Request details, fill \u00abPlace of service\u00bb with \u00abOffice\u00bb."
+  },
+  "S12": {
+   "line": 7,
+   "page": "P6",
+   "element": "p6-ordering-npi",
+   "label": "Ordering provider NPI",
+   "tool": "fill",
+   "source": "case field ordering_npi",
+   "id": "S12",
+   "text": "On Providers, fill \u00abOrdering provider NPI\u00bb with the case's ordering npi."
+  },
+  "S13": {
+   "line": 7,
+   "page": "P6",
+   "element": "p6-ordering-lookup",
+   "label": "Look up",
+   "tool": "click",
+   "id": "S13",
+   "text": "On Providers, click \u00abLook up\u00bb.",
+   "source": "line 7"
+  },
+  "S14": {
+   "line": 7,
+   "page": "P6",
+   "element": "p6-rendering-lookup",
+   "label": "Look up",
+   "tool": "click",
+   "id": "S14",
+   "text": "On Providers, click \u00abLook up\u00bb.",
+   "source": "line 7"
+  },
+  "S15": {
+   "line": 8,
+   "page": "P6",
+   "element": "p6-ordering-lookup",
+   "label": "Look up",
+   "tool": "click",
+   "id": "S15",
+   "text": "On Providers, click \u00abLook up\u00bb.",
+   "source": "line 8"
+  },
+  "S16": {
+   "line": 8,
+   "page": "P6",
+   "element": "p6-rendering-npi",
+   "label": "Rendering provider NPI",
+   "tool": "fill",
+   "source": "case field rendering_npi",
+   "id": "S16",
+   "text": "On Providers, fill \u00abRendering provider NPI\u00bb with the case's rendering npi."
+  },
+  "S17": {
+   "line": 8,
+   "page": "P6",
+   "element": "p6-rendering-lookup",
+   "label": "Look up",
+   "tool": "click",
+   "id": "S17",
+   "text": "On Providers, click \u00abLook up\u00bb.",
+   "source": "line 8"
+  },
+  "S18": {
+   "line": 9,
+   "page": "P6",
+   "element": "p6-contact-phone",
+   "label": "Contact phone",
+   "tool": "fill",
+   "source": "case field contact_phone",
+   "id": "S18",
+   "text": "On Providers, fill \u00abContact phone\u00bb with the case's contact phone."
+  },
+  "S19": {
+   "line": 10,
+   "page": "P7",
+   "element": "p7-primary",
+   "label": "Primary diagnosis code",
+   "tool": "fill",
+   "source": "worked out from the referral",
+   "when": "what the referral says",
+   "id": "S19",
+   "text": "On Diagnosis, fill \u00abPrimary diagnosis code\u00bb with worked out from the referral. Only when it depends on what the referral says."
+  },
+  "S20": {
+   "line": 10,
+   "page": "P7",
+   "element": "p7-add-primary",
+   "label": "Add",
+   "tool": "click",
+   "when": "what the referral says",
+   "id": "S20",
+   "text": "On Diagnosis, click \u00abAdd\u00bb.",
+   "source": "line 10"
+  },
+  "S21": {
+   "line": 10,
+   "page": "P7",
+   "element": "p7-add-other",
+   "label": "Add",
+   "tool": "click",
+   "when": "what the referral says",
+   "id": "S21",
+   "text": "On Diagnosis, click \u00abAdd\u00bb.",
+   "source": "line 10"
+  },
+  "S22": {
+   "line": 11,
+   "page": "P8",
+   "element": "p8-service",
+   "label": "Service code",
+   "tool": "fill",
+   "source": "a fixed choice the line itself names",
+   "fixed": "PT-EVAL",
+   "id": "S22",
+   "text": "On Services, fill \u00abService code\u00bb with \u00abPT-EVAL\u00bb."
+  },
+  "S23": {
+   "line": 12,
+   "page": "P8",
+   "element": "p8-add",
+   "label": "Add service line",
+   "tool": "click",
+   "id": "S23",
+   "text": "On Services, click \u00abAdd service line\u00bb.",
+   "source": "line 12"
+  },
+  "S24": {
+   "line": 12,
+   "page": "P8",
+   "element": "p8-next",
+   "label": "Next",
+   "tool": "click",
+   "id": "S24",
+   "text": "On Services, click \u00abNext\u00bb.",
+   "source": "line 12"
+  },
+  "S25": {
+   "line": 13,
+   "page": "P9",
+   "element": "p9-referral-date",
+   "label": "Date the referral was signed",
+   "tool": "fill",
+   "source": "worked out from the referral",
+   "id": "S25",
+   "text": "On Questions, fill \u00abDate the referral was signed\u00bb with worked out from the referral."
+  },
+  "S26": {
+   "line": 14,
+   "page": "P10",
+   "element": "p10-file",
+   "label": "File to upload (by upload)",
+   "tool": "upload",
+   "id": "S26",
+   "text": "On Documents, upload the documents.",
+   "source": "line 14"
+  },
+  "S27": {
+   "line": 16,
+   "page": "P11",
+   "element": "p11-submit",
+   "label": "Submit request",
+   "tool": "click",
+   "id": "S27",
+   "text": "On Review, click \u00abSubmit request\u00bb.",
+   "source": "line 16"
+  }
+ },
+ "stop_rules": {
+  "R1": {
+   "id": "R1",
+   "line": 19,
+   "category": "reviewed_elsewhere",
+   "text": "Stop and ask for help when line 19 applies: Watch for: if the member summary has a banner saying therapy requests go to a different reviewer, stop and do not submit here. Ask the manager.",
+   "source": "line 19"
+  }
+ },
+ "open_questions": [
+  {
+   "line": 3,
+   "kind": "element unclear",
+   "text": "Line 3: unclear whether it means \u00abSearch\u00bb."
+  },
+  {
+   "line": 4,
+   "kind": "page unclear",
+   "text": "Line 4: unclear whether it acts on Member search."
+  },
+  {
+   "line": 4,
+   "kind": "page unclear",
+   "text": "Line 4: unclear whether it acts on Member summary."
+  },
+  {
+   "line": 4,
+   "kind": "page not settled",
+   "text": "Line 4: which page it means did not settle."
+  },
+  {
+   "line": 5,
+   "kind": "page unclear",
+   "text": "Line 5: unclear whether it acts on Request details."
+  },
+  {
+   "line": 6,
+   "kind": "page unclear",
+   "text": "Line 6: unclear whether it acts on Member summary."
+  },
+  {
+   "line": 8,
+   "kind": "page unclear",
+   "text": "Line 8: unclear whether it acts on Request details."
+  },
+  {
+   "line": 8,
+   "kind": "element unclear",
+   "text": "Line 8: unclear whether it means \u00abOrdering provider NPI\u00bb."
+  },
+  {
+   "line": 8,
+   "kind": "value source unclear",
+   "text": "Line 8: where the value for \u00abSame as ordering provider\u00bb comes from did not settle."
+  },
+  {
+   "line": 9,
+   "kind": "page unclear",
+   "text": "Line 9: unclear whether it acts on Request details."
+  },
+  {
+   "line": 9,
+   "kind": "choice unclear",
+   "text": "Line 9: which option for \u00abRendering location\u00bb did not settle."
+  },
+  {
+   "line": 9,
+   "kind": "value source unclear",
+   "text": "Line 9: where the value for \u00abContact name\u00bb comes from did not settle."
+  },
+  {
+   "line": 10,
+   "kind": "element unclear",
+   "text": "Line 10: unclear whether it means \u00abOther diagnosis code\u00bb."
+  },
+  {
+   "line": 11,
+   "kind": "value source unclear",
+   "text": "Line 11: where the value for \u00abStart date\u00bb comes from did not settle."
+  },
+  {
+   "line": 11,
+   "kind": "value source unclear",
+   "text": "Line 11: where the value for \u00abEnd date\u00bb comes from did not settle."
+  },
+  {
+   "line": 11,
+   "kind": "value source unclear",
+   "text": "Line 11: where the value for \u00abVisits requested\u00bb comes from did not settle."
+  },
+  {
+   "line": 12,
+   "kind": "element unclear",
+   "text": "Line 12: unclear whether it means \u00abService code\u00bb."
+  },
+  {
+   "line": 12,
+   "kind": "element unclear",
+   "text": "Line 12: unclear whether it means \u00abStart date\u00bb."
+  },
+  {
+   "line": 12,
+   "kind": "element unclear",
+   "text": "Line 12: unclear whether it means \u00abEnd date\u00bb."
+  },
+  {
+   "line": 13,
+   "kind": "value source unclear",
+   "text": "Line 13: where the value for \u00abDate of the initial evaluation\u00bb comes from did not settle."
+  },
+  {
+   "line": 13,
+   "kind": "value source unclear",
+   "text": "Line 13: where the value for \u00abDoes the plan of care include a home program?\u00bb comes from did not settle."
+  },
+  {
+   "line": 13,
+   "kind": "element unclear",
+   "text": "Line 13: unclear whether it means \u00abHome program start date\u00bb."
+  },
+  {
+   "line": 14,
+   "kind": "value source unclear",
+   "text": "Line 14: where the value for \u00abDocument type (by upload)\u00bb comes from did not settle."
+  },
+  {
+   "line": 15,
+   "kind": "element unclear",
+   "text": "Line 15: unclear whether it means \u00abFile to upload (by upload)\u00bb."
+  },
+  {
+   "line": 15,
+   "kind": "names something not on the page list",
+   "text": "Line 15 asks for something the page list does not show on Documents."
+  },
+  {
+   "line": 16,
+   "kind": "element unclear",
+   "text": "Line 16: unclear whether it means \u00abEdit Request details\u00bb."
+  },
+  {
+   "line": 16,
+   "kind": "element unclear",
+   "text": "Line 16: unclear whether it means \u00abEdit Providers\u00bb."
+  },
+  {
+   "line": 16,
+   "kind": "element unclear",
+   "text": "Line 16: unclear whether it means \u00abEdit Diagnosis\u00bb."
+  },
+  {
+   "line": 16,
+   "kind": "element unclear",
+   "text": "Line 16: unclear whether it means \u00abEdit Services\u00bb."
+  },
+  {
+   "line": 16,
+   "kind": "element unclear",
+   "text": "Line 16: unclear whether it means \u00abEdit Questions\u00bb."
+  },
+  {
+   "line": 16,
+   "kind": "element unclear",
+   "text": "Line 16: unclear whether it means \u00abEdit Documents\u00bb."
+  },
+  {
+   "line": 16,
+   "kind": "value source unclear",
+   "text": "Line 16: where the value for \u00abI confirm this request is accurate and complete.\u00bb comes from did not settle."
+  },
+  {
+   "line": 17,
+   "kind": "unclear whether it acts",
+   "text": "Line 17: unclear whether it asks for an action."
+  },
+  {
+   "line": 18,
+   "kind": "unclear whether it acts",
+   "text": "Line 18: unclear whether it asks for an action."
+  }
+ ],
+ "tools": {
+  "allowed": [
+   "ask_for_help",
+   "click",
+   "enter_code",
+   "fill",
+   "sign_in",
+   "upload"
+  ],
+  "not_allowed": [
+   "go_to_url",
+   "type_text",
+   "query_documents"
+  ]
+ },
+ "model": null,
+ "reads": [
+  {
+   "line": 1,
+   "stage": 1,
+   "fingerprint": "2b6263fff1f07aef"
+  },
+  {
+   "line": 2,
+   "stage": 1,
+   "fingerprint": "bd20a9082220e468"
+  },
+  {
+   "line": 2,
+   "stage": 2,
+   "fingerprint": "cb376dab59dbeda3"
+  },
+  {
+   "line": 3,
+   "stage": 1,
+   "fingerprint": "f52cff50b05b9001"
+  },
+  {
+   "line": 3,
+   "stage": 2,
+   "fingerprint": "e95a60de9d75e084"
+  },
+  {
+   "line": 4,
+   "stage": 1,
+   "fingerprint": "708f1d02a36867c5"
+  },
+  {
+   "line": 5,
+   "stage": 1,
+   "fingerprint": "e8a279bb1cee8e5e"
+  },
+  {
+   "line": 5,
+   "stage": 2,
+   "fingerprint": "1cb8dc811a72e734"
+  },
+  {
+   "line": 6,
+   "stage": 1,
+   "fingerprint": "a55bd27a06be58fa"
+  },
+  {
+   "line": 6,
+   "stage": 2,
+   "fingerprint": "ed76099764e01345"
+  },
+  {
+   "line": 7,
+   "stage": 1,
+   "fingerprint": "d32d6934396ca5bd"
+  },
+  {
+   "line": 7,
+   "stage": 2,
+   "fingerprint": "1d70b5c909daf935"
+  },
+  {
+   "line": 8,
+   "stage": 1,
+   "fingerprint": "ffefaa6dc9d5b101"
+  },
+  {
+   "line": 8,
+   "stage": 2,
+   "fingerprint": "949694daf741aa60"
+  },
+  {
+   "line": 9,
+   "stage": 1,
+   "fingerprint": "84223eab083ba570"
+  },
+  {
+   "line": 9,
+   "stage": 2,
+   "fingerprint": "a6fdf338481da70f"
+  },
+  {
+   "line": 10,
+   "stage": 1,
+   "fingerprint": "33d9fb36088525a6"
+  },
+  {
+   "line": 10,
+   "stage": 2,
+   "fingerprint": "f554c82258dd563e"
+  },
+  {
+   "line": 11,
+   "stage": 1,
+   "fingerprint": "3d5e3ef4f79bc2cf"
+  },
+  {
+   "line": 11,
+   "stage": 2,
+   "fingerprint": "708f9f6dd5229574"
+  },
+  {
+   "line": 12,
+   "stage": 1,
+   "fingerprint": "d9044c4c3948c480"
+  },
+  {
+   "line": 12,
+   "stage": 2,
+   "fingerprint": "f008d04c39988439"
+  },
+  {
+   "line": 13,
+   "stage": 1,
+   "fingerprint": "edf3e573074282e4"
+  },
+  {
+   "line": 13,
+   "stage": 2,
+   "fingerprint": "700dcfa42bf638ae"
+  },
+  {
+   "line": 14,
+   "stage": 1,
+   "fingerprint": "9a12b37f23c9e3f4"
+  },
+  {
+   "line": 14,
+   "stage": 2,
+   "fingerprint": "fa13f0fac2ac606c"
+  },
+  {
+   "line": 15,
+   "stage": 1,
+   "fingerprint": "8b56e8460854bfb2"
+  },
+  {
+   "line": 15,
+   "stage": 2,
+   "fingerprint": "3b90a979c3c03fa2"
+  },
+  {
+   "line": 16,
+   "stage": 1,
+   "fingerprint": "bed49abc00094f67"
+  },
+  {
+   "line": 16,
+   "stage": 2,
+   "fingerprint": "7469dd574e857315"
+  },
+  {
+   "line": 17,
+   "stage": 1,
+   "fingerprint": "803d8025fbd23119"
+  },
+  {
+   "line": 18,
+   "stage": 1,
+   "fingerprint": "76526b89e91d0e0f"
+  },
+  {
+   "line": 19,
+   "stage": 1,
+   "fingerprint": "f645d6e377a88741"
+  }
+ ]
+}

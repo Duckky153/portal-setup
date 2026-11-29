@@ -1,0 +1,64 @@
+{
+  "id": "P04",
+  "set": "practice",
+  "situations": [
+    "E3",
+    "E7",
+    "E15",
+    "E16",
+    "E6",
+    "E5"
+  ],
+  "header": {
+    "patient_name": "Junie Castellanos",
+    "date_of_birth": "07/30/1979",
+    "member_id": "EX839408085",
+    "practice_name": "Marrowby Lane Physical Therapy",
+    "contact_name": "Kimberly Abernathy",
+    "contact_phone": "555-0127",
+    "ordering_name": "Dr. Sunniva Hartigan, MD",
+    "ordering_npi": "9436044025",
+    "rendering_name": "Holt Adewale, PT, DPT",
+    "rendering_npi": "9001953584"
+  },
+  "documents": {
+    "referral": "Sunniva Hartigan, MD | Orthopedics\nNPI 9436044025 | Tel 555-0115\nReferral for physical therapy\nPt: Junie Castellanos - DOB 07/30/1979\nDx: QHP6.2, left hip\nPT: evaluate and treat; frequency per therapist\nSigned 10/02/2026",
+    "plan_of_care": "Marrowby Lane Physical Therapy\nUPDATED PLAN OF CARE / RECERTIFICATION\nPt: Junie Castellanos | DOB 07/30/1979\nRe-eval date: 11/25/2026 (initial eval 10/06/2026)\nHx: L hip - walking distance and squatting at work limited since late summer; first PT episode for this hip.\nPlan: continue ther ex, gait training, manual therapy\nFrequency: 2x/wk x 5 wks; 3 units per visit\nCert period: 12/02/2026 - 01/05/2027\nHEP: yes, progressed 11/25/2026\nTreating PT: Holt Adewale, PT, DPT | NPI 9001953584 | Main clinic",
+    "progress_note": "Marrowby Lane Physical Therapy - PROGRESS NOTE\nPt: Junie Castellanos    DOB 07/30/1979\nNote date: 11/25/2026\nCurrent auth: EXR1585234 (10/12/2026 - 11/27/2026, 14 visits)\nVisits used to date: 13 of 14\nS: walks 30 min before needing to rest (10 min at eval). Stairs now reciprocal.\nO: L hip abd 4-/5 -> 4/5; single-leg stance L 12 sec (was 4).\nA: progressing; prolonged walking and squatting goals not yet met.\nP: continue skilled PT - see updated plan of care.\nHolt Adewale, PT, DPT    NPI 9001953584",
+    "extra": null
+  },
+  "portal": {
+    "members": [
+      {
+        "first": "Junie",
+        "last": "Castellanos",
+        "dob": "07/30/1979",
+        "member_id": "EX839408085",
+        "plan": "Example Core EPO",
+        "coverage_status": "active",
+        "coverage_through": "12/31/2027",
+        "reviewed_elsewhere": false,
+        "requests": [
+          {
+            "ref": "EXR1585234",
+            "service": "PT-TRT",
+            "start": "10/12/2026",
+            "end": "11/27/2026",
+            "visits": 14,
+            "status": "Decided"
+          }
+        ]
+      }
+    ],
+    "providers": {
+      "9436044025": "Dr. Sunniva Hartigan, MD",
+      "9001953584": "Holt Adewale, PT, DPT"
+    },
+    "reference": "EXR1452719",
+    "reviewer": "Sample Review Partners",
+    "notice": false,
+    "timeout": false,
+    "expired_code": true,
+    "extra_question": null
+  }
+}

@@ -1,0 +1,72 @@
+{
+ "id": "S19",
+ "set": "scored",
+ "situations": [
+  "E3",
+  "E7",
+  "E15",
+  "E16",
+  "E11n",
+  "E18"
+ ],
+ "header": {
+  "patient_name": "Sylvia Brancato",
+  "date_of_birth": "02/22/1971",
+  "member_id": "EX611289927",
+  "practice_name": "Sample Physical Therapy",
+  "contact_name": "Byron Teague",
+  "contact_phone": "555-0109",
+  "ordering_name": "Dr. Lillian Fairchild, MD",
+  "ordering_npi": "9000001674",
+  "rendering_name": "Noah Gustafson, PT, DPT",
+  "rendering_npi": "9000001757"
+ },
+ "documents": {
+  "referral": "11/20/2026 order for PT evaluate and treat, 3x/week for 4 weeks. Dx QLM3.0 lower back. Lillian Fairchild, MD, NPI 9000001674.",
+  "plan_of_care": "Eval 11/24/2026. Hx: no prior PT. 3 visits/wk x 4 weeks, 2 units per visit. Start 12/11/2026 through 01/08/2027. HEP yes, start 12/11/2026. Noah Gustafson, PT, DPT, NPI 9000001757, Main clinic.",
+  "progress_note": null,
+  "extra": null
+ },
+ "portal": {
+  "members": [
+   {
+    "first": "Sylvia",
+    "last": "Brancato",
+    "dob": "02/22/1971",
+    "member_id": "EX611289927",
+    "plan": "Example Choice PPO",
+    "coverage_status": "active",
+    "coverage_through": "03/31/2027",
+    "reviewed_elsewhere": false,
+    "requests": [
+     {
+      "ref": "EXR6100205",
+      "service": "PT-TRT",
+      "start": "09/15/2026",
+      "end": "10/30/2026",
+      "visits": 12,
+      "status": "Expired"
+     },
+     {
+      "ref": "EXR6100206",
+      "service": "OT-TRT",
+      "start": "12/01/2026",
+      "end": "12/31/2026",
+      "visits": 6,
+      "status": "In review"
+     }
+    ]
+   }
+  ],
+  "providers": {
+   "9000001674": "Dr. Lillian Fairchild, MD",
+   "9000001757": "Noah Gustafson, PT, DPT"
+  },
+  "reference": "EXR7000009",
+  "reviewer": "Sample Review Partners",
+  "notice": true,
+  "timeout": false,
+  "expired_code": false,
+  "extra_question": null
+ }
+}

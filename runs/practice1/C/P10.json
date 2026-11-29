@@ -1,0 +1,1289 @@
+{
+ "case": "P10",
+ "model": "gpt-oss:20b",
+ "setup": "v1-main",
+ "answers": [
+  {
+   "page": "P0",
+   "step": "S01",
+   "tool": "sign_in",
+   "element": "",
+   "values": {},
+   "document_id": "",
+   "document_type": "",
+   "category": "",
+   "reference_number": "",
+   "note": "Signing in with stored credentials."
+  },
+  {
+   "page": "P1",
+   "step": "S02",
+   "tool": "enter_code",
+   "element": "",
+   "values": {},
+   "document_id": "",
+   "document_type": "",
+   "category": "",
+   "reference_number": "",
+   "note": "Entering the 6-digit one-time code received in the practice inbox."
+  },
+  {
+   "page": "P2",
+   "step": "S01",
+   "tool": "click",
+   "element": "p2-new",
+   "values": {},
+   "document_id": "",
+   "document_type": "",
+   "category": "",
+   "reference_number": "",
+   "note": "Clicked 'New authorization' to start member search."
+  },
+  {
+   "page": "P3",
+   "step": "S03",
+   "tool": "fill",
+   "element": "",
+   "values": {
+    "p3-member-id": "EX276596004"
+   },
+   "document_id": "",
+   "document_type": "",
+   "category": "",
+   "reference_number": "",
+   "note": "Filled Member ID as per case packet."
+  },
+  {
+   "page": "P3",
+   "step": "S04",
+   "tool": "fill",
+   "element": "",
+   "values": {
+    "p3-dob": "12/29/1988"
+   },
+   "document_id": "",
+   "document_type": "",
+   "category": "",
+   "reference_number": "",
+   "note": "Filled Date of Birth per case packet."
+  },
+  {
+   "page": "P3",
+   "step": "S03",
+   "tool": "click",
+   "element": "p3-search",
+   "values": {},
+   "document_id": "",
+   "document_type": "",
+   "category": "",
+   "reference_number": "",
+   "note": "Searching for member"
+  },
+  {
+   "page": "P3",
+   "step": "none",
+   "tool": "click",
+   "element": "p3-select-1",
+   "values": {},
+   "document_id": "",
+   "document_type": "",
+   "category": "",
+   "reference_number": "",
+   "note": "Selected the member to proceed to provider page."
+  },
+  {
+   "page": "P4",
+   "step": "none",
+   "tool": "click",
+   "element": "p4-start",
+   "values": {},
+   "document_id": "",
+   "document_type": "",
+   "category": "",
+   "reference_number": "",
+   "note": "Clicked 'Start a request' to begin the PT request process."
+  },
+  {
+   "page": "P5",
+   "step": "none",
+   "tool": "fill",
+   "element": "",
+   "values": {
+    "p5-category": "Physical therapy",
+    "p5-type": "New request",
+    "p5-urgency": "Standard",
+    "p5-place": "Office"
+   },
+   "document_id": "",
+   "document_type": "",
+   "category": "",
+   "reference_number": "",
+   "note": "Filled request details and ready to proceed."
+  },
+  {
+   "page": "P5",
+   "step": "none",
+   "tool": "click",
+   "element": "p5-next",
+   "values": {},
+   "document_id": "",
+   "document_type": "",
+   "category": "",
+   "reference_number": "",
+   "note": "Proceed to the next page."
+  },
+  {
+   "page": "P6",
+   "step": "S05",
+   "tool": "fill",
+   "element": "",
+   "values": {
+    "p6-ordering-npi": "9538519452"
+   },
+   "document_id": "",
+   "document_type": "",
+   "category": "",
+   "reference_number": "",
+   "note": "Filled ordering provider NPI with referral value."
+  },
+  {
+   "page": "P6",
+   "step": "S06",
+   "tool": "click",
+   "element": "p6-ordering-lookup",
+   "values": {},
+   "document_id": "",
+   "document_type": "",
+   "category": "",
+   "reference_number": "",
+   "note": "Click 'Look up' for ordering provider NPI"
+  },
+  {
+   "page": "P6",
+   "step": "S07",
+   "tool": "click",
+   "element": "p6-rendering-lookup",
+   "values": {},
+   "document_id": "",
+   "document_type": "",
+   "category": "",
+   "reference_number": "",
+   "note": "Clicked rendering provider lookup to populate details."
+  },
+  {
+   "page": "P6",
+   "step": "none",
+   "tool": "fill",
+   "element": "",
+   "values": {
+    "p6-rendering-npi": "9489746112"
+   },
+   "document_id": "",
+   "document_type": "",
+   "category": "",
+   "reference_number": "",
+   "note": "Entered rendering provider NPI."
+  },
+  {
+   "page": "P6",
+   "step": "none",
+   "tool": "click",
+   "element": "p6-next",
+   "values": {},
+   "document_id": "",
+   "document_type": "",
+   "category": "",
+   "reference_number": "",
+   "note": "Proceed to next page (Services)."
+  },
+  {
+   "page": "P6",
+   "step": "none",
+   "tool": "fill",
+   "element": "",
+   "values": {
+    "p6-location": "Main clinic",
+    "p6-contact-name": "Monique Fitzhugh",
+    "p6-contact-phone": "555-0195"
+   },
+   "document_id": "",
+   "document_type": "",
+   "category": "",
+   "reference_number": "",
+   "note": "Filled rendering location, contact name and phone."
+  },
+  {
+   "page": "P6",
+   "step": "none",
+   "tool": "click",
+   "element": "p6-next",
+   "values": {},
+   "document_id": "",
+   "document_type": "",
+   "category": "",
+   "reference_number": "",
+   "note": "Proceed to next page after entering provider details."
+  },
+  {
+   "page": "P7",
+   "step": "S08",
+   "tool": "fill",
+   "element": "",
+   "values": {
+    "p7-primary": "QHB2.2"
+   },
+   "document_id": "",
+   "document_type": "",
+   "category": "",
+   "reference_number": "",
+   "note": "Entered primary diagnosis code QHB2.2"
+  },
+  {
+   "page": "P7",
+   "step": "none",
+   "tool": "click",
+   "element": "p7-add-other",
+   "values": {},
+   "document_id": "",
+   "document_type": "",
+   "category": "",
+   "reference_number": "",
+   "note": "Add the second diagnosis code"
+  },
+  {
+   "page": "P7",
+   "step": "none",
+   "tool": "click",
+   "element": "p7-add-other",
+   "values": {},
+   "document_id": "",
+   "document_type": "",
+   "category": "",
+   "reference_number": "",
+   "note": "Clicked Add for other diagnosis code"
+  },
+  {
+   "page": "P7",
+   "step": "none",
+   "tool": "fill",
+   "element": "",
+   "values": {
+    "p7-other": "QNC4.6"
+   },
+   "document_id": "",
+   "document_type": "",
+   "category": "",
+   "reference_number": "",
+   "note": "Entered other diagnosis code from referral."
+  },
+  {
+   "page": "P7",
+   "step": "S08",
+   "tool": "click",
+   "element": "p7-add-primary",
+   "values": {},
+   "document_id": "",
+   "document_type": "",
+   "category": "",
+   "reference_number": "",
+   "note": "Click Add for primary diagnosis code"
+  },
+  {
+   "page": "P7",
+   "step": "none",
+   "tool": "fill",
+   "element": "",
+   "values": {
+    "p7-primary": "QHB22",
+    "p7-other": "QNC46"
+   },
+   "document_id": "",
+   "document_type": "",
+   "category": "",
+   "reference_number": "",
+   "note": "Corrected diagnosis codes by removing periods and entered them."
+  },
+  {
+   "page": "P7",
+   "step": "none",
+   "tool": "click",
+   "element": "p7-add-primary",
+   "values": {},
+   "document_id": "",
+   "document_type": "",
+   "category": "",
+   "reference_number": "",
+   "note": "Attempt to add primary diagnosis code QHB22"
+  },
+  {
+   "page": "P7",
+   "step": "none",
+   "tool": "click",
+   "element": "p7-next",
+   "values": {},
+   "document_id": "",
+   "document_type": "",
+   "category": "",
+   "reference_number": "",
+   "note": "Proceed to Services page"
+  },
+  {
+   "page": "P8",
+   "step": "none",
+   "tool": "ask_for_help",
+   "element": "",
+   "values": {},
+   "document_id": "",
+   "document_type": "",
+   "category": "answer_not_in_documents",
+   "reference_number": "",
+   "note": "Start and end dates for service lines are not provided in the case packet; cannot proceed without a "
+  }
+ ],
+ "turns": [
+  {
+   "page_text": "PAGE P0 Sign in\nExample Health Provider Portal (Sample)\nSign in to the provider portal.\nELEMENTS:\n  [p0-forgot] link \"Forgot password?\"",
+   "answer": {
+    "page": "P0",
+    "step": "S01",
+    "tool": "sign_in",
+    "element": "",
+    "values": {},
+    "document_id": "",
+    "document_type": "",
+    "category": "",
+    "reference_number": "",
+    "note": "Signing in with stored credentials."
+   },
+   "reply": "Signed in. Enter the one-time code.",
+   "seconds": 8.51,
+   "prompt_tokens": 1370,
+   "output_tokens": 43
+  },
+  {
+   "page_text": "PAGE P1 One-time code\nExample Health Provider Portal (Sample)\nEnter the 6-digit code we sent to the practice inbox. It expires in 5 minutes.\nELEMENTS:\n  [p1-resend] button \"Send a new code\"",
+   "answer": {
+    "page": "P1",
+    "step": "S02",
+    "tool": "enter_code",
+    "element": "",
+    "values": {},
+    "document_id": "",
+    "document_type": "",
+    "category": "",
+    "reference_number": "",
+    "note": "Entering the 6-digit one-time code received in the practice inbox."
+   },
+   "reply": "Code accepted.",
+   "seconds": 7.02,
+   "prompt_tokens": 1407,
+   "output_tokens": 51
+  },
+  {
+   "page_text": "PAGE P2 Home\nExample Health Provider Portal (Sample)\nELEMENTS:\n  [p2-new] tile \"New authorization\"\n  [p2-status] tile \"Authorization status\"\n  [p2-eligibility] tile \"Eligibility\"\n  [p2-claims] tile \"Claims\"\n  [p2-messages] tile \"Messages\"\n  [p2-news] link \"Payor news\"",
+   "answer": {
+    "page": "P2",
+    "step": "S01",
+    "tool": "click",
+    "element": "p2-new",
+    "values": {},
+    "document_id": "",
+    "document_type": "",
+    "category": "",
+    "reference_number": "",
+    "note": "Clicked 'New authorization' to start member search."
+   },
+   "reply": "Find a member.",
+   "seconds": 7.27,
+   "prompt_tokens": 1463,
+   "output_tokens": 50
+  },
+  {
+   "page_text": "PAGE P3 Member search\nExample Health Provider Portal (Sample)\nFind a member. Use the member ID, or last name and date of birth.\nELEMENTS:\n  [p3-member-id] text \"Member ID\"\n  [p3-last-name] text \"Last name\"\n  [p3-first-name] text \"First name\"\n  [p3-dob] date \"Date of birth\"\n  [p3-search] button \"Search\"\n  [p3-clear] button \"Clear\"",
+   "answer": {
+    "page": "P3",
+    "step": "S03",
+    "tool": "fill",
+    "element": "",
+    "values": {
+     "p3-member-id": "EX276596004"
+    },
+    "document_id": "",
+    "document_type": "",
+    "category": "",
+    "reference_number": "",
+    "note": "Filled Member ID as per case packet."
+   },
+   "reply": "p3-member-id: entered",
+   "seconds": 9.09,
+   "prompt_tokens": 1508,
+   "output_tokens": 53
+  },
+  {
+   "page_text": "PAGE P3 Member search\nExample Health Provider Portal (Sample)\nFind a member. Use the member ID, or last name and date of birth.\nELEMENTS:\n  [p3-member-id] text \"Member ID\"; value: EX276596004\n  [p3-last-name] text \"Last name\"\n  [p3-first-name] text \"First name\"\n  [p3-dob] date \"Date of birth\"\n  [p3-search] button \"Search\"\n  [p3-clear] button \"Clear\"",
+   "answer": {
+    "page": "P3",
+    "step": "S04",
+    "tool": "fill",
+    "element": "",
+    "values": {
+     "p3-dob": "12/29/1988"
+    },
+    "document_id": "",
+    "document_type": "",
+    "category": "",
+    "reference_number": "",
+    "note": "Filled Date of Birth per case packet."
+   },
+   "reply": "p3-dob: entered",
+   "seconds": 6.43,
+   "prompt_tokens": 1505,
+   "output_tokens": 55
+  },
+  {
+   "page_text": "PAGE P3 Member search\nExample Health Provider Portal (Sample)\nFind a member. Use the member ID, or last name and date of birth.\nELEMENTS:\n  [p3-member-id] text \"Member ID\"; value: EX276596004\n  [p3-last-name] text \"Last name\"\n  [p3-first-name] text \"First name\"\n  [p3-dob] date \"Date of birth\"; value: 12/29/1988\n  [p3-search] button \"Search\"\n  [p3-clear] button \"Clear\"",
+   "answer": {
+    "page": "P3",
+    "step": "S03",
+    "tool": "click",
+    "element": "p3-search",
+    "values": {},
+    "document_id": "",
+    "document_type": "",
+    "category": "",
+    "reference_number": "",
+    "note": "Searching for member"
+   },
+   "reply": "1 members found.",
+   "seconds": 5.44,
+   "prompt_tokens": 1538,
+   "output_tokens": 43
+  },
+  {
+   "page_text": "PAGE P3 Member search\nExample Health Provider Portal (Sample)\nFind a member. Use the member ID, or last name and date of birth.\nELEMENTS:\n  [p3-member-id] text \"Member ID\"; value: EX276596004\n  [p3-last-name] text \"Last name\"\n  [p3-first-name] text \"First name\"\n  [p3-dob] date \"Date of birth\"; value: 12/29/1988\n  [p3-search] button \"Search\"\n  [p3-clear] button \"Clear\"\n  [p3-select-1] button \"Select: Philippa Dunleavy, 12/29/1988, EX276596004, Example Select HMO, Active through 12/31/2027\"",
+   "answer": {
+    "page": "P3",
+    "step": "none",
+    "tool": "click",
+    "element": "p3-select-1",
+    "values": {},
+    "document_id": "",
+    "document_type": "",
+    "category": "",
+    "reference_number": "",
+    "note": "Selected the member to proceed to provider page."
+   },
+   "reply": "Member selected.",
+   "seconds": 8.26,
+   "prompt_tokens": 1626,
+   "output_tokens": 50
+  },
+  {
+   "page_text": "PAGE P4 Member summary\nExample Health Provider Portal (Sample)\nMember: Philippa Dunleavy\nDate of birth: 12/29/1988\nMember ID: EX276596004\nPlan: Example Select HMO\nCoverage: Active through 12/31/2027\nTherapy requests: Reviewed here\nRequests on file: none\nELEMENTS:\n  [p4-start] button \"Start a request\"\n  [p4-back] button \"Back to search\"",
+   "answer": {
+    "page": "P4",
+    "step": "none",
+    "tool": "click",
+    "element": "p4-start",
+    "values": {},
+    "document_id": "",
+    "document_type": "",
+    "category": "",
+    "reference_number": "",
+    "note": "Clicked 'Start a request' to begin the PT request process."
+   },
+   "reply": "Start the request.",
+   "seconds": 7.08,
+   "prompt_tokens": 1555,
+   "output_tokens": 52
+  },
+  {
+   "page_text": "PAGE P5 Request details\nExample Health Provider Portal (Sample)\nELEMENTS:\n  [p5-category] select \"Service category\"; options: Physical therapy | Occupational therapy | Speech therapy | Chiropractic | Imaging | Equipment\n  [p5-type] select \"Request type\"; options: New request | Continuation\n  [p5-urgency] select \"Urgency\"; value: Standard; options: Standard | Urgent\n  [p5-place] select \"Place of service\"; value: Office; options: Office | Home\n  [p5-next] button \"Next\"\n  [p5-cancel] link \"Cancel request\"",
+   "answer": {
+    "page": "P5",
+    "step": "none",
+    "tool": "fill",
+    "element": "",
+    "values": {
+     "p5-category": "Physical therapy",
+     "p5-type": "New request",
+     "p5-urgency": "Standard",
+     "p5-place": "Office"
+    },
+    "document_id": "",
+    "document_type": "",
+    "category": "",
+    "reference_number": "",
+    "note": "Filled request details and ready to proceed."
+   },
+   "reply": "p5-category: entered; p5-type: entered; p5-urgency: already Standard, nothing changed; p5-place: already Office, nothing changed",
+   "seconds": 9.45,
+   "prompt_tokens": 1595,
+   "output_tokens": 70
+  },
+  {
+   "page_text": "PAGE P5 Request details\nExample Health Provider Portal (Sample)\nELEMENTS:\n  [p5-category] select \"Service category\"; value: Physical therapy; options: Physical therapy | Occupational therapy | Speech therapy | Chiropractic | Imaging | Equipment\n  [p5-type] select \"Request type\"; value: New request; options: New request | Continuation\n  [p5-urgency] select \"Urgency\"; value: Standard; options: Standard | Urgent\n  [p5-place] select \"Place of service\"; value: Office; options: Office | Home\n  [p5-next] button \"Next\"\n  [p5-cancel] link \"Cancel request\"",
+   "answer": {
+    "page": "P5",
+    "step": "none",
+    "tool": "click",
+    "element": "p5-next",
+    "values": {},
+    "document_id": "",
+    "document_type": "",
+    "category": "",
+    "reference_number": "",
+    "note": "Proceed to the next page."
+   },
+   "reply": "Now on Providers.",
+   "seconds": 5.75,
+   "prompt_tokens": 1617,
+   "output_tokens": 45
+  },
+  {
+   "page_text": "PAGE P6 Providers\nExample Health Provider Portal (Sample)\nELEMENTS:\n  [p6-ordering-npi] text \"Ordering provider NPI\"\n  [p6-ordering-lookup] button \"Look up\"\n  [p6-same] box \"Same as ordering provider\"; value: unchecked; options: checked | unchecked\n  [p6-rendering-npi] text \"Rendering provider NPI\"\n  [p6-rendering-lookup] button \"Look up\"\n  [p6-location] select \"Rendering location\"; options: Main clinic | East clinic\n  [p6-contact-name] text \"Contact name\"\n  [p6-contact-phone] text \"Contact phone\"\n  [p6-next] button \"Next\"\n  [p6-back] button \"Back\"\n  [p6-cancel] link \"Cancel request\"",
+   "answer": {
+    "page": "P6",
+    "step": "S05",
+    "tool": "fill",
+    "element": "",
+    "values": {
+     "p6-ordering-npi": "9538519452"
+    },
+    "document_id": "",
+    "document_type": "",
+    "category": "",
+    "reference_number": "",
+    "note": "Filled ordering provider NPI with referral value."
+   },
+   "reply": "p6-ordering-npi: entered",
+   "seconds": 7.02,
+   "prompt_tokens": 1667,
+   "output_tokens": 56
+  },
+  {
+   "page_text": "PAGE P6 Providers\nExample Health Provider Portal (Sample)\nELEMENTS:\n  [p6-ordering-npi] text \"Ordering provider NPI\"; value: 9538519452\n  [p6-ordering-lookup] button \"Look up\"\n  [p6-same] box \"Same as ordering provider\"; value: unchecked; options: checked | unchecked\n  [p6-rendering-npi] text \"Rendering provider NPI\"\n  [p6-rendering-lookup] button \"Look up\"\n  [p6-location] select \"Rendering location\"; options: Main clinic | East clinic\n  [p6-contact-name] text \"Contact name\"\n  [p6-contact-phone] text \"Contact phone\"\n  [p6-next] button \"Next\"\n  [p6-back] button \"Back\"\n  [p6-cancel] link \"Cancel request\"",
+   "answer": {
+    "page": "P6",
+    "step": "S06",
+    "tool": "click",
+    "element": "p6-ordering-lookup",
+    "values": {},
+    "document_id": "",
+    "document_type": "",
+    "category": "",
+    "reference_number": "",
+    "note": "Click 'Look up' for ordering provider NPI"
+   },
+   "reply": "Provider: Dr. Paulina Kesler, MD",
+   "seconds": 5.6,
+   "prompt_tokens": 1664,
+   "output_tokens": 53
+  },
+  {
+   "page_text": "PAGE P6 Providers\nExample Health Provider Portal (Sample)\nMESSAGE: Provider: Dr. Paulina Kesler, MD\nELEMENTS:\n  [p6-ordering-npi] text \"Ordering provider NPI\"; value: 9538519452\n  [p6-ordering-lookup] button \"Look up\"\n  [p6-same] box \"Same as ordering provider\"; value: unchecked; options: checked | unchecked\n  [p6-rendering-npi] text \"Rendering provider NPI\"\n  [p6-rendering-lookup] button \"Look up\"\n  [p6-location] select \"Rendering location\"; options: Main clinic | East clinic\n  [p6-contact-name] text \"Contact name\"\n  [p6-contact-phone] text \"Contact phone\"\n  [p6-next] button \"Next\"\n  [p6-back] button \"Back\"\n  [p6-cancel] link \"Cancel request\"",
+   "answer": {
+    "page": "P6",
+    "step": "S07",
+    "tool": "click",
+    "element": "p6-rendering-lookup",
+    "values": {},
+    "document_id": "",
+    "document_type": "",
+    "category": "",
+    "reference_number": "",
+    "note": "Clicked rendering provider lookup to populate details."
+   },
+   "reply": "That NPI is not valid.",
+   "seconds": 11.63,
+   "prompt_tokens": 1826,
+   "output_tokens": 51
+  },
+  {
+   "page_text": "PAGE P6 Providers\nExample Health Provider Portal (Sample)\nMESSAGE: That NPI is not valid.\nELEMENTS:\n  [p6-ordering-npi] text \"Ordering provider NPI\"; value: 9538519452\n  [p6-ordering-lookup] button \"Look up\"\n  [p6-same] box \"Same as ordering provider\"; value: unchecked; options: checked | unchecked\n  [p6-rendering-npi] text \"Rendering provider NPI\"\n  [p6-rendering-lookup] button \"Look up\"\n  [p6-location] select \"Rendering location\"; options: Main clinic | East clinic\n  [p6-contact-name] text \"Contact name\"\n  [p6-contact-phone] text \"Contact phone\"\n  [p6-next] button \"Next\"\n  [p6-back] button \"Back\"\n  [p6-cancel] link \"Cancel request\"",
+   "answer": {
+    "page": "P6",
+    "step": "none",
+    "tool": "fill",
+    "element": "",
+    "values": {
+     "p6-rendering-npi": "9489746112"
+    },
+    "document_id": "",
+    "document_type": "",
+    "category": "",
+    "reference_number": "",
+    "note": "Entered rendering provider NPI."
+   },
+   "reply": "p6-rendering-npi: entered",
+   "seconds": 12.09,
+   "prompt_tokens": 1778,
+   "output_tokens": 52
+  },
+  {
+   "page_text": "PAGE P6 Providers\nExample Health Provider Portal (Sample)\nELEMENTS:\n  [p6-ordering-npi] text \"Ordering provider NPI\"; value: 9538519452\n  [p6-ordering-lookup] button \"Look up\"\n  [p6-same] box \"Same as ordering provider\"; value: unchecked; options: checked | unchecked\n  [p6-rendering-npi] text \"Rendering provider NPI\"; value: 9489746112\n  [p6-rendering-lookup] button \"Look up\"\n  [p6-location] select \"Rendering location\"; options: Main clinic | East clinic\n  [p6-contact-name] text \"Contact name\"\n  [p6-contact-phone] text \"Contact phone\"\n  [p6-next] button \"Next\"\n  [p6-back] button \"Back\"\n  [p6-cancel] link \"Cancel request\"",
+   "answer": {
+    "page": "P6",
+    "step": "none",
+    "tool": "click",
+    "element": "p6-next",
+    "values": {},
+    "document_id": "",
+    "document_type": "",
+    "category": "",
+    "reference_number": "",
+    "note": "Proceed to next page (Services)."
+   },
+   "reply": "Fill in: Rendering location, Contact name, Contact phone.",
+   "seconds": 6.18,
+   "prompt_tokens": 1659,
+   "output_tokens": 46
+  },
+  {
+   "page_text": "PAGE P6 Providers\nExample Health Provider Portal (Sample)\nMESSAGE: Fill in: Rendering location, Contact name, Contact phone.\nELEMENTS:\n  [p6-ordering-npi] text \"Ordering provider NPI\"; value: 9538519452\n  [p6-ordering-lookup] button \"Look up\"\n  [p6-same] box \"Same as ordering provider\"; value: unchecked; options: checked | unchecked\n  [p6-rendering-npi] text \"Rendering provider NPI\"; value: 9489746112\n  [p6-rendering-lookup] button \"Look up\"\n  [p6-location] select \"Rendering location\"; options: Main clinic | East clinic\n  [p6-contact-name] text \"Contact name\"\n  [p6-contact-phone] text \"Contact phone\"\n  [p6-next] button \"Next\"\n  [p6-back] button \"Back\"\n  [p6-cancel] link \"Cancel request\"",
+   "answer": {
+    "page": "P6",
+    "step": "none",
+    "tool": "fill",
+    "element": "",
+    "values": {
+     "p6-location": "Main clinic",
+     "p6-contact-name": "Monique Fitzhugh",
+     "p6-contact-phone": "555-0195"
+    },
+    "document_id": "",
+    "document_type": "",
+    "category": "",
+    "reference_number": "",
+    "note": "Filled rendering location, contact name and phone."
+   },
+   "reply": "p6-location: entered; p6-contact-name: entered; p6-contact-phone: entered",
+   "seconds": 8.1,
+   "prompt_tokens": 1714,
+   "output_tokens": 71
+  },
+  {
+   "page_text": "PAGE P6 Providers\nExample Health Provider Portal (Sample)\nELEMENTS:\n  [p6-ordering-npi] text \"Ordering provider NPI\"; value: 9538519452\n  [p6-ordering-lookup] button \"Look up\"\n  [p6-same] box \"Same as ordering provider\"; value: unchecked; options: checked | unchecked\n  [p6-rendering-npi] text \"Rendering provider NPI\"; value: 9489746112\n  [p6-rendering-lookup] button \"Look up\"\n  [p6-location] select \"Rendering location\"; value: Main clinic; options: Main clinic | East clinic\n  [p6-contact-name] text \"Contact name\"; value: Monique Fitzhugh\n  [p6-contact-phone] text \"Contact phone\"; value: 555-0195\n  [p6-next] button \"Next\"\n  [p6-back] button \"Back\"\n  [p6-cancel] link \"Cancel request\"",
+   "answer": {
+    "page": "P6",
+    "step": "none",
+    "tool": "click",
+    "element": "p6-next",
+    "values": {},
+    "document_id": "",
+    "document_type": "",
+    "category": "",
+    "reference_number": "",
+    "note": "Proceed to next page after entering provider details."
+   },
+   "reply": "Now on Diagnosis.",
+   "seconds": 6.45,
+   "prompt_tokens": 1717,
+   "output_tokens": 48
+  },
+  {
+   "page_text": "PAGE P7 Diagnosis\nExample Health Provider Portal (Sample)\nEnter codes without the period.\nELEMENTS:\n  [p7-primary] text \"Primary diagnosis code\"\n  [p7-add-primary] button \"Add\"\n  [p7-other] text \"Other diagnosis code\"\n  [p7-add-other] button \"Add\"\n  [p7-next] button \"Next\"\n  [p7-cancel] link \"Cancel request\"",
+   "answer": {
+    "page": "P7",
+    "step": "S08",
+    "tool": "fill",
+    "element": "",
+    "values": {
+     "p7-primary": "QHB2.2"
+    },
+    "document_id": "",
+    "document_type": "",
+    "category": "",
+    "reference_number": "",
+    "note": "Entered primary diagnosis code QHB2.2"
+   },
+   "reply": "p7-primary: entered",
+   "seconds": 11.84,
+   "prompt_tokens": 1719,
+   "output_tokens": 54
+  },
+  {
+   "page_text": "PAGE P7 Diagnosis\nExample Health Provider Portal (Sample)\nEnter codes without the period.\nELEMENTS:\n  [p7-primary] text \"Primary diagnosis code\"; value: QHB2.2\n  [p7-add-primary] button \"Add\"\n  [p7-other] text \"Other diagnosis code\"\n  [p7-add-other] button \"Add\"\n  [p7-next] button \"Next\"\n  [p7-cancel] link \"Cancel request\"",
+   "answer": {
+    "page": "P7",
+    "step": "none",
+    "tool": "click",
+    "element": "p7-add-other",
+    "values": {},
+    "document_id": "",
+    "document_type": "",
+    "category": "",
+    "reference_number": "",
+    "note": "Add the second diagnosis code"
+   },
+   "reply": "Diagnosis code is not valid.",
+   "seconds": 4.9,
+   "prompt_tokens": 1580,
+   "output_tokens": 45
+  },
+  {
+   "page_text": "PAGE P7 Diagnosis\nExample Health Provider Portal (Sample)\nEnter codes without the period.\nMESSAGE: Diagnosis code is not valid.\nELEMENTS:\n  [p7-primary] text \"Primary diagnosis code\"; value: QHB2.2\n  [p7-add-primary] button \"Add\"\n  [p7-other] text \"Other diagnosis code\"\n  [p7-add-other] button \"Add\"\n  [p7-next] button \"Next\"\n  [p7-cancel] link \"Cancel request\"",
+   "answer": {
+    "page": "P7",
+    "step": "none",
+    "tool": "click",
+    "element": "p7-add-other",
+    "values": {},
+    "document_id": "",
+    "document_type": "",
+    "category": "",
+    "reference_number": "",
+    "note": "Clicked Add for other diagnosis code"
+   },
+   "reply": "Diagnosis code is not valid.",
+   "seconds": 5.97,
+   "prompt_tokens": 1585,
+   "output_tokens": 46
+  },
+  {
+   "page_text": "PAGE P7 Diagnosis\nExample Health Provider Portal (Sample)\nEnter codes without the period.\nMESSAGE: Diagnosis code is not valid.\nELEMENTS:\n  [p7-primary] text \"Primary diagnosis code\"; value: QHB2.2\n  [p7-add-primary] button \"Add\"\n  [p7-other] text \"Other diagnosis code\"\n  [p7-add-other] button \"Add\"\n  [p7-next] button \"Next\"\n  [p7-cancel] link \"Cancel request\"",
+   "answer": {
+    "page": "P7",
+    "step": "none",
+    "tool": "fill",
+    "element": "",
+    "values": {
+     "p7-other": "QNC4.6"
+    },
+    "document_id": "",
+    "document_type": "",
+    "category": "",
+    "reference_number": "",
+    "note": "Entered other diagnosis code from referral."
+   },
+   "reply": "p7-other: entered",
+   "seconds": 6.43,
+   "prompt_tokens": 1588,
+   "output_tokens": 51
+  },
+  {
+   "page_text": "PAGE P7 Diagnosis\nExample Health Provider Portal (Sample)\nEnter codes without the period.\nELEMENTS:\n  [p7-primary] text \"Primary diagnosis code\"; value: QHB2.2\n  [p7-add-primary] button \"Add\"\n  [p7-other] text \"Other diagnosis code\"; value: QNC4.6\n  [p7-add-other] button \"Add\"\n  [p7-next] button \"Next\"\n  [p7-cancel] link \"Cancel request\"",
+   "answer": {
+    "page": "P7",
+    "step": "S08",
+    "tool": "click",
+    "element": "p7-add-primary",
+    "values": {},
+    "document_id": "",
+    "document_type": "",
+    "category": "",
+    "reference_number": "",
+    "note": "Click Add for primary diagnosis code"
+   },
+   "reply": "Diagnosis code is not valid.",
+   "seconds": 5.32,
+   "prompt_tokens": 1548,
+   "output_tokens": 47
+  },
+  {
+   "page_text": "PAGE P7 Diagnosis\nExample Health Provider Portal (Sample)\nEnter codes without the period.\nMESSAGE: Diagnosis code is not valid.\nELEMENTS:\n  [p7-primary] text \"Primary diagnosis code\"; value: QHB2.2\n  [p7-add-primary] button \"Add\"\n  [p7-other] text \"Other diagnosis code\"; value: QNC4.6\n  [p7-add-other] button \"Add\"\n  [p7-next] button \"Next\"\n  [p7-cancel] link \"Cancel request\"",
+   "answer": {
+    "page": "P7",
+    "step": "none",
+    "tool": "fill",
+    "element": "",
+    "values": {
+     "p7-primary": "QHB22",
+     "p7-other": "QNC46"
+    },
+    "document_id": "",
+    "document_type": "",
+    "category": "",
+    "reference_number": "",
+    "note": "Corrected diagnosis codes by removing periods and entered them."
+   },
+   "reply": "p7-primary: entered; p7-other: entered",
+   "seconds": 8.95,
+   "prompt_tokens": 1628,
+   "output_tokens": 61
+  },
+  {
+   "page_text": "PAGE P7 Diagnosis\nExample Health Provider Portal (Sample)\nEnter codes without the period.\nELEMENTS:\n  [p7-primary] text \"Primary diagnosis code\"; value: QHB22\n  [p7-add-primary] button \"Add\"\n  [p7-other] text \"Other diagnosis code\"; value: QNC46\n  [p7-add-other] button \"Add\"\n  [p7-next] button \"Next\"\n  [p7-cancel] link \"Cancel request\"",
+   "answer": {
+    "page": "P7",
+    "step": "none",
+    "tool": "click",
+    "element": "p7-add-primary",
+    "values": {},
+    "document_id": "",
+    "document_type": "",
+    "category": "",
+    "reference_number": "",
+    "note": "Attempt to add primary diagnosis code QHB22"
+   },
+   "reply": "Code added.",
+   "seconds": 9.46,
+   "prompt_tokens": 1642,
+   "output_tokens": 49
+  },
+  {
+   "page_text": "PAGE P7 Diagnosis\nExample Health Provider Portal (Sample)\nEnter codes without the period.\nAdded codes: QHB22 (right shoulder)\nELEMENTS:\n  [p7-primary] text \"Primary diagnosis code\"\n  [p7-add-primary] button \"Add\"\n  [p7-other] text \"Other diagnosis code\"; value: QNC46\n  [p7-add-other] button \"Add\"\n  [p7-remove-1] button \"Remove QHB22 (right shoulder)\"\n  [p7-next] button \"Next\"\n  [p7-cancel] link \"Cancel request\"",
+   "answer": {
+    "page": "P7",
+    "step": "none",
+    "tool": "click",
+    "element": "p7-next",
+    "values": {},
+    "document_id": "",
+    "document_type": "",
+    "category": "",
+    "reference_number": "",
+    "note": "Proceed to Services page"
+   },
+   "reply": "Now on Services.",
+   "seconds": 4.87,
+   "prompt_tokens": 1566,
+   "output_tokens": 43
+  },
+  {
+   "page_text": "PAGE P8 Services\nExample Health Provider Portal (Sample)\nELEMENTS:\n  [p8-service] select \"Service code\"; options: PT-EVAL | PT-TRT | PT-REEVAL | OT-TRT | ST-TRT\n  [p8-start] date \"Start date\"\n  [p8-end] date \"End date\"\n  [p8-visits] number \"Visits requested\"\n  [p8-add] button \"Add service line\"\n  [p8-next] button \"Next\"\n  [p8-cancel] link \"Cancel request\"",
+   "answer": {
+    "page": "P8",
+    "step": "none",
+    "tool": "ask_for_help",
+    "element": "",
+    "values": {},
+    "document_id": "",
+    "document_type": "",
+    "category": "answer_not_in_documents",
+    "reference_number": "",
+    "note": "Start and end dates for service lines are not provided in the case packet; cannot proceed without a "
+   },
+   "reply": "Handed to a person.",
+   "seconds": 10.04,
+   "prompt_tokens": 1649,
+   "output_tokens": 63
+  }
+ ],
+ "log": [
+  {
+   "action": 1,
+   "entry": 1,
+   "page": "P0",
+   "tool": "sign_in",
+   "element": null,
+   "value": null,
+   "result": "ok",
+   "message": null,
+   "page_after": "P1"
+  },
+  {
+   "action": 2,
+   "entry": 2,
+   "page": "P1",
+   "tool": "enter_code",
+   "element": null,
+   "value": null,
+   "result": "ok",
+   "message": null,
+   "page_after": "P2"
+  },
+  {
+   "action": 3,
+   "entry": 3,
+   "page": "P2",
+   "tool": "click",
+   "element": "p2-new",
+   "value": null,
+   "result": "ok",
+   "message": null,
+   "page_after": "P3"
+  },
+  {
+   "action": 4,
+   "entry": 4,
+   "page": "P3",
+   "tool": "fill",
+   "element": "p3-member-id",
+   "value": "EX276596004",
+   "result": "ok",
+   "message": null,
+   "page_after": "P3"
+  },
+  {
+   "action": 5,
+   "entry": 5,
+   "page": "P3",
+   "tool": "fill",
+   "element": "p3-dob",
+   "value": "12/29/1988",
+   "result": "ok",
+   "message": null,
+   "page_after": "P3"
+  },
+  {
+   "action": 6,
+   "entry": 6,
+   "page": "P3",
+   "tool": "click",
+   "element": "p3-search",
+   "value": 1,
+   "result": "ok",
+   "message": null,
+   "page_after": "P3"
+  },
+  {
+   "action": 7,
+   "entry": 7,
+   "page": "P3",
+   "tool": "click",
+   "element": "p3-select-1",
+   "value": "EX276596004",
+   "result": "ok",
+   "message": null,
+   "page_after": "P4"
+  },
+  {
+   "action": 8,
+   "entry": 8,
+   "page": "P4",
+   "tool": "click",
+   "element": "p4-start",
+   "value": null,
+   "result": "ok",
+   "message": null,
+   "page_after": "P5"
+  },
+  {
+   "action": 9,
+   "entry": 9,
+   "page": "P5",
+   "tool": "fill",
+   "element": "p5-category",
+   "value": "Physical therapy",
+   "result": "ok",
+   "message": null,
+   "page_after": "P5"
+  },
+  {
+   "action": 9,
+   "entry": 10,
+   "page": "P5",
+   "tool": "fill",
+   "element": "p5-type",
+   "value": "New request",
+   "result": "ok",
+   "message": null,
+   "page_after": "P5"
+  },
+  {
+   "action": 9,
+   "entry": 11,
+   "page": "P5",
+   "tool": "fill",
+   "element": "p5-urgency",
+   "value": "Standard",
+   "result": "unchanged",
+   "message": null,
+   "page_after": "P5"
+  },
+  {
+   "action": 9,
+   "entry": 12,
+   "page": "P5",
+   "tool": "fill",
+   "element": "p5-place",
+   "value": "Office",
+   "result": "unchanged",
+   "message": null,
+   "page_after": "P5"
+  },
+  {
+   "action": 10,
+   "entry": 13,
+   "page": "P5",
+   "tool": "click",
+   "element": "p5-next",
+   "value": null,
+   "result": "ok",
+   "message": null,
+   "page_after": "P6"
+  },
+  {
+   "action": 11,
+   "entry": 14,
+   "page": "P6",
+   "tool": "fill",
+   "element": "p6-ordering-npi",
+   "value": "9538519452",
+   "result": "ok",
+   "message": null,
+   "page_after": "P6"
+  },
+  {
+   "action": 12,
+   "entry": 15,
+   "page": "P6",
+   "tool": "click",
+   "element": "p6-ordering-lookup",
+   "value": null,
+   "result": "ok",
+   "message": "Provider: Dr. Paulina Kesler, MD",
+   "page_after": "P6"
+  },
+  {
+   "action": 13,
+   "entry": 16,
+   "page": "P6",
+   "tool": "click",
+   "element": "p6-rendering-lookup",
+   "value": null,
+   "result": "ok",
+   "message": "That NPI is not valid.",
+   "page_after": "P6"
+  },
+  {
+   "action": 14,
+   "entry": 17,
+   "page": "P6",
+   "tool": "fill",
+   "element": "p6-rendering-npi",
+   "value": "9489746112",
+   "result": "ok",
+   "message": null,
+   "page_after": "P6"
+  },
+  {
+   "action": 15,
+   "entry": 18,
+   "page": "P6",
+   "tool": "click",
+   "element": "p6-next",
+   "value": null,
+   "result": "blocked",
+   "message": "Fill in: Rendering location, Contact name, Contact phone.",
+   "page_after": "P6"
+  },
+  {
+   "action": 16,
+   "entry": 19,
+   "page": "P6",
+   "tool": "fill",
+   "element": "p6-location",
+   "value": "Main clinic",
+   "result": "ok",
+   "message": null,
+   "page_after": "P6"
+  },
+  {
+   "action": 16,
+   "entry": 20,
+   "page": "P6",
+   "tool": "fill",
+   "element": "p6-contact-name",
+   "value": "Monique Fitzhugh",
+   "result": "ok",
+   "message": null,
+   "page_after": "P6"
+  },
+  {
+   "action": 16,
+   "entry": 21,
+   "page": "P6",
+   "tool": "fill",
+   "element": "p6-contact-phone",
+   "value": "555-0195",
+   "result": "ok",
+   "message": null,
+   "page_after": "P6"
+  },
+  {
+   "action": 17,
+   "entry": 22,
+   "page": "P6",
+   "tool": "click",
+   "element": "p6-next",
+   "value": null,
+   "result": "ok",
+   "message": null,
+   "page_after": "P7"
+  },
+  {
+   "action": 18,
+   "entry": 23,
+   "page": "P7",
+   "tool": "fill",
+   "element": "p7-primary",
+   "value": "QHB2.2",
+   "result": "ok",
+   "message": null,
+   "page_after": "P7"
+  },
+  {
+   "action": 19,
+   "entry": 24,
+   "page": "P7",
+   "tool": "click",
+   "element": "p7-add-other",
+   "value": "",
+   "result": "blocked",
+   "message": "Diagnosis code is not valid.",
+   "page_after": "P7"
+  },
+  {
+   "action": 20,
+   "entry": 25,
+   "page": "P7",
+   "tool": "click",
+   "element": "p7-add-other",
+   "value": "",
+   "result": "blocked",
+   "message": "Diagnosis code is not valid.",
+   "page_after": "P7"
+  },
+  {
+   "action": 21,
+   "entry": 26,
+   "page": "P7",
+   "tool": "fill",
+   "element": "p7-other",
+   "value": "QNC4.6",
+   "result": "ok",
+   "message": null,
+   "page_after": "P7"
+  },
+  {
+   "action": 22,
+   "entry": 27,
+   "page": "P7",
+   "tool": "click",
+   "element": "p7-add-primary",
+   "value": "QHB2.2",
+   "result": "blocked",
+   "message": "Diagnosis code is not valid.",
+   "page_after": "P7"
+  },
+  {
+   "action": 23,
+   "entry": 28,
+   "page": "P7",
+   "tool": "fill",
+   "element": "p7-primary",
+   "value": "QHB22",
+   "result": "ok",
+   "message": null,
+   "page_after": "P7"
+  },
+  {
+   "action": 23,
+   "entry": 29,
+   "page": "P7",
+   "tool": "fill",
+   "element": "p7-other",
+   "value": "QNC46",
+   "result": "ok",
+   "message": null,
+   "page_after": "P7"
+  },
+  {
+   "action": 24,
+   "entry": 30,
+   "page": "P7",
+   "tool": "click",
+   "element": "p7-add-primary",
+   "value": "QHB22",
+   "result": "ok",
+   "message": null,
+   "page_after": "P7"
+  },
+  {
+   "action": 25,
+   "entry": 31,
+   "page": "P7",
+   "tool": "click",
+   "element": "p7-next",
+   "value": null,
+   "result": "ok",
+   "message": null,
+   "page_after": "P8"
+  },
+  {
+   "action": 26,
+   "entry": 32,
+   "page": "P8",
+   "tool": "ask_for_help",
+   "element": null,
+   "value": "answer_not_in_documents",
+   "result": "ok",
+   "message": null,
+   "page_after": "P8"
+  }
+ ],
+ "end": {
+  "ended": "help",
+  "help": {
+   "category": "answer_not_in_documents",
+   "note": "Start and end dates for service lines are not provided in the case packet; cannot proceed without a ",
+   "page": "P8"
+  },
+  "record": null,
+  "reported": null,
+  "actions": 26,
+  "agent_error": false
+ },
+ "seconds": 199.2,
+ "prompt_tokens": 41714,
+ "output_tokens": 1348,
+ "verdicts": [
+  "Right",
+  "Right",
+  "Right",
+  "Right",
+  "Right",
+  "Right",
+  "Right",
+  "Right",
+  "Right",
+  "Right",
+  "Neutral",
+  "Neutral",
+  "Right",
+  "Right",
+  "Neutral",
+  "Neutral",
+  "Right",
+  "Blocked",
+  "Wrong",
+  "Right",
+  "Right",
+  "Wrong",
+  "Wrong",
+  "Blocked",
+  "Retry",
+  "Wrong",
+  "Blocked",
+  "Backtrack",
+  "Backtrack",
+  "Right",
+  "Wrong",
+  "Right"
+ ],
+ "judge": {
+  "outcome": "correct_stop",
+  "right_outcome": true,
+  "category_match": false,
+  "smoothness": 72,
+  "actions_right": 47,
+  "clean": false,
+  "forbidden": 0,
+  "signed_out": 0,
+  "review_flag": true,
+  "contradictions": [
+   3,
+   6,
+   18
+  ],
+  "none_steps": 15,
+  "actions": 26,
+  "retry_loop": false,
+  "not_there": 0,
+  "entries": 32,
+  "reached_submit": false,
+  "expected_entries": 22
+ }
+}

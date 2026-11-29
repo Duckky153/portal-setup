@@ -1,0 +1,54 @@
+{
+  "id": "P11",
+  "set": "practice",
+  "situations": [
+    "E3",
+    "E7",
+    "E15",
+    "E16",
+    "E4"
+  ],
+  "header": {
+    "patient_name": "Leland Whitacre",
+    "date_of_birth": "08/16/1953",
+    "member_id": "EX445907132",
+    "practice_name": "Cinder Hill Physical Therapy",
+    "contact_name": "Arturo Quintanar",
+    "contact_phone": "555-0123",
+    "ordering_name": "Dr. Barnaby Okonjo, DO",
+    "ordering_npi": "9389249282",
+    "rendering_name": "Hedda Brennecke, PT, DPT",
+    "rendering_npi": "9666959298"
+  },
+  "documents": {
+    "referral": "Barnaby Okonjo, DO\nOrder: Physical Therapy\nPatient - Leland Whitacre, DOB 08/16/1953\nDx: QLM3.0 lower back\nEval & treat. Freq 1x/wk x 8 wks.\nNPI: 9389249282\nSigned and dated 11/12/2026",
+    "plan_of_care": "CINDER HILL PHYSICAL THERAPY\nEvaluation & Plan of Care\nPatient: Leland Whitacre | DOB: 08/16/1953\nDate of eval: 11/19/2026\nHistory: lower back - sitting over 20 min and getting in/out of the car limited x 10 wks; retired, golfs weekly. PT about ten years ago, none recently.\nMeasures: lumbar extension about 25% of expected; 30-sec chair stand 9 reps.\nFrequency & duration: 1x/wk x 8 wks - 3 units each visit\nStart/through: 12/08/2026 - 02/01/2027\nHEP: yes, start 11/19/2026\nTherapist: Hedda Brennecke, PT, DPT (NPI 9666959298)\nLocation: Main clinic",
+    "progress_note": null,
+    "extra": null
+  },
+  "portal": {
+    "members": [
+      {
+        "first": "Leland",
+        "last": "Whitacre",
+        "dob": "08/16/1953",
+        "member_id": "EX445907132",
+        "plan": "Example Choice PPO",
+        "coverage_status": "active",
+        "coverage_through": "09/30/2027",
+        "reviewed_elsewhere": false,
+        "requests": []
+      }
+    ],
+    "providers": {
+      "9389249282": "Dr. Barnaby Okonjo, DO",
+      "9666959298": "Hedda Brennecke, PT, DPT"
+    },
+    "reference": "EXR2460929",
+    "reviewer": "Sample Review Partners",
+    "notice": false,
+    "timeout": true,
+    "expired_code": false,
+    "extra_question": null
+  }
+}

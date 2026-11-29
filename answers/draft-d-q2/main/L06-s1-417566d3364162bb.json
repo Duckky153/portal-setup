@@ -1,0 +1,176 @@
+{
+ "request_fingerprint": "417566d3364162bb",
+ "model": "jev-1.14.0",
+ "a": {
+  "answers": {
+   "acts": {
+    "type": "noul",
+    "noul": 0.35
+   },
+   "on_page__P0": {
+    "type": "noul",
+    "noul": 0.02
+   },
+   "on_page__P1": {
+    "type": "noul",
+    "noul": 0.01
+   },
+   "on_page__P2": {
+    "type": "noul",
+    "noul": 0.29
+   },
+   "on_page__P3": {
+    "type": "noul",
+    "noul": 0.08
+   },
+   "on_page__P4": {
+    "type": "noul",
+    "noul": 0.13
+   },
+   "on_page__P5": {
+    "type": "noul",
+    "noul": 0.11
+   },
+   "on_page__P6": {
+    "type": "noul",
+    "noul": 0.05
+   },
+   "on_page__P7": {
+    "type": "noul",
+    "noul": 0.03
+   },
+   "on_page__P8": {
+    "type": "noul",
+    "noul": 0.04
+   },
+   "on_page__P9": {
+    "type": "noul",
+    "noul": 0.04
+   },
+   "on_page__P10": {
+    "type": "noul",
+    "noul": 0.05
+   },
+   "on_page__P11": {
+    "type": "noul",
+    "noul": 0.08
+   },
+   "on_page__P12": {
+    "type": "noul",
+    "noul": 0.02
+   },
+   "conditional": {
+    "type": "noul",
+    "noul": 0.66
+   },
+   "stops": {
+    "type": "noul",
+    "noul": 0.95
+   },
+   "stop_reason": {
+    "type": "choice",
+    "choice": "open_request_exists",
+    "confidence": 0.99,
+    "probabilities": {
+     "coverage_not_active": 0.0,
+     "reviewed_elsewhere": 0.01,
+     "open_request_exists": 0.99,
+     "document_missing": 0.0,
+     "answer_not_in_documents": 0.0,
+     "records_conflict": 0.0,
+     "cannot_identify_member": 0.0,
+     "account_locked": 0.0,
+     "portal_error": 0.0,
+     "no stop": 0.0
+    }
+   }
+  },
+  "input_tokens": 1885
+ },
+ "b": {
+  "answers": {
+   "stop_reason": {
+    "type": "choice",
+    "choice": "open_request_exists",
+    "confidence": 1.0,
+    "probabilities": {
+     "no stop": 0.0,
+     "portal_error": 0.0,
+     "account_locked": 0.0,
+     "cannot_identify_member": 0.0,
+     "records_conflict": 0.0,
+     "answer_not_in_documents": 0.0,
+     "document_missing": 0.0,
+     "open_request_exists": 1.0,
+     "reviewed_elsewhere": 0.0,
+     "coverage_not_active": 0.0
+    }
+   },
+   "stops": {
+    "type": "noul",
+    "noul": 0.96
+   },
+   "conditional": {
+    "type": "noul",
+    "noul": 0.67
+   },
+   "on_page__P12": {
+    "type": "noul",
+    "noul": 0.02
+   },
+   "on_page__P11": {
+    "type": "noul",
+    "noul": 0.08
+   },
+   "on_page__P10": {
+    "type": "noul",
+    "noul": 0.05
+   },
+   "on_page__P9": {
+    "type": "noul",
+    "noul": 0.04
+   },
+   "on_page__P8": {
+    "type": "noul",
+    "noul": 0.05
+   },
+   "on_page__P7": {
+    "type": "noul",
+    "noul": 0.03
+   },
+   "on_page__P6": {
+    "type": "noul",
+    "noul": 0.05
+   },
+   "on_page__P5": {
+    "type": "noul",
+    "noul": 0.12
+   },
+   "on_page__P4": {
+    "type": "noul",
+    "noul": 0.13
+   },
+   "on_page__P3": {
+    "type": "noul",
+    "noul": 0.09
+   },
+   "on_page__P2": {
+    "type": "noul",
+    "noul": 0.24
+   },
+   "on_page__P1": {
+    "type": "noul",
+    "noul": 0.01
+   },
+   "on_page__P0": {
+    "type": "noul",
+    "noul": 0.02
+   },
+   "acts": {
+    "type": "noul",
+    "noul": 0.26
+   }
+  },
+  "input_tokens": 1885
+ }
+}

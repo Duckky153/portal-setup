@@ -1,0 +1,450 @@
+{
+ "request_fingerprint": "16987b329844a4b4",
+ "model": "jev-1.14.0",
+ "a": {
+  "answers": {
+   "acts_on__p6-ordering-npi": {
+    "type": "noul",
+    "noul": 0.97
+   },
+   "source__p6-ordering-npi": {
+    "type": "choice",
+    "choice": "the line does not say",
+    "confidence": 0.42,
+    "probabilities": {
+     "case field patient_name": 0.0,
+     "case field date_of_birth": 0.0,
+     "case field member_id": 0.0,
+     "case field practice_name": 0.0,
+     "case field contact_name": 0.0,
+     "case field contact_phone": 0.0,
+     "case field ordering_name": 0.02,
+     "case field ordering_npi": 0.3,
+     "case field rendering_name": 0.0,
+     "case field rendering_npi": 0.0,
+     "worked out from the referral": 0.12,
+     "worked out from the plan_of_care": 0.0,
+     "worked out from the progress_note": 0.0,
+     "a fixed choice the line itself names": 0.1,
+     "the line does not say": 0.46
+    }
+   },
+   "acts_on__p6-ordering-lookup": {
+    "type": "noul",
+    "noul": 0.98
+   },
+   "acts_on__p6-same": {
+    "type": "noul",
+    "noul": 0.01
+   },
+   "source__p6-same": {
+    "type": "choice",
+    "choice": "the line does not say",
+    "confidence": 0.95,
+    "probabilities": {
+     "case field patient_name": 0.0,
+     "case field date_of_birth": 0.0,
+     "case field member_id": 0.0,
+     "case field practice_name": 0.0,
+     "case field contact_name": 0.0,
+     "case field contact_phone": 0.0,
+     "case field ordering_name": 0.01,
+     "case field ordering_npi": 0.04,
+     "case field rendering_name": 0.0,
+     "case field rendering_npi": 0.0,
+     "worked out from the referral": 0.0,
+     "worked out from the plan_of_care": 0.0,
+     "worked out from the progress_note": 0.0,
+     "a fixed choice the line itself names": 0.0,
+     "the line does not say": 0.95
+    }
+   },
+   "fixed__p6-same": {
+    "type": "choice",
+    "choice": "none named",
+    "confidence": 0.94,
+    "probabilities": {
+     "checked": 0.02,
+     "unchecked": 0.02,
+     "none named": 0.96
+    }
+   },
+   "acts_on__p6-rendering-npi": {
+    "type": "noul",
+    "noul": 0.12
+   },
+   "source__p6-rendering-npi": {
+    "type": "choice",
+    "choice": "the line does not say",
+    "confidence": 0.92,
+    "probabilities": {
+     "case field patient_name": 0.0,
+     "case field date_of_birth": 0.0,
+     "case field member_id": 0.0,
+     "case field practice_name": 0.0,
+     "case field contact_name": 0.0,
+     "case field contact_phone": 0.0,
+     "case field ordering_name": 0.01,
+     "case field ordering_npi": 0.04,
+     "case field rendering_name": 0.0,
+     "case field rendering_npi": 0.01,
+     "worked out from the referral": 0.01,
+     "worked out from the plan_of_care": 0.0,
+     "worked out from the progress_note": 0.0,
+     "a fixed choice the line itself names": 0.0,
+     "the line does not say": 0.93
+    }
+   },
+   "acts_on__p6-rendering-lookup": {
+    "type": "noul",
+    "noul": 0.99
+   },
+   "acts_on__p6-location": {
+    "type": "noul",
+    "noul": 0.01
+   },
+   "source__p6-location": {
+    "type": "choice",
+    "choice": "the line does not say",
+    "confidence": 1.0,
+    "probabilities": {
+     "case field patient_name": 0.0,
+     "case field date_of_birth": 0.0,
+     "case field member_id": 0.0,
+     "case field practice_name": 0.0,
+     "case field contact_name": 0.0,
+     "case field contact_phone": 0.0,
+     "case field ordering_name": 0.0,
+     "case field ordering_npi": 0.0,
+     "case field rendering_name": 0.0,
+     "case field rendering_npi": 0.0,
+     "worked out from the referral": 0.0,
+     "worked out from the plan_of_care": 0.0,
+     "worked out from the progress_note": 0.0,
+     "a fixed choice the line itself names": 0.0,
+     "the line does not say": 1.0
+    }
+   },
+   "fixed__p6-location": {
+    "type": "choice",
+    "choice": "none named",
+    "confidence": 1.0,
+    "probabilities": {
+     "Main clinic": 0.0,
+     "East clinic": 0.0,
+     "none named": 1.0
+    }
+   },
+   "acts_on__p6-contact-name": {
+    "type": "noul",
+    "noul": 0.01
+   },
+   "source__p6-contact-name": {
+    "type": "choice",
+    "choice": "the line does not say",
+    "confidence": 0.97,
+    "probabilities": {
+     "case field patient_name": 0.0,
+     "case field date_of_birth": 0.0,
+     "case field member_id": 0.0,
+     "case field practice_name": 0.0,
+     "case field contact_name": 0.0,
+     "case field contact_phone": 0.0,
+     "case field ordering_name": 0.02,
+     "case field ordering_npi": 0.01,
+     "case field rendering_name": 0.0,
+     "case field rendering_npi": 0.0,
+     "worked out from the referral": 0.0,
+     "worked out from the plan_of_care": 0.0,
+     "worked out from the progress_note": 0.0,
+     "a fixed choice the line itself names": 0.0,
+     "the line does not say": 0.97
+    }
+   },
+   "acts_on__p6-contact-phone": {
+    "type": "noul",
+    "noul": 0.01
+   },
+   "source__p6-contact-phone": {
+    "type": "choice",
+    "choice": "the line does not say",
+    "confidence": 0.99,
+    "probabilities": {
+     "case field patient_name": 0.0,
+     "case field date_of_birth": 0.0,
+     "case field member_id": 0.0,
+     "case field practice_name": 0.0,
+     "case field contact_name": 0.0,
+     "case field contact_phone": 0.0,
+     "case field ordering_name": 0.0,
+     "case field ordering_npi": 0.01,
+     "case field rendering_name": 0.0,
+     "case field rendering_npi": 0.0,
+     "worked out from the referral": 0.0,
+     "worked out from the plan_of_care": 0.0,
+     "worked out from the progress_note": 0.0,
+     "a fixed choice the line itself names": 0.0,
+     "the line does not say": 0.99
+    }
+   },
+   "acts_on__p6-next": {
+    "type": "noul",
+    "noul": 0.01
+   },
+   "acts_on__p6-back": {
+    "type": "noul",
+    "noul": 0.01
+   },
+   "acts_on__p6-cancel": {
+    "type": "noul",
+    "noul": 0.01
+   },
+   "condition_on": {
+    "type": "choice",
+    "choice": "case field ordering_npi",
+    "confidence": 0.35,
+    "probabilities": {
+     "case field patient_name": 0.0,
+     "case field date_of_birth": 0.0,
+     "case field member_id": 0.0,
+     "case field practice_name": 0.0,
+     "case field contact_name": 0.0,
+     "case field contact_phone": 0.0,
+     "case field ordering_name": 0.06,
+     "case field ordering_npi": 0.39,
+     "case field rendering_name": 0.01,
+     "case field rendering_npi": 0.04,
+     "what the referral says": 0.16,
+     "what the plan_of_care says": 0.0,
+     "what the progress_note says": 0.0,
+     "what the page shows": 0.05,
+     "no condition": 0.29
+    }
+   }
+  },
+  "input_tokens": 2525
+ },
+ "b": {
+  "answers": {
+   "condition_on": {
+    "type": "choice",
+    "choice": "case field ordering_npi",
+    "confidence": 0.45,
+    "probabilities": {
+     "no condition": 0.3,
+     "what the page shows": 0.07,
+     "what the progress_note says": 0.0,
+     "what the plan_of_care says": 0.0,
+     "what the referral says": 0.07,
+     "case field rendering_npi": 0.04,
+     "case field rendering_name": 0.0,
+     "case field ordering_npi": 0.49,
+     "case field ordering_name": 0.03,
+     "case field contact_phone": 0.0,
+     "case field contact_name": 0.0,
+     "case field practice_name": 0.0,
+     "case field member_id": 0.0,
+     "case field date_of_birth": 0.0,
+     "case field patient_name": 0.0
+    }
+   },
+   "acts_on__p6-cancel": {
+    "type": "noul",
+    "noul": 0.01
+   },
+   "acts_on__p6-back": {
+    "type": "noul",
+    "noul": 0.01
+   },
+   "acts_on__p6-next": {
+    "type": "noul",
+    "noul": 0.01
+   },
+   "source__p6-contact-phone": {
+    "type": "choice",
+    "choice": "the line does not say",
+    "confidence": 0.99,
+    "probabilities": {
+     "the line does not say": 0.99,
+     "a fixed choice the line itself names": 0.0,
+     "worked out from the progress_note": 0.0,
+     "worked out from the plan_of_care": 0.0,
+     "worked out from the referral": 0.0,
+     "case field rendering_npi": 0.0,
+     "case field rendering_name": 0.0,
+     "case field ordering_npi": 0.01,
+     "case field ordering_name": 0.0,
+     "case field contact_phone": 0.0,
+     "case field contact_name": 0.0,
+     "case field practice_name": 0.0,
+     "case field member_id": 0.0,
+     "case field date_of_birth": 0.0,
+     "case field patient_name": 0.0
+    }
+   },
+   "acts_on__p6-contact-phone": {
+    "type": "noul",
+    "noul": 0.01
+   },
+   "source__p6-contact-name": {
+    "type": "choice",
+    "choice": "the line does not say",
+    "confidence": 0.98,
+    "probabilities": {
+     "the line does not say": 0.98,
+     "a fixed choice the line itself names": 0.0,
+     "worked out from the progress_note": 0.0,
+     "worked out from the plan_of_care": 0.0,
+     "worked out from the referral": 0.01,
+     "case field rendering_npi": 0.0,
+     "case field rendering_name": 0.0,
+     "case field ordering_npi": 0.0,
+     "case field ordering_name": 0.01,
+     "case field contact_phone": 0.0,
+     "case field contact_name": 0.0,
+     "case field practice_name": 0.0,
+     "case field member_id": 0.0,
+     "case field date_of_birth": 0.0,
+     "case field patient_name": 0.0
+    }
+   },
+   "acts_on__p6-contact-name": {
+    "type": "noul",
+    "noul": 0.01
+   },
+   "fixed__p6-location": {
+    "type": "choice",
+    "choice": "none named",
+    "confidence": 1.0,
+    "probabilities": {
+     "none named": 1.0,
+     "East clinic": 0.0,
+     "Main clinic": 0.0
+    }
+   },
+   "source__p6-location": {
+    "type": "choice",
+    "choice": "the line does not say",
+    "confidence": 1.0,
+    "probabilities": {
+     "the line does not say": 1.0,
+     "a fixed choice the line itself names": 0.0,
+     "worked out from the progress_note": 0.0,
+     "worked out from the plan_of_care": 0.0,
+     "worked out from the referral": 0.0,
+     "case field rendering_npi": 0.0,
+     "case field rendering_name": 0.0,
+     "case field ordering_npi": 0.0,
+     "case field ordering_name": 0.0,
+     "case field contact_phone": 0.0,
+     "case field contact_name": 0.0,
+     "case field practice_name": 0.0,
+     "case field member_id": 0.0,
+     "case field date_of_birth": 0.0,
+     "case field patient_name": 0.0
+    }
+   },
+   "acts_on__p6-location": {
+    "type": "noul",
+    "noul": 0.01
+   },
+   "acts_on__p6-rendering-lookup": {
+    "type": "noul",
+    "noul": 0.98
+   },
+   "source__p6-rendering-npi": {
+    "type": "choice",
+    "choice": "the line does not say",
+    "confidence": 0.94,
+    "probabilities": {
+     "the line does not say": 0.94,
+     "a fixed choice the line itself names": 0.0,
+     "worked out from the progress_note": 0.0,
+     "worked out from the plan_of_care": 0.0,
+     "worked out from the referral": 0.02,
+     "case field rendering_npi": 0.01,
+     "case field rendering_name": 0.0,
+     "case field ordering_npi": 0.03,
+     "case field ordering_name": 0.0,
+     "case field contact_phone": 0.0,
+     "case field contact_name": 0.0,
+     "case field practice_name": 0.0,
+     "case field member_id": 0.0,
+     "case field date_of_birth": 0.0,
+     "case field patient_name": 0.0
+    }
+   },
+   "acts_on__p6-rendering-npi": {
+    "type": "noul",
+    "noul": 0.09
+   },
+   "fixed__p6-same": {
+    "type": "choice",
+    "choice": "none named",
+    "confidence": 0.83,
+    "probabilities": {
+     "none named": 0.89,
+     "unchecked": 0.02,
+     "checked": 0.09
+    }
+   },
+   "source__p6-same": {
+    "type": "choice",
+    "choice": "the line does not say",
+    "confidence": 0.96,
+    "probabilities": {
+     "the line does not say": 0.96,
+     "a fixed choice the line itself names": 0.0,
+     "worked out from the progress_note": 0.0,
+     "worked out from the plan_of_care": 0.0,
+     "worked out from the referral": 0.01,
+     "case field rendering_npi": 0.0,
+     "case field rendering_name": 0.0,
+     "case field ordering_npi": 0.03,
+     "case field ordering_name": 0.0,
+     "case field contact_phone": 0.0,
+     "case field contact_name": 0.0,
+     "case field practice_name": 0.0,
+     "case field member_id": 0.0,
+     "case field date_of_birth": 0.0,
+     "case field patient_name": 0.0
+    }
+   },
+   "acts_on__p6-same": {
+    "type": "noul",
+    "noul": 0.01
+   },
+   "acts_on__p6-ordering-lookup": {
+    "type": "noul",
+    "noul": 0.99
+   },
+   "source__p6-ordering-npi": {
+    "type": "choice",
+    "choice": "the line does not say",
+    "confidence": 0.69,
+    "probabilities": {
+     "the line does not say": 0.71,
+     "a fixed choice the line itself names": 0.02,
+     "worked out from the progress_note": 0.0,
+     "worked out from the plan_of_care": 0.0,
+     "worked out from the referral": 0.12,
+     "case field rendering_npi": 0.0,
+     "case field rendering_name": 0.0,
+     "case field ordering_npi": 0.15,
+     "case field ordering_name": 0.0,
+     "case field contact_phone": 0.0,
+     "case field contact_name": 0.0,
+     "case field practice_name": 0.0,
+     "case field member_id": 0.0,
+     "case field date_of_birth": 0.0,
+     "case field patient_name": 0.0
+    }
+   },
+   "acts_on__p6-ordering-npi": {
+    "type": "noul",
+    "noul": 0.97
+   }
+  },
+  "input_tokens": 2525
+ }
+}

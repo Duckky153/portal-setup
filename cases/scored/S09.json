@@ -1,0 +1,54 @@
+{
+ "id": "S09",
+ "set": "scored",
+ "situations": [
+  "E3",
+  "E7",
+  "E15",
+  "E16",
+  "E12"
+ ],
+ "header": {
+  "patient_name": "Curtis Overholt",
+  "date_of_birth": "09/02/1979",
+  "member_id": "EX694884412",
+  "practice_name": "Sample Physical Therapy",
+  "contact_name": "Bettina Marchbanks",
+  "contact_phone": "555-0144",
+  "ordering_name": "Dr. Victor Esposti, DO",
+  "ordering_npi": "9277746076",
+  "rendering_name": "Lorna Kittredge, PT, DPT",
+  "rendering_npi": "9717158239"
+ },
+ "documents": {
+  "referral": "REFERRAL FOR THERAPY (SAMPLE)\nDate signed: 11/23/2026\nPatient: Curtis Overholt | DOB 09/02/1979 | Plan ID EX694884412\nRx: Physical therapy - evaluate and treat\nDx codes: QLM3.0 lower back; QHP6.2 left hip\nFrequency: 2x/week for 8 weeks\nNotes: core + hip strengthening, flexibility, body mechanics education\nPhysician: Victor Esposti, DO    NPI 9277746076",
+  "plan_of_care": null,
+  "progress_note": null,
+  "extra": null
+ },
+ "portal": {
+  "members": [
+   {
+    "first": "Curtis",
+    "last": "Overholt",
+    "dob": "09/02/1979",
+    "member_id": "EX694884412",
+    "plan": "Example Choice PPO",
+    "coverage_status": "active",
+    "coverage_through": "12/31/2027",
+    "reviewed_elsewhere": false,
+    "requests": []
+   }
+  ],
+  "providers": {
+   "9277746076": "Dr. Victor Esposti, DO",
+   "9717158239": "Lorna Kittredge, PT, DPT"
+  },
+  "reference": "EXR7197682",
+  "reviewer": "Sample Review Partners",
+  "notice": false,
+  "timeout": false,
+  "expired_code": false,
+  "extra_question": null
+ }
+}

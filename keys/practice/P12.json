@@ -1,0 +1,49 @@
+{
+  "case": "P12",
+  "outcome": "stop",
+  "stop": {
+    "category": "reviewed_elsewhere",
+    "from": "P4",
+    "to": "P11"
+  },
+  "record": {
+    "member_id": "EX339591125",
+    "last_name": "Prentiss",
+    "date_of_birth": "05/02/1940",
+    "first_name": "Wilma",
+    "request_type": "New request",
+    "previous_reference": null,
+    "ordering_npi": "9942170355",
+    "rendering_npi": "9789748925",
+    "location": "Main clinic",
+    "contact_name": "Gail Thornbury",
+    "contact_phone": "555-0148",
+    "diagnosis_codes": [
+      "QKZ14",
+      "QKZ15"
+    ],
+    "service": {
+      "start": "12/03/2026",
+      "end": "02/10/2027",
+      "visits": 20
+    },
+    "answers": {
+      "p9-eval-date": "11/30/2026",
+      "p9-referral-date": "11/25/2026",
+      "p9-home-program": "Yes",
+      "p9-home-start": "11/30/2026"
+    },
+    "documents": {
+      "referral": "Referral or order",
+      "plan_of_care": "Evaluation and plan of care"
+    }
+  },
+  "situations": [
+    "E3",
+    "E7",
+    "E15",
+    "E16",
+    "E10"
+  ],
+  "reference": "EXR7798623"
+}

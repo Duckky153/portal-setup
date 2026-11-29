@@ -1,0 +1,42 @@
+{
+ "case": "S14",
+ "reference": "EXR7000004",
+ "outcome": "submit",
+ "stop": null,
+ "record": {
+  "member_id": "EX456789015",
+  "last_name": "Coldwell",
+  "date_of_birth": "06/27/1969",
+  "first_name": "Diane",
+  "ordering_npi": "9000000684",
+  "rendering_npi": "9000000767",
+  "contact_name": "Marisol Ybarra",
+  "contact_phone": "555-0104",
+  "request_type": "Continuation",
+  "previous_reference": "EXR6100201",
+  "location": "Main clinic",
+  "diagnosis_codes": [
+   "QNC46"
+  ],
+  "service": {
+   "start": "12/08/2026",
+   "end": "01/19/2027",
+   "visits": 12
+  },
+  "answers": {
+   "p9-visits-used": 7,
+   "p9-progress-date": "11/18/2026"
+  },
+  "documents": {
+   "progress_note": "Progress note",
+   "plan_of_care": "Evaluation and plan of care"
+  }
+ },
+ "situations": [
+  "E3",
+  "E7",
+  "E15",
+  "E16",
+  "E6"
+ ]
+}

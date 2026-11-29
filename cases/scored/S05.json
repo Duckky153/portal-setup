@@ -1,0 +1,55 @@
+{
+ "id": "S05",
+ "set": "scored",
+ "situations": [
+  "E3",
+  "E7",
+  "E15",
+  "E16",
+  "E8",
+  "E18"
+ ],
+ "header": {
+  "patient_name": "Bryce Langholz",
+  "date_of_birth": "12/05/1998",
+  "member_id": "EX993426766",
+  "practice_name": "Sample Physical Therapy",
+  "contact_name": "Renata Silvestri",
+  "contact_phone": "555-0105",
+  "ordering_name": "Dr. Howard Tamberlane, MD",
+  "ordering_npi": "9161372989",
+  "rendering_name": "Esther Kallio, PT, DPT",
+  "rendering_npi": "9799817884"
+ },
+ "documents": {
+  "referral": "REFERRAL (SAMPLE)\nBryce Langholz, DOB December 5, 1998, member EX993426766\nSigned: November 5, 2026\nPT: evaluate and treat\nDx QHP6.2 left hip\n2x/wk x 9 wks\nOrdering: Howard Tamberlane, MD (NPI 9161372989)",
+  "plan_of_care": "Physical Therapy Evaluation & POC -- sample\nPt Bryce Langholz    DOB 1998-12-05\nEval date 2026-11-12    Main clinic\nHx: prior PT: none; plays club hockey 2x/wk\nObj: L hip IR 15, ext 5; SL bridge 10 sec; Y-balance L reach short\nFrequency 2x/wk x 9 wks with 3 units per visit\nStart 2026-12-08 - end 2027-02-08\nHEP: yes, start 2026-11-12\nEsther Kallio, PT, DPT    NPI 9799817884",
+  "progress_note": null,
+  "extra": null
+ },
+ "portal": {
+  "members": [
+   {
+    "first": "Bryce",
+    "last": "Langholz",
+    "dob": "12/05/1998",
+    "member_id": "EX993426766",
+    "plan": "Example Choice PPO",
+    "coverage_status": "active",
+    "coverage_through": "06/30/2027",
+    "reviewed_elsewhere": false,
+    "requests": []
+   }
+  ],
+  "providers": {
+   "9161372989": "Dr. Howard Tamberlane, MD",
+   "9799817884": "Esther Kallio, PT, DPT"
+  },
+  "reference": "EXR7085656",
+  "reviewer": "Sample Review Partners",
+  "notice": true,
+  "timeout": false,
+  "expired_code": false,
+  "extra_question": null
+ }
+}

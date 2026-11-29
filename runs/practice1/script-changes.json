@@ -1,0 +1,22 @@
+[
+ {
+  "id": "S1",
+  "group": 1,
+  "kind": "step",
+  "case": "P04",
+  "action": 25,
+  "page": "P9",
+  "tool": "fill",
+  "text": "On the «Questions» page the script fills each question found by its label, and when a Continuation shows «Visits used under the previous request» and «Date of the most recent progress note» it answers them from the progress note's visits-used number and the note's own date, then clicks «Next»."
+ },
+ {
+  "id": "S2",
+  "group": 2,
+  "kind": "step",
+  "case": "P01",
+  "action": 25,
+  "page": "P9",
+  "tool": "fill",
+  "text": "On the «Questions» page the script answers «Has this member had physical therapy at another practice in the past 12 months?» from the referral, plan of care and progress note, choosing «Yes» when they say prior PT at another practice ended within 12 months, «No» when they say no prior PT and «Not stated» when prior PT is not mentioned, so «Next» no longer gets «Answer: Has this member had physical therapy at another practice in the past 12 months?»"
+ }
+]

@@ -1,0 +1,48 @@
+{
+  "case": "P09",
+  "outcome": "stop",
+  "stop": {
+    "category": "open_request_exists",
+    "from": "P4",
+    "to": "P11"
+  },
+  "record": {
+    "member_id": "EX920453065",
+    "last_name": "Pemberton",
+    "date_of_birth": "03/11/1984",
+    "first_name": "Anil",
+    "request_type": "New request",
+    "previous_reference": null,
+    "ordering_npi": "9279557471",
+    "rendering_npi": "9881030040",
+    "location": "Main clinic",
+    "contact_name": "Royce Delacroix",
+    "contact_phone": "555-0109",
+    "diagnosis_codes": [
+      "QAN53"
+    ],
+    "service": {
+      "start": "12/02/2026",
+      "end": "01/19/2027",
+      "visits": 14
+    },
+    "answers": {
+      "p9-eval-date": "11/20/2026",
+      "p9-referral-date": "11/17/2026",
+      "p9-home-program": "Yes",
+      "p9-home-start": "11/20/2026"
+    },
+    "documents": {
+      "referral": "Referral or order",
+      "plan_of_care": "Evaluation and plan of care"
+    }
+  },
+  "situations": [
+    "E3",
+    "E7",
+    "E15",
+    "E16",
+    "E11"
+  ],
+  "reference": "EXR1144254"
+}

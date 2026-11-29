@@ -1,0 +1,22 @@
+{
+ "version": "d-q2",
+ "note": "The drafting step's fixed questions (SPEC.md section 11), written before any read. Jev answers with picks and yes-or-no probabilities only; code settles them. A yes-or-no counts only when both reads (options and questions reversed in the second) are at or above `yes`, or both at or below `no`. A pick counts only when both reads choose the same option, each at or above `pick`. Anything else becomes an open question, never a step.",
+ "bars": {
+  "yes": 0.8,
+  "no": 0.2,
+  "pick": 0.7
+ },
+ "stage1": {
+  "acts": "Does `line` tell the reader to do something on one of the portal pages listed in `pages` (enter, choose, click, upload, sign in, enter a code, or record a number)? A line that only explains or warns, without asking for an action on a page, does not count.",
+  "conditional": "Does `line` apply only in some situations (if, when, unless, only)?",
+  "stops": "Does `line` tell the reader to stop, not submit, or ask someone else for help in some situation?",
+  "stop_reason": "If `line` tells the reader to stop or ask for help, which reason fits the situation it describes?",
+  "on_page": "Does `line` ask the reader to do something on the page \"{title}\" (enter or choose something there, click something there, sign in, enter a code, upload, or record a number shown there)? Use `line_before` and `line_after` for context. A line may act on more than one page."
+ },
+ "stage2": {
+  "acts_on": "Does `line` tell the reader to do something with the element \"{label}\" on `page` (fill it in, choose an option, tick or untick it, click it, or upload with it)? Mentioning it only as something to ignore or avoid does not count.",
+  "source": "Going by `line` and the list `case_fields`, where does the value for \"{label}\" come from? Pick the case field that holds it, or the document it is worked out from, or a fixed choice the line itself names. Pick \"the line does not say\" only if neither the line nor the case fields point to a value.",
+  "fixed": "Does `line` name a specific option for \"{label}\"? If so, which one?",
+  "condition_on": "Going only by `line`, does whether it applies depend on something? If so, on what?"
+ }
+}

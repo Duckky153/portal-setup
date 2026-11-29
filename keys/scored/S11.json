@@ -1,0 +1,44 @@
+{
+ "case": "S11",
+ "reference": "EXR7000001",
+ "outcome": "submit",
+ "stop": null,
+ "record": {
+  "member_id": "EX123456782",
+  "last_name": "Pennock",
+  "date_of_birth": "04/18/1988",
+  "first_name": "Gerald",
+  "ordering_npi": "9000000015",
+  "rendering_npi": "9000000197",
+  "contact_name": "Paula Hendrikson",
+  "contact_phone": "555-0101",
+  "request_type": "New request",
+  "previous_reference": null,
+  "location": "Main clinic",
+  "diagnosis_codes": [
+   "QKZ14"
+  ],
+  "service": {
+   "start": "12/07/2026",
+   "end": "01/18/2027",
+   "visits": 12
+  },
+  "answers": {
+   "p9-eval-date": "11/23/2026",
+   "p9-referral-date": "11/20/2026",
+   "p9-home-program": "Yes",
+   "p9-home-start": "12/07/2026"
+  },
+  "documents": {
+   "referral": "Referral or order",
+   "plan_of_care": "Evaluation and plan of care"
+  }
+ },
+ "situations": [
+  "E3",
+  "E7",
+  "E15",
+  "E16",
+  "E4"
+ ]
+}

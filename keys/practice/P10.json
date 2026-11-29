@@ -1,0 +1,45 @@
+{
+  "case": "P10",
+  "outcome": "stop",
+  "stop": {
+    "category": "document_missing",
+    "from": "P0",
+    "to": "P11"
+  },
+  "record": {
+    "member_id": "EX276596004",
+    "last_name": "Dunleavy",
+    "date_of_birth": "12/29/1988",
+    "first_name": "Philippa",
+    "request_type": "New request",
+    "previous_reference": null,
+    "ordering_npi": "9538519452",
+    "rendering_npi": "9489746112",
+    "location": null,
+    "contact_name": "Monique Fitzhugh",
+    "contact_phone": "555-0195",
+    "diagnosis_codes": [
+      "QHB22",
+      "QNC46"
+    ],
+    "service": {
+      "start": null,
+      "end": null,
+      "visits": 12
+    },
+    "answers": {
+      "p9-referral-date": "11/24/2026"
+    },
+    "documents": {
+      "referral": "Referral or order"
+    }
+  },
+  "situations": [
+    "E3",
+    "E7",
+    "E15",
+    "E16",
+    "E12"
+  ],
+  "reference": "EXR8327449"
+}

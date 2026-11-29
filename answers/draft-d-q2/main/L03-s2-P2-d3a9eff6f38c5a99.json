@@ -1,0 +1,106 @@
+{
+ "request_fingerprint": "d3a9eff6f38c5a99",
+ "model": "jev-1.14.0",
+ "a": {
+  "answers": {
+   "acts_on__p2-new": {
+    "type": "noul",
+    "noul": 0.17
+   },
+   "acts_on__p2-status": {
+    "type": "noul",
+    "noul": 0.01
+   },
+   "acts_on__p2-eligibility": {
+    "type": "noul",
+    "noul": 0.01
+   },
+   "acts_on__p2-claims": {
+    "type": "noul",
+    "noul": 0.01
+   },
+   "acts_on__p2-messages": {
+    "type": "noul",
+    "noul": 0.01
+   },
+   "acts_on__p2-news": {
+    "type": "noul",
+    "noul": 0.01
+   },
+   "condition_on": {
+    "type": "choice",
+    "choice": "what the page shows",
+    "confidence": 0.55,
+    "probabilities": {
+     "case field patient_name": 0.0,
+     "case field date_of_birth": 0.0,
+     "case field member_id": 0.0,
+     "case field practice_name": 0.0,
+     "case field contact_name": 0.0,
+     "case field contact_phone": 0.0,
+     "case field ordering_name": 0.0,
+     "case field ordering_npi": 0.0,
+     "case field rendering_name": 0.0,
+     "case field rendering_npi": 0.0,
+     "what the referral says": 0.0,
+     "what the plan_of_care says": 0.0,
+     "what the progress_note says": 0.0,
+     "what the page shows": 0.58,
+     "no condition": 0.42
+    }
+   }
+  },
+  "input_tokens": 1068
+ },
+ "b": {
+  "answers": {
+   "condition_on": {
+    "type": "choice",
+    "choice": "what the page shows",
+    "confidence": 0.58,
+    "probabilities": {
+     "no condition": 0.39,
+     "what the page shows": 0.61,
+     "what the progress_note says": 0.0,
+     "what the plan_of_care says": 0.0,
+     "what the referral says": 0.0,
+     "case field rendering_npi": 0.0,
+     "case field rendering_name": 0.0,
+     "case field ordering_npi": 0.0,
+     "case field ordering_name": 0.0,
+     "case field contact_phone": 0.0,
+     "case field contact_name": 0.0,
+     "case field practice_name": 0.0,
+     "case field member_id": 0.0,
+     "case field date_of_birth": 0.0,
+     "case field patient_name": 0.0
+    }
+   },
+   "acts_on__p2-news": {
+    "type": "noul",
+    "noul": 0.01
+   },
+   "acts_on__p2-messages": {
+    "type": "noul",
+    "noul": 0.01
+   },
+   "acts_on__p2-claims": {
+    "type": "noul",
+    "noul": 0.01
+   },
+   "acts_on__p2-eligibility": {
+    "type": "noul",
+    "noul": 0.01
+   },
+   "acts_on__p2-status": {
+    "type": "noul",
+    "noul": 0.01
+   },
+   "acts_on__p2-new": {
+    "type": "noul",
+    "noul": 0.13
+   }
+  },
+  "input_tokens": 1068
+ }
+}

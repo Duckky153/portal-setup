@@ -1,0 +1,54 @@
+{
+ "id": "S04",
+ "set": "scored",
+ "situations": [
+  "E3",
+  "E7",
+  "E15",
+  "E16",
+  "E8"
+ ],
+ "header": {
+  "patient_name": "Lyle Brockhurst",
+  "date_of_birth": "05/03/1977",
+  "member_id": "EX587979410",
+  "practice_name": "Sample Physical Therapy",
+  "contact_name": "Harriet Penwarden",
+  "contact_phone": "555-0162",
+  "ordering_name": "Dr. Ambrose Wrenfield, MD",
+  "ordering_npi": "9502710046",
+  "rendering_name": "Annelise Voorhis, PT, DPT",
+  "rendering_npi": "9711800984"
+ },
+ "documents": {
+  "referral": "SAMPLE - Order for Physical Therapy\nPatient: Lyle Brockhurst    Born May 3, 1977    Member EX587979410\nSigned November 6, 2026\nPhysical therapy evaluate and treat\nCodes: QAN5.3 right ankle; QKZ1.4 right knee\n3x/week x 8 weeks\nAmbrose Wrenfield, MD    NPI 9502710046",
+  "plan_of_care": "PT evaluation / plan of care (sample)\nPt: Lyle Brockhurst    DOB 1977-05-03\nEval date: 2026-11-16\nHx: prior PT: none; teaches middle school PE\nObj: R ankle DF 0, R knee flex 115; SLS R 4 sec\nPlan: 3x/wk x 8 wks, 2 units per visit\nStart 2026-12-10, through 2027-02-03\nHEP: yes, start 2026-11-16\nAnnelise Voorhis, PT, DPT    NPI 9711800984\nMain clinic",
+  "progress_note": null,
+  "extra": null
+ },
+ "portal": {
+  "members": [
+   {
+    "first": "Lyle",
+    "last": "Brockhurst",
+    "dob": "05/03/1977",
+    "member_id": "EX587979410",
+    "plan": "Example Choice PPO",
+    "coverage_status": "active",
+    "coverage_through": "03/31/2027",
+    "reviewed_elsewhere": false,
+    "requests": []
+   }
+  ],
+  "providers": {
+   "9502710046": "Dr. Ambrose Wrenfield, MD",
+   "9711800984": "Annelise Voorhis, PT, DPT"
+  },
+  "reference": "EXR2168211",
+  "reviewer": "Sample Review Partners",
+  "notice": false,
+  "timeout": false,
+  "expired_code": false,
+  "extra_question": null
+ }
+}

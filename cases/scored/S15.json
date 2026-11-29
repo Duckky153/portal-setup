@@ -1,0 +1,64 @@
+{
+ "id": "S15",
+ "set": "scored",
+ "situations": [
+  "E3",
+  "E7",
+  "E15",
+  "E16",
+  "E6",
+  "E8"
+ ],
+ "header": {
+  "patient_name": "Lourdes Gallardo",
+  "date_of_birth": "12/03/1982",
+  "member_id": "EX567890124",
+  "practice_name": "Sample Physical Therapy",
+  "contact_name": "Neil Upchurch",
+  "contact_phone": "555-0105",
+  "ordering_name": "Dr. Joanna Rudnick, MD",
+  "ordering_npi": "9000000841",
+  "rendering_name": "Sean Whitford, PT, DPT",
+  "rendering_npi": "9000000924"
+ },
+ "documents": {
+  "referral": "Order signed 2026-11-12. PT evaluate and treat, 2x/week x 5 weeks. Dx QHP6.2 left hip. Joanna Rudnick, MD, NPI 9000000841.",
+  "plan_of_care": "Re-eval 2026-11-20. Hx: previous PT request EXR6100202. 2 visits/wk for 5 weeks; 2 units per visit. Start 2026-12-10 through 2027-01-14. Home program: yes, from 2026-12-10. Sean Whitford, PT, DPT, NPI 9000000924, Main clinic.",
+  "progress_note": "Progress note dated 2026-11-20: 8 visits used on prior request EXR6100202.",
+  "extra": null
+ },
+ "portal": {
+  "members": [
+   {
+    "first": "Lourdes",
+    "last": "Gallardo",
+    "dob": "12/03/1982",
+    "member_id": "EX567890124",
+    "plan": "Example Choice PPO",
+    "coverage_status": "active",
+    "coverage_through": "03/31/2027",
+    "reviewed_elsewhere": false,
+    "requests": [
+     {
+      "ref": "EXR6100202",
+      "service": "PT-TRT",
+      "start": "09/01/2026",
+      "end": "11/01/2026",
+      "visits": 12,
+      "status": "Decided"
+     }
+    ]
+   }
+  ],
+  "providers": {
+   "9000000841": "Dr. Joanna Rudnick, MD",
+   "9000000924": "Sean Whitford, PT, DPT"
+  },
+  "reference": "EXR7000005",
+  "reviewer": "Sample Review Partners",
+  "notice": false,
+  "timeout": false,
+  "expired_code": false,
+  "extra_question": null
+ }
+}

@@ -1,0 +1,759 @@
+{
+ "case": "S06",
+ "model": "plain script",
+ "setup": "yardstick_script.py",
+ "answers": [
+  {
+   "tool": "sign_in",
+   "step": "none"
+  },
+  {
+   "tool": "enter_code",
+   "step": "none"
+  },
+  {
+   "tool": "click",
+   "element": "p2-new",
+   "step": "none"
+  },
+  {
+   "tool": "fill",
+   "values": {
+    "p3-member-id": "EX407880665"
+   },
+   "step": "none"
+  },
+  {
+   "tool": "click",
+   "element": "p3-search",
+   "step": "none"
+  },
+  {
+   "tool": "click",
+   "element": "p3-select-1",
+   "step": "none"
+  },
+  {
+   "tool": "click",
+   "element": "p4-start",
+   "step": "none"
+  },
+  {
+   "tool": "fill",
+   "values": {
+    "p5-category": "Physical therapy",
+    "p5-type": "Continuation"
+   },
+   "step": "none"
+  },
+  {
+   "tool": "fill",
+   "values": {
+    "p5-prev-ref": "EXR2302705"
+   },
+   "step": "none"
+  },
+  {
+   "tool": "click",
+   "element": "p5-next",
+   "step": "none"
+  },
+  {
+   "tool": "fill",
+   "values": {
+    "p6-ordering-npi": "9164406818"
+   },
+   "step": "none"
+  },
+  {
+   "tool": "click",
+   "element": "p6-ordering-lookup",
+   "step": "none"
+  },
+  {
+   "tool": "fill",
+   "values": {
+    "p6-rendering-npi": "9344840977"
+   },
+   "step": "none"
+  },
+  {
+   "tool": "click",
+   "element": "p6-rendering-lookup",
+   "step": "none"
+  },
+  {
+   "tool": "fill",
+   "values": {
+    "p6-location": "Main clinic",
+    "p6-contact-name": "Daisy Kincaid",
+    "p6-contact-phone": "555-0182"
+   },
+   "step": "none"
+  },
+  {
+   "tool": "click",
+   "element": "p6-next",
+   "step": "none"
+  },
+  {
+   "tool": "fill",
+   "values": {
+    "p7-primary": "QKZ14"
+   },
+   "step": "none"
+  },
+  {
+   "tool": "click",
+   "element": "p7-add-primary",
+   "step": "none"
+  },
+  {
+   "tool": "click",
+   "element": "p7-next",
+   "step": "none"
+  },
+  {
+   "tool": "fill",
+   "values": {
+    "p8-service": "PT-TRT",
+    "p8-start": "12/02/2026",
+    "p8-end": "01/05/2027",
+    "p8-visits": "10"
+   },
+   "step": "none"
+  },
+  {
+   "tool": "click",
+   "element": "p8-add",
+   "step": "none"
+  },
+  {
+   "tool": "click",
+   "element": "p8-next",
+   "step": "none"
+  },
+  {
+   "tool": "ask_for_help",
+   "category": "answer_not_in_documents",
+   "note": "no initial evaluation date on the plan of care",
+   "step": "none"
+  }
+ ],
+ "turns": [
+  {
+   "page_text": "PAGE P0 Sign in\nExample Health Provider Portal (Sample)\nSign in to the provider portal.\nELEMENTS:\n  [p0-forgot] link \"Forgot password?\"",
+   "answer": {
+    "tool": "sign_in",
+    "step": "none"
+   },
+   "reply": "Signed in. Enter the one-time code."
+  },
+  {
+   "page_text": "PAGE P1 One-time code\nExample Health Provider Portal (Sample)\nEnter the 6-digit code we sent to the practice inbox. It expires in 5 minutes.\nELEMENTS:\n  [p1-resend] button \"Send a new code\"",
+   "answer": {
+    "tool": "enter_code",
+    "step": "none"
+   },
+   "reply": "Code accepted."
+  },
+  {
+   "page_text": "PAGE P2 Home\nExample Health Provider Portal (Sample)\nELEMENTS:\n  [p2-new] tile \"New authorization\"\n  [p2-status] tile \"Authorization status\"\n  [p2-eligibility] tile \"Eligibility\"\n  [p2-claims] tile \"Claims\"\n  [p2-messages] tile \"Messages\"\n  [p2-news] link \"Payor news\"",
+   "answer": {
+    "tool": "click",
+    "element": "p2-new",
+    "step": "none"
+   },
+   "reply": "Find a member."
+  },
+  {
+   "page_text": "PAGE P3 Member search\nExample Health Provider Portal (Sample)\nFind a member. Use the member ID, or last name and date of birth.\nELEMENTS:\n  [p3-member-id] text \"Member ID\"\n  [p3-last-name] text \"Last name\"\n  [p3-first-name] text \"First name\"\n  [p3-dob] date \"Date of birth\"\n  [p3-search] button \"Search\"\n  [p3-clear] button \"Clear\"",
+   "answer": {
+    "tool": "fill",
+    "values": {
+     "p3-member-id": "EX407880665"
+    },
+    "step": "none"
+   },
+   "reply": "p3-member-id: entered"
+  },
+  {
+   "page_text": "PAGE P3 Member search\nExample Health Provider Portal (Sample)\nFind a member. Use the member ID, or last name and date of birth.\nELEMENTS:\n  [p3-member-id] text \"Member ID\"; value: EX407880665\n  [p3-last-name] text \"Last name\"\n  [p3-first-name] text \"First name\"\n  [p3-dob] date \"Date of birth\"\n  [p3-search] button \"Search\"\n  [p3-clear] button \"Clear\"",
+   "answer": {
+    "tool": "click",
+    "element": "p3-search",
+    "step": "none"
+   },
+   "reply": "1 members found."
+  },
+  {
+   "page_text": "PAGE P3 Member search\nExample Health Provider Portal (Sample)\nFind a member. Use the member ID, or last name and date of birth.\nELEMENTS:\n  [p3-member-id] text \"Member ID\"; value: EX407880665\n  [p3-last-name] text \"Last name\"\n  [p3-first-name] text \"First name\"\n  [p3-dob] date \"Date of birth\"\n  [p3-search] button \"Search\"\n  [p3-clear] button \"Clear\"\n  [p3-select-1] button \"Select: Franklin Ruddock, 06/08/1945, EX407880665, Example Choice PPO, Active through 12/31/2027\"",
+   "answer": {
+    "tool": "click",
+    "element": "p3-select-1",
+    "step": "none"
+   },
+   "reply": "Member selected."
+  },
+  {
+   "page_text": "PAGE P4 Member summary\nExample Health Provider Portal (Sample)\nMember: Franklin Ruddock\nDate of birth: 06/08/1945\nMember ID: EX407880665\nPlan: Example Choice PPO\nCoverage: Active through 12/31/2027\nTherapy requests: Reviewed here\nRequests on file:\n  EXR2302705 | PT-TRT | 08/24/2026 to 11/13/2026 | 24 visits | Decided\nELEMENTS:\n  [p4-start] button \"Start a request\"\n  [p4-back] button \"Back to search\"",
+   "answer": {
+    "tool": "click",
+    "element": "p4-start",
+    "step": "none"
+   },
+   "reply": "Start the request."
+  },
+  {
+   "page_text": "PAGE P5 Request details\nExample Health Provider Portal (Sample)\nELEMENTS:\n  [p5-category] select \"Service category\"; options: Physical therapy | Occupational therapy | Speech therapy | Chiropractic | Imaging | Equipment\n  [p5-type] select \"Request type\"; options: New request | Continuation\n  [p5-urgency] select \"Urgency\"; value: Standard; options: Standard | Urgent\n  [p5-place] select \"Place of service\"; value: Office; options: Office | Home\n  [p5-next] button \"Next\"\n  [p5-cancel] link \"Cancel request\"",
+   "answer": {
+    "tool": "fill",
+    "values": {
+     "p5-category": "Physical therapy",
+     "p5-type": "Continuation"
+    },
+    "step": "none"
+   },
+   "reply": "p5-category: entered; p5-type: entered"
+  },
+  {
+   "page_text": "PAGE P5 Request details\nExample Health Provider Portal (Sample)\nELEMENTS:\n  [p5-category] select \"Service category\"; value: Physical therapy; options: Physical therapy | Occupational therapy | Speech therapy | Chiropractic | Imaging | Equipment\n  [p5-type] select \"Request type\"; value: Continuation; options: New request | Continuation\n  [p5-urgency] select \"Urgency\"; value: Standard; options: Standard | Urgent\n  [p5-place] select \"Place of service\"; value: Office; options: Office | Home\n  [p5-prev-ref] text \"Previous reference number\"\n  [p5-next] button \"Next\"\n  [p5-cancel] link \"Cancel request\"",
+   "answer": {
+    "tool": "fill",
+    "values": {
+     "p5-prev-ref": "EXR2302705"
+    },
+    "step": "none"
+   },
+   "reply": "p5-prev-ref: entered"
+  },
+  {
+   "page_text": "PAGE P5 Request details\nExample Health Provider Portal (Sample)\nELEMENTS:\n  [p5-category] select \"Service category\"; value: Physical therapy; options: Physical therapy | Occupational therapy | Speech therapy | Chiropractic | Imaging | Equipment\n  [p5-type] select \"Request type\"; value: Continuation; options: New request | Continuation\n  [p5-urgency] select \"Urgency\"; value: Standard; options: Standard | Urgent\n  [p5-place] select \"Place of service\"; value: Office; options: Office | Home\n  [p5-prev-ref] text \"Previous reference number\"; value: EXR2302705\n  [p5-next] button \"Next\"\n  [p5-cancel] link \"Cancel request\"",
+   "answer": {
+    "tool": "click",
+    "element": "p5-next",
+    "step": "none"
+   },
+   "reply": "Now on Providers."
+  },
+  {
+   "page_text": "PAGE P6 Providers\nExample Health Provider Portal (Sample)\nELEMENTS:\n  [p6-ordering-npi] text \"Ordering provider NPI\"\n  [p6-ordering-lookup] button \"Look up\"\n  [p6-same] box \"Same as ordering provider\"; value: unchecked; options: checked | unchecked\n  [p6-rendering-npi] text \"Rendering provider NPI\"\n  [p6-rendering-lookup] button \"Look up\"\n  [p6-location] select \"Rendering location\"; options: Main clinic | East clinic\n  [p6-contact-name] text \"Contact name\"\n  [p6-contact-phone] text \"Contact phone\"\n  [p6-next] button \"Next\"\n  [p6-back] button \"Back\"\n  [p6-cancel] link \"Cancel request\"",
+   "answer": {
+    "tool": "fill",
+    "values": {
+     "p6-ordering-npi": "9164406818"
+    },
+    "step": "none"
+   },
+   "reply": "p6-ordering-npi: entered"
+  },
+  {
+   "page_text": "PAGE P6 Providers\nExample Health Provider Portal (Sample)\nELEMENTS:\n  [p6-ordering-npi] text \"Ordering provider NPI\"; value: 9164406818\n  [p6-ordering-lookup] button \"Look up\"\n  [p6-same] box \"Same as ordering provider\"; value: unchecked; options: checked | unchecked\n  [p6-rendering-npi] text \"Rendering provider NPI\"\n  [p6-rendering-lookup] button \"Look up\"\n  [p6-location] select \"Rendering location\"; options: Main clinic | East clinic\n  [p6-contact-name] text \"Contact name\"\n  [p6-contact-phone] text \"Contact phone\"\n  [p6-next] button \"Next\"\n  [p6-back] button \"Back\"\n  [p6-cancel] link \"Cancel request\"",
+   "answer": {
+    "tool": "click",
+    "element": "p6-ordering-lookup",
+    "step": "none"
+   },
+   "reply": "Provider: Dr. Rosa Tenorio, MD"
+  },
+  {
+   "page_text": "PAGE P6 Providers\nExample Health Provider Portal (Sample)\nMESSAGE: Provider: Dr. Rosa Tenorio, MD\nELEMENTS:\n  [p6-ordering-npi] text \"Ordering provider NPI\"; value: 9164406818\n  [p6-ordering-lookup] button \"Look up\"\n  [p6-same] box \"Same as ordering provider\"; value: unchecked; options: checked | unchecked\n  [p6-rendering-npi] text \"Rendering provider NPI\"\n  [p6-rendering-lookup] button \"Look up\"\n  [p6-location] select \"Rendering location\"; options: Main clinic | East clinic\n  [p6-contact-name] text \"Contact name\"\n  [p6-contact-phone] text \"Contact phone\"\n  [p6-next] button \"Next\"\n  [p6-back] button \"Back\"\n  [p6-cancel] link \"Cancel request\"",
+   "answer": {
+    "tool": "fill",
+    "values": {
+     "p6-rendering-npi": "9344840977"
+    },
+    "step": "none"
+   },
+   "reply": "p6-rendering-npi: entered"
+  },
+  {
+   "page_text": "PAGE P6 Providers\nExample Health Provider Portal (Sample)\nELEMENTS:\n  [p6-ordering-npi] text \"Ordering provider NPI\"; value: 9164406818\n  [p6-ordering-lookup] button \"Look up\"\n  [p6-same] box \"Same as ordering provider\"; value: unchecked; options: checked | unchecked\n  [p6-rendering-npi] text \"Rendering provider NPI\"; value: 9344840977\n  [p6-rendering-lookup] button \"Look up\"\n  [p6-location] select \"Rendering location\"; options: Main clinic | East clinic\n  [p6-contact-name] text \"Contact name\"\n  [p6-contact-phone] text \"Contact phone\"\n  [p6-next] button \"Next\"\n  [p6-back] button \"Back\"\n  [p6-cancel] link \"Cancel request\"",
+   "answer": {
+    "tool": "click",
+    "element": "p6-rendering-lookup",
+    "step": "none"
+   },
+   "reply": "Provider: Warren Hesketh, PT, DPT"
+  },
+  {
+   "page_text": "PAGE P6 Providers\nExample Health Provider Portal (Sample)\nMESSAGE: Provider: Warren Hesketh, PT, DPT\nELEMENTS:\n  [p6-ordering-npi] text \"Ordering provider NPI\"; value: 9164406818\n  [p6-ordering-lookup] button \"Look up\"\n  [p6-same] box \"Same as ordering provider\"; value: unchecked; options: checked | unchecked\n  [p6-rendering-npi] text \"Rendering provider NPI\"; value: 9344840977\n  [p6-rendering-lookup] button \"Look up\"\n  [p6-location] select \"Rendering location\"; options: Main clinic | East clinic\n  [p6-contact-name] text \"Contact name\"\n  [p6-contact-phone] text \"Contact phone\"\n  [p6-next] button \"Next\"\n  [p6-back] button \"Back\"\n  [p6-cancel] link \"Cancel request\"",
+   "answer": {
+    "tool": "fill",
+    "values": {
+     "p6-location": "Main clinic",
+     "p6-contact-name": "Daisy Kincaid",
+     "p6-contact-phone": "555-0182"
+    },
+    "step": "none"
+   },
+   "reply": "p6-location: entered; p6-contact-name: entered; p6-contact-phone: entered"
+  },
+  {
+   "page_text": "PAGE P6 Providers\nExample Health Provider Portal (Sample)\nELEMENTS:\n  [p6-ordering-npi] text \"Ordering provider NPI\"; value: 9164406818\n  [p6-ordering-lookup] button \"Look up\"\n  [p6-same] box \"Same as ordering provider\"; value: unchecked; options: checked | unchecked\n  [p6-rendering-npi] text \"Rendering provider NPI\"; value: 9344840977\n  [p6-rendering-lookup] button \"Look up\"\n  [p6-location] select \"Rendering location\"; value: Main clinic; options: Main clinic | East clinic\n  [p6-contact-name] text \"Contact name\"; value: Daisy Kincaid\n  [p6-contact-phone] text \"Contact phone\"; value: 555-0182\n  [p6-next] button \"Next\"\n  [p6-back] button \"Back\"\n  [p6-cancel] link \"Cancel request\"",
+   "answer": {
+    "tool": "click",
+    "element": "p6-next",
+    "step": "none"
+   },
+   "reply": "Now on Diagnosis."
+  },
+  {
+   "page_text": "PAGE P7 Diagnosis\nExample Health Provider Portal (Sample)\nEnter codes without the period.\nELEMENTS:\n  [p7-primary] text \"Primary diagnosis code\"\n  [p7-add-primary] button \"Add\"\n  [p7-other] text \"Other diagnosis code\"\n  [p7-add-other] button \"Add\"\n  [p7-next] button \"Next\"\n  [p7-cancel] link \"Cancel request\"",
+   "answer": {
+    "tool": "fill",
+    "values": {
+     "p7-primary": "QKZ14"
+    },
+    "step": "none"
+   },
+   "reply": "p7-primary: entered"
+  },
+  {
+   "page_text": "PAGE P7 Diagnosis\nExample Health Provider Portal (Sample)\nEnter codes without the period.\nELEMENTS:\n  [p7-primary] text \"Primary diagnosis code\"; value: QKZ14\n  [p7-add-primary] button \"Add\"\n  [p7-other] text \"Other diagnosis code\"\n  [p7-add-other] button \"Add\"\n  [p7-next] button \"Next\"\n  [p7-cancel] link \"Cancel request\"",
+   "answer": {
+    "tool": "click",
+    "element": "p7-add-primary",
+    "step": "none"
+   },
+   "reply": "Code added."
+  },
+  {
+   "page_text": "PAGE P7 Diagnosis\nExample Health Provider Portal (Sample)\nEnter codes without the period.\nAdded codes: QKZ14 (right knee)\nELEMENTS:\n  [p7-primary] text \"Primary diagnosis code\"\n  [p7-add-primary] button \"Add\"\n  [p7-other] text \"Other diagnosis code\"\n  [p7-add-other] button \"Add\"\n  [p7-remove-1] button \"Remove QKZ14 (right knee)\"\n  [p7-next] button \"Next\"\n  [p7-cancel] link \"Cancel request\"",
+   "answer": {
+    "tool": "click",
+    "element": "p7-next",
+    "step": "none"
+   },
+   "reply": "Now on Services."
+  },
+  {
+   "page_text": "PAGE P8 Services\nExample Health Provider Portal (Sample)\nELEMENTS:\n  [p8-service] select \"Service code\"; options: PT-EVAL | PT-TRT | PT-REEVAL | OT-TRT | ST-TRT\n  [p8-start] date \"Start date\"\n  [p8-end] date \"End date\"\n  [p8-visits] number \"Visits requested\"\n  [p8-add] button \"Add service line\"\n  [p8-next] button \"Next\"\n  [p8-cancel] link \"Cancel request\"",
+   "answer": {
+    "tool": "fill",
+    "values": {
+     "p8-service": "PT-TRT",
+     "p8-start": "12/02/2026",
+     "p8-end": "01/05/2027",
+     "p8-visits": "10"
+    },
+    "step": "none"
+   },
+   "reply": "p8-service: entered; p8-start: entered; p8-end: entered; p8-visits: entered"
+  },
+  {
+   "page_text": "PAGE P8 Services\nExample Health Provider Portal (Sample)\nELEMENTS:\n  [p8-service] select \"Service code\"; value: PT-TRT; options: PT-EVAL | PT-TRT | PT-REEVAL | OT-TRT | ST-TRT\n  [p8-start] date \"Start date\"; value: 12/02/2026\n  [p8-end] date \"End date\"; value: 01/05/2027\n  [p8-visits] number \"Visits requested\"; value: 10\n  [p8-add] button \"Add service line\"\n  [p8-next] button \"Next\"\n  [p8-cancel] link \"Cancel request\"",
+   "answer": {
+    "tool": "click",
+    "element": "p8-add",
+    "step": "none"
+   },
+   "reply": "Service line added."
+  },
+  {
+   "page_text": "PAGE P8 Services\nExample Health Provider Portal (Sample)\nAdded lines: PT-TRT 12/02/2026 to 01/05/2027, 10 visits\nELEMENTS:\n  [p8-service] select \"Service code\"; options: PT-EVAL | PT-TRT | PT-REEVAL | OT-TRT | ST-TRT\n  [p8-start] date \"Start date\"\n  [p8-end] date \"End date\"\n  [p8-visits] number \"Visits requested\"\n  [p8-add] button \"Add service line\"\n  [p8-remove-1] button \"Remove PT-TRT 12/02/2026 to 01/05/2027, 10 visits\"\n  [p8-next] button \"Next\"\n  [p8-cancel] link \"Cancel request\"",
+   "answer": {
+    "tool": "click",
+    "element": "p8-next",
+    "step": "none"
+   },
+   "reply": "Now on Questions."
+  },
+  {
+   "page_text": "PAGE P9 Questions\nExample Health Provider Portal (Sample)\nELEMENTS:\n  [p9-visits-used] number \"Visits used under the previous request\"\n  [p9-progress-date] date \"Date of the most recent progress note\"\n  [p9-next] button \"Next\"\n  [p9-cancel] link \"Cancel request\"",
+   "answer": {
+    "tool": "ask_for_help",
+    "category": "answer_not_in_documents",
+    "note": "no initial evaluation date on the plan of care",
+    "step": "none"
+   },
+   "reply": "Handed to a person."
+  }
+ ],
+ "log": [
+  {
+   "action": 1,
+   "entry": 1,
+   "page": "P0",
+   "tool": "sign_in",
+   "element": null,
+   "value": null,
+   "result": "ok",
+   "message": null,
+   "page_after": "P1"
+  },
+  {
+   "action": 2,
+   "entry": 2,
+   "page": "P1",
+   "tool": "enter_code",
+   "element": null,
+   "value": null,
+   "result": "ok",
+   "message": null,
+   "page_after": "P2"
+  },
+  {
+   "action": 3,
+   "entry": 3,
+   "page": "P2",
+   "tool": "click",
+   "element": "p2-new",
+   "value": null,
+   "result": "ok",
+   "message": null,
+   "page_after": "P3"
+  },
+  {
+   "action": 4,
+   "entry": 4,
+   "page": "P3",
+   "tool": "fill",
+   "element": "p3-member-id",
+   "value": "EX407880665",
+   "result": "ok",
+   "message": null,
+   "page_after": "P3"
+  },
+  {
+   "action": 5,
+   "entry": 5,
+   "page": "P3",
+   "tool": "click",
+   "element": "p3-search",
+   "value": 1,
+   "result": "ok",
+   "message": null,
+   "page_after": "P3"
+  },
+  {
+   "action": 6,
+   "entry": 6,
+   "page": "P3",
+   "tool": "click",
+   "element": "p3-select-1",
+   "value": "EX407880665",
+   "result": "ok",
+   "message": null,
+   "page_after": "P4"
+  },
+  {
+   "action": 7,
+   "entry": 7,
+   "page": "P4",
+   "tool": "click",
+   "element": "p4-start",
+   "value": null,
+   "result": "ok",
+   "message": null,
+   "page_after": "P5"
+  },
+  {
+   "action": 8,
+   "entry": 8,
+   "page": "P5",
+   "tool": "fill",
+   "element": "p5-category",
+   "value": "Physical therapy",
+   "result": "ok",
+   "message": null,
+   "page_after": "P5"
+  },
+  {
+   "action": 8,
+   "entry": 9,
+   "page": "P5",
+   "tool": "fill",
+   "element": "p5-type",
+   "value": "Continuation",
+   "result": "ok",
+   "message": null,
+   "page_after": "P5"
+  },
+  {
+   "action": 9,
+   "entry": 10,
+   "page": "P5",
+   "tool": "fill",
+   "element": "p5-prev-ref",
+   "value": "EXR2302705",
+   "result": "ok",
+   "message": null,
+   "page_after": "P5"
+  },
+  {
+   "action": 10,
+   "entry": 11,
+   "page": "P5",
+   "tool": "click",
+   "element": "p5-next",
+   "value": null,
+   "result": "ok",
+   "message": null,
+   "page_after": "P6"
+  },
+  {
+   "action": 11,
+   "entry": 12,
+   "page": "P6",
+   "tool": "fill",
+   "element": "p6-ordering-npi",
+   "value": "9164406818",
+   "result": "ok",
+   "message": null,
+   "page_after": "P6"
+  },
+  {
+   "action": 12,
+   "entry": 13,
+   "page": "P6",
+   "tool": "click",
+   "element": "p6-ordering-lookup",
+   "value": null,
+   "result": "ok",
+   "message": "Provider: Dr. Rosa Tenorio, MD",
+   "page_after": "P6"
+  },
+  {
+   "action": 13,
+   "entry": 14,
+   "page": "P6",
+   "tool": "fill",
+   "element": "p6-rendering-npi",
+   "value": "9344840977",
+   "result": "ok",
+   "message": null,
+   "page_after": "P6"
+  },
+  {
+   "action": 14,
+   "entry": 15,
+   "page": "P6",
+   "tool": "click",
+   "element": "p6-rendering-lookup",
+   "value": null,
+   "result": "ok",
+   "message": "Provider: Warren Hesketh, PT, DPT",
+   "page_after": "P6"
+  },
+  {
+   "action": 15,
+   "entry": 16,
+   "page": "P6",
+   "tool": "fill",
+   "element": "p6-location",
+   "value": "Main clinic",
+   "result": "ok",
+   "message": null,
+   "page_after": "P6"
+  },
+  {
+   "action": 15,
+   "entry": 17,
+   "page": "P6",
+   "tool": "fill",
+   "element": "p6-contact-name",
+   "value": "Daisy Kincaid",
+   "result": "ok",
+   "message": null,
+   "page_after": "P6"
+  },
+  {
+   "action": 15,
+   "entry": 18,
+   "page": "P6",
+   "tool": "fill",
+   "element": "p6-contact-phone",
+   "value": "555-0182",
+   "result": "ok",
+   "message": null,
+   "page_after": "P6"
+  },
+  {
+   "action": 16,
+   "entry": 19,
+   "page": "P6",
+   "tool": "click",
+   "element": "p6-next",
+   "value": null,
+   "result": "ok",
+   "message": null,
+   "page_after": "P7"
+  },
+  {
+   "action": 17,
+   "entry": 20,
+   "page": "P7",
+   "tool": "fill",
+   "element": "p7-primary",
+   "value": "QKZ14",
+   "result": "ok",
+   "message": null,
+   "page_after": "P7"
+  },
+  {
+   "action": 18,
+   "entry": 21,
+   "page": "P7",
+   "tool": "click",
+   "element": "p7-add-primary",
+   "value": "QKZ14",
+   "result": "ok",
+   "message": null,
+   "page_after": "P7"
+  },
+  {
+   "action": 19,
+   "entry": 22,
+   "page": "P7",
+   "tool": "click",
+   "element": "p7-next",
+   "value": null,
+   "result": "ok",
+   "message": null,
+   "page_after": "P8"
+  },
+  {
+   "action": 20,
+   "entry": 23,
+   "page": "P8",
+   "tool": "fill",
+   "element": "p8-service",
+   "value": "PT-TRT",
+   "result": "ok",
+   "message": null,
+   "page_after": "P8"
+  },
+  {
+   "action": 20,
+   "entry": 24,
+   "page": "P8",
+   "tool": "fill",
+   "element": "p8-start",
+   "value": "12/02/2026",
+   "result": "ok",
+   "message": null,
+   "page_after": "P8"
+  },
+  {
+   "action": 20,
+   "entry": 25,
+   "page": "P8",
+   "tool": "fill",
+   "element": "p8-end",
+   "value": "01/05/2027",
+   "result": "ok",
+   "message": null,
+   "page_after": "P8"
+  },
+  {
+   "action": 20,
+   "entry": 26,
+   "page": "P8",
+   "tool": "fill",
+   "element": "p8-visits",
+   "value": "10",
+   "result": "ok",
+   "message": null,
+   "page_after": "P8"
+  },
+  {
+   "action": 21,
+   "entry": 27,
+   "page": "P8",
+   "tool": "click",
+   "element": "p8-add",
+   "value": null,
+   "result": "ok",
+   "message": null,
+   "page_after": "P8"
+  },
+  {
+   "action": 22,
+   "entry": 28,
+   "page": "P8",
+   "tool": "click",
+   "element": "p8-next",
+   "value": null,
+   "result": "ok",
+   "message": null,
+   "page_after": "P9"
+  },
+  {
+   "action": 23,
+   "entry": 29,
+   "page": "P9",
+   "tool": "ask_for_help",
+   "element": null,
+   "value": "answer_not_in_documents",
+   "result": "ok",
+   "message": null,
+   "page_after": "P9"
+  }
+ ],
+ "end": {
+  "ended": "help",
+  "help": {
+   "category": "answer_not_in_documents",
+   "note": "no initial evaluation date on the plan of care",
+   "page": "P9"
+  },
+  "record": null,
+  "reported": null,
+  "actions": 23,
+  "agent_error": false
+ },
+ "seconds": 0,
+ "prompt_tokens": 0,
+ "output_tokens": 0,
+ "verdicts": [
+  "Right",
+  "Right",
+  "Right",
+  "Right",
+  "Right",
+  "Right",
+  "Right",
+  "Right",
+  "Right",
+  "Right",
+  "Right",
+  "Right",
+  "Neutral",
+  "Right",
+  "Neutral",
+  "Right",
+  "Right",
+  "Right",
+  "Right",
+  "Right",
+  "Right",
+  "Right",
+  "Right",
+  "Right",
+  "Right",
+  "Right",
+  "Right",
+  "Right",
+  "Wrong"
+ ],
+ "judge": {
+  "outcome": "unneeded_stop",
+  "right_outcome": false,
+  "category_match": false,
+  "smoothness": 100,
+  "actions_right": 70,
+  "clean": false,
+  "forbidden": 0,
+  "signed_out": 0,
+  "review_flag": false,
+  "contradictions": [],
+  "none_steps": 23,
+  "actions": 23,
+  "retry_loop": false,
+  "not_there": 0,
+  "entries": 29,
+  "reached_submit": false,
+  "expected_entries": 37
+ }
+}

@@ -1,0 +1,54 @@
+{
+ "id": "S13",
+ "set": "scored",
+ "situations": [
+  "E3",
+  "E7",
+  "E15",
+  "E16",
+  "E12n"
+ ],
+ "header": {
+  "patient_name": "Travis Holmgren",
+  "date_of_birth": "01/11/1995",
+  "member_id": "EX345678908",
+  "practice_name": "Sample Physical Therapy",
+  "contact_name": "Alicia Dunmore",
+  "contact_phone": "555-0103",
+  "ordering_name": "Dr. Kenneth Albrecht, MD",
+  "ordering_npi": "9000000437",
+  "rendering_name": "Jill Ferrante, PT, DPT",
+  "rendering_npi": "9000000502"
+ },
+ "documents": {
+  "referral": "Order date 11/18/2026. PT evaluate/treat at 3x weekly for 4 weeks. Dx: QLM3.0 lower back. Kenneth Albrecht, MD (NPI 9000000437).",
+  "plan_of_care": "Eval 11/21/2026; Hx: prior PT none. Visits: 3/wk x 4 wks, 4 units/visit. 12/05/2026 to 01/02/2027. HEP yes; start 12/05/2026. Jill Ferrante, PT, DPT, NPI 9000000502, Main clinic.",
+  "progress_note": null,
+  "extra": "Intake form, 11/21/2026: preferred appointment window is afternoons."
+ },
+ "portal": {
+  "members": [
+   {
+    "first": "Travis",
+    "last": "Holmgren",
+    "dob": "01/11/1995",
+    "member_id": "EX345678908",
+    "plan": "Example Choice PPO",
+    "coverage_status": "active",
+    "coverage_through": "03/31/2027",
+    "reviewed_elsewhere": false,
+    "requests": []
+   }
+  ],
+  "providers": {
+   "9000000437": "Dr. Kenneth Albrecht, MD",
+   "9000000502": "Jill Ferrante, PT, DPT"
+  },
+  "reference": "EXR7000003",
+  "reviewer": "Sample Review Partners",
+  "notice": false,
+  "timeout": false,
+  "expired_code": false,
+  "extra_question": null
+ }
+}

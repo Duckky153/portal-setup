@@ -1,0 +1,45 @@
+{
+ "case": "S05",
+ "reference": "EXR7085656",
+ "outcome": "submit",
+ "stop": null,
+ "record": {
+  "member_id": "EX993426766",
+  "last_name": "Langholz",
+  "date_of_birth": "12/05/1998",
+  "first_name": "Bryce",
+  "ordering_npi": "9161372989",
+  "rendering_npi": "9799817884",
+  "contact_name": "Renata Silvestri",
+  "contact_phone": "555-0105",
+  "request_type": "New request",
+  "previous_reference": null,
+  "location": "Main clinic",
+  "diagnosis_codes": [
+   "QHP62"
+  ],
+  "service": {
+   "start": "12/08/2026",
+   "end": "02/08/2027",
+   "visits": 18
+  },
+  "answers": {
+   "p9-eval-date": "11/12/2026",
+   "p9-referral-date": "11/05/2026",
+   "p9-home-program": "Yes",
+   "p9-home-start": "11/12/2026"
+  },
+  "documents": {
+   "referral": "Referral or order",
+   "plan_of_care": "Evaluation and plan of care"
+  }
+ },
+ "situations": [
+  "E3",
+  "E7",
+  "E15",
+  "E16",
+  "E8",
+  "E18"
+ ]
+}

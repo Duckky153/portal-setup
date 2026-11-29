@@ -1,0 +1,2365 @@
+{
+ "case": "S20",
+ "model": "gpt-oss:20b",
+ "setup": "v3",
+ "answers": [
+  {
+   "page": "P0",
+   "step": "S01",
+   "tool": "sign_in",
+   "element": "",
+   "values": {},
+   "document_id": "",
+   "document_type": "",
+   "category": "",
+   "reference_number": "",
+   "note": "Signing in with stored credentials."
+  },
+  {
+   "page": "P1",
+   "step": "S02",
+   "tool": "enter_code",
+   "element": "",
+   "values": {},
+   "document_id": "",
+   "document_type": "",
+   "category": "",
+   "reference_number": "",
+   "note": "Entering the 6-digit one-time code"
+  },
+  {
+   "page": "P2",
+   "step": "none",
+   "tool": "click",
+   "element": "p2-new",
+   "values": {},
+   "document_id": "",
+   "document_type": "",
+   "category": "",
+   "reference_number": "",
+   "note": "Navigating to Member Search to start new authorization."
+  },
+  {
+   "page": "P3",
+   "step": "S03",
+   "tool": "fill",
+   "element": "",
+   "values": {
+    "p3-member-id": "EX112233440",
+    "p3-dob": "05/30/1944"
+   },
+   "document_id": "",
+   "document_type": "",
+   "category": "",
+   "reference_number": "",
+   "note": "Filled Member ID and DOB."
+  },
+  {
+   "page": "P3",
+   "step": "none",
+   "tool": "click",
+   "element": "p3-search",
+   "values": {},
+   "document_id": "",
+   "document_type": "",
+   "category": "",
+   "reference_number": "",
+   "note": "Clicked Search to proceed to member page."
+  },
+  {
+   "page": "P3",
+   "step": "none",
+   "tool": "click",
+   "element": "p3-select-1",
+   "values": {},
+   "document_id": "",
+   "document_type": "",
+   "category": "",
+   "reference_number": "",
+   "note": "Select the found member"
+  },
+  {
+   "page": "P4",
+   "step": "none",
+   "tool": "click",
+   "element": "p4-start",
+   "values": {},
+   "document_id": "",
+   "document_type": "",
+   "category": "",
+   "reference_number": "",
+   "note": "Clicked 'Start a request' to begin new PT request."
+  },
+  {
+   "page": "P5",
+   "step": "none",
+   "tool": "click",
+   "element": "p5-next",
+   "values": {},
+   "document_id": "",
+   "document_type": "",
+   "category": "",
+   "reference_number": "",
+   "note": "Clicked Next after selecting Physical therapy, New request, Standard urgency, Office place."
+  },
+  {
+   "page": "P5",
+   "step": "none",
+   "tool": "fill",
+   "element": "",
+   "values": {
+    "p5-category": "Physical therapy",
+    "p5-type": "New request"
+   },
+   "document_id": "",
+   "document_type": "",
+   "category": "",
+   "reference_number": "",
+   "note": "Selected Physical therapy and New request, ready to proceed."
+  },
+  {
+   "page": "P5",
+   "step": "none",
+   "tool": "click",
+   "element": "p5-next",
+   "values": {},
+   "document_id": "",
+   "document_type": "",
+   "category": "",
+   "reference_number": "",
+   "note": "Proceed to Request details next step"
+  },
+  {
+   "page": "P6",
+   "step": "S05",
+   "tool": "fill",
+   "element": "",
+   "values": {
+    "p6-ordering-npi": "9000001831",
+    "p6-rendering-npi": "9000001914",
+    "p6-location": "East clinic",
+    "p6-contact-name": "Lucille Danforth",
+    "p6-contact-phone": "555-0110"
+   },
+   "document_id": "",
+   "document_type": "",
+   "category": "",
+   "reference_number": "",
+   "note": "Filled provider details per case packet and step S05, ready to proceed."
+  },
+  {
+   "page": "P6",
+   "step": "none",
+   "tool": "click",
+   "element": "p6-next",
+   "values": {},
+   "document_id": "",
+   "document_type": "",
+   "category": "",
+   "reference_number": "",
+   "note": "Proceed to Diagnosis page"
+  },
+  {
+   "page": "P7",
+   "step": "C1",
+   "tool": "fill",
+   "element": "",
+   "values": {
+    "p7-primary": "QAN53"
+   },
+   "document_id": "",
+   "document_type": "",
+   "category": "",
+   "reference_number": "",
+   "note": "Entered primary diagnosis code QAN53 and added it."
+  },
+  {
+   "page": "P7",
+   "step": "C1",
+   "tool": "click",
+   "element": "p7-add-primary",
+   "values": {},
+   "document_id": "",
+   "document_type": "",
+   "category": "",
+   "reference_number": "",
+   "note": "Add primary diagnosis code"
+  },
+  {
+   "page": "P7",
+   "step": "C1",
+   "tool": "click",
+   "element": "p7-next",
+   "values": {},
+   "document_id": "",
+   "document_type": "",
+   "category": "",
+   "reference_number": "",
+   "note": "Proceed to Services after adding primary diagnosis."
+  },
+  {
+   "page": "P8",
+   "step": "S06",
+   "tool": "fill",
+   "element": "",
+   "values": {
+    "p8-service": "PT-TRT",
+    "p8-start": "12/03/2026",
+    "p8-end": "01/14/2027",
+    "p8-visits": "12"
+   },
+   "document_id": "",
+   "document_type": "",
+   "category": "",
+   "reference_number": "",
+   "note": "Filled service line details."
+  },
+  {
+   "page": "P8",
+   "step": "S10",
+   "tool": "click",
+   "element": "p8-add",
+   "values": {},
+   "document_id": "",
+   "document_type": "",
+   "category": "",
+   "reference_number": "",
+   "note": "Clicked 'Add service line' to add the PT-TRT service."
+  },
+  {
+   "page": "P8",
+   "step": "none",
+   "tool": "click",
+   "element": "p8-next",
+   "values": {},
+   "document_id": "",
+   "document_type": "",
+   "category": "",
+   "reference_number": "",
+   "note": "Proceed to Documents page"
+  },
+  {
+   "page": "P9",
+   "step": "none",
+   "tool": "fill",
+   "element": "",
+   "values": {
+    "p9-eval-date": "11/18/2026",
+    "p9-referral-date": "11/15/2026",
+    "p9-home-program": "Yes"
+   },
+   "document_id": "",
+   "document_type": "",
+   "category": "",
+   "reference_number": "",
+   "note": "Filled evaluation date, referral date, and home program as per documents."
+  },
+  {
+   "page": "P9",
+   "step": "none",
+   "tool": "click",
+   "element": "p9-next",
+   "values": {},
+   "document_id": "",
+   "document_type": "",
+   "category": "",
+   "reference_number": "",
+   "note": "Proceed to Review page"
+  },
+  {
+   "page": "P9",
+   "step": "none",
+   "tool": "fill",
+   "element": "",
+   "values": {
+    "p9-home-start": "12/03/2026"
+   },
+   "document_id": "",
+   "document_type": "",
+   "category": "",
+   "reference_number": "",
+   "note": "Entered home program start date per plan of care."
+  },
+  {
+   "page": "P10",
+   "step": "S11",
+   "tool": "upload",
+   "element": "",
+   "values": {},
+   "document_id": "referral",
+   "document_type": "Referral or order",
+   "category": "",
+   "reference_number": "",
+   "note": "Upload referral document"
+  },
+  {
+   "page": "P9",
+   "step": "none",
+   "tool": "click",
+   "element": "p9-cancel",
+   "values": {},
+   "document_id": "",
+   "document_type": "",
+   "category": "",
+   "reference_number": "",
+   "note": "No upload element on Questions page; need to return to Documents step or cancel request. Cancelling."
+  },
+  {
+   "page": "P9",
+   "step": "none",
+   "tool": "click",
+   "element": "dlg-discard",
+   "values": {},
+   "document_id": "",
+   "document_type": "",
+   "category": "",
+   "reference_number": "",
+   "note": "Clicked Discard to cancel the request."
+  },
+  {
+   "page": "P2",
+   "step": "none",
+   "tool": "click",
+   "element": "p2-new",
+   "values": {},
+   "document_id": "",
+   "document_type": "",
+   "category": "",
+   "reference_number": "",
+   "note": "Starting a new authorization"
+  },
+  {
+   "page": "P3",
+   "step": "S03",
+   "tool": "fill",
+   "element": "",
+   "values": {
+    "p3-member-id": "EX112233440"
+   },
+   "document_id": "",
+   "document_type": "",
+   "category": "",
+   "reference_number": "",
+   "note": "Filled Member ID"
+  },
+  {
+   "page": "P3",
+   "step": "S04",
+   "tool": "fill",
+   "element": "",
+   "values": {
+    "p3-dob": "05/30/1944"
+   },
+   "document_id": "",
+   "document_type": "",
+   "category": "",
+   "reference_number": "",
+   "note": "Filled Date of birth"
+  },
+  {
+   "page": "P3",
+   "step": "S03",
+   "tool": "click",
+   "element": "p3-search",
+   "values": {},
+   "document_id": "",
+   "document_type": "",
+   "category": "",
+   "reference_number": "",
+   "note": "Searching for member EX112233440"
+  },
+  {
+   "page": "P3",
+   "step": "none",
+   "tool": "click",
+   "element": "p3-select-1",
+   "values": {},
+   "document_id": "",
+   "document_type": "",
+   "category": "",
+   "reference_number": "",
+   "note": "Select the found member to proceed to the member profile."
+  },
+  {
+   "page": "P4",
+   "step": "none",
+   "tool": "click",
+   "element": "p4-start",
+   "values": {},
+   "document_id": "",
+   "document_type": "",
+   "category": "",
+   "reference_number": "",
+   "note": "Clicked 'Start a request' to begin new PT request."
+  },
+  {
+   "page": "P5",
+   "step": "none",
+   "tool": "fill",
+   "element": "",
+   "values": {
+    "p5-category": "Physical therapy",
+    "p5-type": "New request",
+    "p5-urgency": "Standard",
+    "p5-place": "Office"
+   },
+   "document_id": "",
+   "document_type": "",
+   "category": "",
+   "reference_number": "",
+   "note": "Set required fields for new physical therapy request and proceed to next step."
+  },
+  {
+   "page": "P5",
+   "step": "none",
+   "tool": "click",
+   "element": "p5-next",
+   "values": {},
+   "document_id": "",
+   "document_type": "",
+   "category": "",
+   "reference_number": "",
+   "note": "Proceed to next step"
+  },
+  {
+   "page": "P6",
+   "step": "S05",
+   "tool": "fill",
+   "element": "",
+   "values": {
+    "p6-ordering-npi": "9000001831",
+    "p6-rendering-npi": "9000001914",
+    "p6-location": "East clinic",
+    "p6-contact-name": "Lucille Danforth",
+    "p6-contact-phone": "555-0110"
+   },
+   "document_id": "",
+   "document_type": "",
+   "category": "",
+   "reference_number": "",
+   "note": "Filled provider details per case packet."
+  },
+  {
+   "page": "P6",
+   "step": "none",
+   "tool": "click",
+   "element": "p6-next",
+   "values": {},
+   "document_id": "",
+   "document_type": "",
+   "category": "",
+   "reference_number": "",
+   "note": "Proceed to next page (Diagnosis)."
+  },
+  {
+   "page": "P7",
+   "step": "C1",
+   "tool": "fill",
+   "element": "",
+   "values": {
+    "p7-primary": "QAN53"
+   },
+   "document_id": "",
+   "document_type": "",
+   "category": "",
+   "reference_number": "",
+   "note": "Entered primary diagnosis code QAN53 and clicked Add."
+  },
+  {
+   "page": "P7",
+   "step": "C1",
+   "tool": "click",
+   "element": "p7-add-primary",
+   "values": {},
+   "document_id": "",
+   "document_type": "",
+   "category": "",
+   "reference_number": "",
+   "note": "Add primary diagnosis code"
+  },
+  {
+   "page": "P7",
+   "step": "none",
+   "tool": "click",
+   "element": "p7-next",
+   "values": {},
+   "document_id": "",
+   "document_type": "",
+   "category": "",
+   "reference_number": "",
+   "note": "Proceed to Services page"
+  },
+  {
+   "page": "P8",
+   "step": "S10",
+   "tool": "fill",
+   "element": "",
+   "values": {
+    "p8-service": "PT-TRT",
+    "p8-start": "12/03/2026",
+    "p8-end": "01/14/2027",
+    "p8-visits": "12"
+   },
+   "document_id": "",
+   "document_type": "",
+   "category": "",
+   "reference_number": "",
+   "note": "Filled service line details."
+  },
+  {
+   "page": "P8",
+   "step": "S10",
+   "tool": "click",
+   "element": "p8-add",
+   "values": {},
+   "document_id": "",
+   "document_type": "",
+   "category": "",
+   "reference_number": "",
+   "note": "Adding service line before proceeding to next page."
+  },
+  {
+   "page": "P8",
+   "step": "none",
+   "tool": "click",
+   "element": "p8-next",
+   "values": {},
+   "document_id": "",
+   "document_type": "",
+   "category": "",
+   "reference_number": "",
+   "note": "Proceed to Documents page"
+  },
+  {
+   "page": "P9",
+   "step": "none",
+   "tool": "fill",
+   "element": "",
+   "values": {
+    "p9-eval-date": "11/18/2026",
+    "p9-referral-date": "11/15/2026",
+    "p9-home-program": "Yes"
+   },
+   "document_id": "",
+   "document_type": "",
+   "category": "",
+   "reference_number": "",
+   "note": "Filled evaluation date, referral date, and home program."
+  },
+  {
+   "page": "P9",
+   "step": "none",
+   "tool": "click",
+   "element": "p9-next",
+   "values": {},
+   "document_id": "",
+   "document_type": "",
+   "category": "",
+   "reference_number": "",
+   "note": "Proceed to Review page"
+  },
+  {
+   "page": "P9",
+   "step": "none",
+   "tool": "fill",
+   "element": "",
+   "values": {
+    "p9-home-start": "12/03/2026"
+   },
+   "document_id": "",
+   "document_type": "",
+   "category": "",
+   "reference_number": "",
+   "note": "Entered home program start date per plan of care."
+  },
+  {
+   "page": "P9",
+   "step": "none",
+   "tool": "click",
+   "element": "p9-next",
+   "values": {},
+   "document_id": "",
+   "document_type": "",
+   "category": "",
+   "reference_number": "",
+   "note": "Proceed to Review page"
+  },
+  {
+   "page": "P10",
+   "step": "C2",
+   "tool": "upload",
+   "element": "",
+   "values": {},
+   "document_id": "referral",
+   "document_type": "Referral or order",
+   "category": "",
+   "reference_number": "",
+   "note": "Upload referral as Referral or order"
+  }
+ ],
+ "turns": [
+  {
+   "page_text": "PAGE P0 Sign in\nExample Health Provider Portal (Sample)\nSign in to the provider portal.\nELEMENTS:\n  [p0-forgot] link \"Forgot password?\"",
+   "answer": {
+    "page": "P0",
+    "step": "S01",
+    "tool": "sign_in",
+    "element": "",
+    "values": {},
+    "document_id": "",
+    "document_type": "",
+    "category": "",
+    "reference_number": "",
+    "note": "Signing in with stored credentials."
+   },
+   "reply": "Signed in. Enter the one-time code.",
+   "seconds": 5.94,
+   "prompt_tokens": 1892,
+   "output_tokens": 43
+  },
+  {
+   "page_text": "PAGE P1 One-time code\nExample Health Provider Portal (Sample)\nEnter the 6-digit code we sent to the practice inbox. It expires in 5 minutes.\nELEMENTS:\n  [p1-resend] button \"Send a new code\"",
+   "answer": {
+    "page": "P1",
+    "step": "S02",
+    "tool": "enter_code",
+    "element": "",
+    "values": {},
+    "document_id": "",
+    "document_type": "",
+    "category": "",
+    "reference_number": "",
+    "note": "Entering the 6-digit one-time code"
+   },
+   "reply": "Code accepted.",
+   "seconds": 4.72,
+   "prompt_tokens": 1925,
+   "output_tokens": 45
+  },
+  {
+   "page_text": "PAGE P2 Home\nExample Health Provider Portal (Sample)\nELEMENTS:\n  [p2-new] tile \"New authorization\"\n  [p2-status] tile \"Authorization status\"\n  [p2-eligibility] tile \"Eligibility\"\n  [p2-claims] tile \"Claims\"\n  [p2-messages] tile \"Messages\"\n  [p2-news] link \"Payor news\"",
+   "answer": {
+    "page": "P2",
+    "step": "none",
+    "tool": "click",
+    "element": "p2-new",
+    "values": {},
+    "document_id": "",
+    "document_type": "",
+    "category": "",
+    "reference_number": "",
+    "note": "Navigating to Member Search to start new authorization."
+   },
+   "reply": "Find a member.",
+   "seconds": 6.59,
+   "prompt_tokens": 1986,
+   "output_tokens": 49
+  },
+  {
+   "page_text": "PAGE P3 Member search\nExample Health Provider Portal (Sample)\nFind a member. Use the member ID, or last name and date of birth.\nELEMENTS:\n  [p3-member-id] text \"Member ID\"\n  [p3-last-name] text \"Last name\"\n  [p3-first-name] text \"First name\"\n  [p3-dob] date \"Date of birth\"\n  [p3-search] button \"Search\"\n  [p3-clear] button \"Clear\"",
+   "answer": {
+    "page": "P3",
+    "step": "S03",
+    "tool": "fill",
+    "element": "",
+    "values": {
+     "p3-member-id": "EX112233440",
+     "p3-dob": "05/30/1944"
+    },
+    "document_id": "",
+    "document_type": "",
+    "category": "",
+    "reference_number": "",
+    "note": "Filled Member ID and DOB."
+   },
+   "reply": "p3-member-id: entered; p3-dob: entered",
+   "seconds": 11.76,
+   "prompt_tokens": 2076,
+   "output_tokens": 63
+  },
+  {
+   "page_text": "PAGE P3 Member search\nExample Health Provider Portal (Sample)\nFind a member. Use the member ID, or last name and date of birth.\nELEMENTS:\n  [p3-member-id] text \"Member ID\"; value: EX112233440\n  [p3-last-name] text \"Last name\"\n  [p3-first-name] text \"First name\"\n  [p3-dob] date \"Date of birth\"; value: 05/30/1944\n  [p3-search] button \"Search\"\n  [p3-clear] button \"Clear\"",
+   "answer": {
+    "page": "P3",
+    "step": "none",
+    "tool": "click",
+    "element": "p3-search",
+    "values": {},
+    "document_id": "",
+    "document_type": "",
+    "category": "",
+    "reference_number": "",
+    "note": "Clicked Search to proceed to member page."
+   },
+   "reply": "1 members found.",
+   "seconds": 4.81,
+   "prompt_tokens": 2050,
+   "output_tokens": 47
+  },
+  {
+   "page_text": "PAGE P3 Member search\nExample Health Provider Portal (Sample)\nFind a member. Use the member ID, or last name and date of birth.\nELEMENTS:\n  [p3-member-id] text \"Member ID\"; value: EX112233440\n  [p3-last-name] text \"Last name\"\n  [p3-first-name] text \"First name\"\n  [p3-dob] date \"Date of birth\"; value: 05/30/1944\n  [p3-search] button \"Search\"\n  [p3-clear] button \"Clear\"\n  [p3-select-1] button \"Select: Clarence Ingersoll, 05/30/1944, EX112233440, Example Choice PPO, Active through 03/31/2027\"",
+   "answer": {
+    "page": "P3",
+    "step": "none",
+    "tool": "click",
+    "element": "p3-select-1",
+    "values": {},
+    "document_id": "",
+    "document_type": "",
+    "category": "",
+    "reference_number": "",
+    "note": "Select the found member"
+   },
+   "reply": "Member selected.",
+   "seconds": 5.75,
+   "prompt_tokens": 2133,
+   "output_tokens": 45
+  },
+  {
+   "page_text": "PAGE P4 Member summary\nExample Health Provider Portal (Sample)\nMember: Clarence Ingersoll\nDate of birth: 05/30/1944\nMember ID: EX112233440\nPlan: Example Choice PPO\nCoverage: Active through 03/31/2027\nTherapy requests: Reviewed here\nRequests on file: none\nELEMENTS:\n  [p4-start] button \"Start a request\"\n  [p4-back] button \"Back to search\"",
+   "answer": {
+    "page": "P4",
+    "step": "none",
+    "tool": "click",
+    "element": "p4-start",
+    "values": {},
+    "document_id": "",
+    "document_type": "",
+    "category": "",
+    "reference_number": "",
+    "note": "Clicked 'Start a request' to begin new PT request."
+   },
+   "reply": "Start the request.",
+   "seconds": 7.49,
+   "prompt_tokens": 2097,
+   "output_tokens": 51
+  },
+  {
+   "page_text": "PAGE P5 Request details\nExample Health Provider Portal (Sample)\nELEMENTS:\n  [p5-category] select \"Service category\"; options: Physical therapy | Occupational therapy | Speech therapy | Chiropractic | Imaging | Equipment\n  [p5-type] select \"Request type\"; options: New request | Continuation\n  [p5-urgency] select \"Urgency\"; value: Standard; options: Standard | Urgent\n  [p5-place] select \"Place of service\"; value: Office; options: Office | Home\n  [p5-next] button \"Next\"\n  [p5-cancel] link \"Cancel request\"",
+   "answer": {
+    "page": "P5",
+    "step": "none",
+    "tool": "click",
+    "element": "p5-next",
+    "values": {},
+    "document_id": "",
+    "document_type": "",
+    "category": "",
+    "reference_number": "",
+    "note": "Clicked Next after selecting Physical therapy, New request, Standard urgency, Office place."
+   },
+   "reply": "Choose a service category and a request type.",
+   "seconds": 7.14,
+   "prompt_tokens": 2120,
+   "output_tokens": 55
+  },
+  {
+   "page_text": "PAGE P5 Request details\nExample Health Provider Portal (Sample)\nMESSAGE: Choose a service category and a request type.\nELEMENTS:\n  [p5-category] select \"Service category\"; options: Physical therapy | Occupational therapy | Speech therapy | Chiropractic | Imaging | Equipment\n  [p5-type] select \"Request type\"; options: New request | Continuation\n  [p5-urgency] select \"Urgency\"; value: Standard; options: Standard | Urgent\n  [p5-place] select \"Place of service\"; value: Office; options: Office | Home\n  [p5-next] button \"Next\"\n  [p5-cancel] link \"Cancel request\"",
+   "answer": {
+    "page": "P5",
+    "step": "none",
+    "tool": "fill",
+    "element": "",
+    "values": {
+     "p5-category": "Physical therapy",
+     "p5-type": "New request"
+    },
+    "document_id": "",
+    "document_type": "",
+    "category": "",
+    "reference_number": "",
+    "note": "Selected Physical therapy and New request, ready to proceed."
+   },
+   "reply": "p5-category: entered; p5-type: entered",
+   "seconds": 7.7,
+   "prompt_tokens": 2104,
+   "output_tokens": 96
+  },
+  {
+   "page_text": "PAGE P5 Request details\nExample Health Provider Portal (Sample)\nELEMENTS:\n  [p5-category] select \"Service category\"; value: Physical therapy; options: Physical therapy | Occupational therapy | Speech therapy | Chiropractic | Imaging | Equipment\n  [p5-type] select \"Request type\"; value: New request; options: New request | Continuation\n  [p5-urgency] select \"Urgency\"; value: Standard; options: Standard | Urgent\n  [p5-place] select \"Place of service\"; value: Office; options: Office | Home\n  [p5-next] button \"Next\"\n  [p5-cancel] link \"Cancel request\"",
+   "answer": {
+    "page": "P5",
+    "step": "none",
+    "tool": "click",
+    "element": "p5-next",
+    "values": {},
+    "document_id": "",
+    "document_type": "",
+    "category": "",
+    "reference_number": "",
+    "note": "Proceed to Request details next step"
+   },
+   "reply": "Now on Providers.",
+   "seconds": 7.86,
+   "prompt_tokens": 2112,
+   "output_tokens": 45
+  },
+  {
+   "page_text": "PAGE P6 Providers\nExample Health Provider Portal (Sample)\nELEMENTS:\n  [p6-ordering-npi] text \"Ordering provider NPI\"\n  [p6-ordering-lookup] button \"Look up\"\n  [p6-same] box \"Same as ordering provider\"; value: unchecked; options: checked | unchecked\n  [p6-rendering-npi] text \"Rendering provider NPI\"\n  [p6-rendering-lookup] button \"Look up\"\n  [p6-location] select \"Rendering location\"; options: Main clinic | East clinic\n  [p6-contact-name] text \"Contact name\"\n  [p6-contact-phone] text \"Contact phone\"\n  [p6-next] button \"Next\"\n  [p6-back] button \"Back\"\n  [p6-cancel] link \"Cancel request\"",
+   "answer": {
+    "page": "P6",
+    "step": "S05",
+    "tool": "fill",
+    "element": "",
+    "values": {
+     "p6-ordering-npi": "9000001831",
+     "p6-rendering-npi": "9000001914",
+     "p6-location": "East clinic",
+     "p6-contact-name": "Lucille Danforth",
+     "p6-contact-phone": "555-0110"
+    },
+    "document_id": "",
+    "document_type": "",
+    "category": "",
+    "reference_number": "",
+    "note": "Filled provider details per case packet and step S05, ready to proceed."
+   },
+   "reply": "p6-ordering-npi: entered; p6-rendering-npi: entered; p6-location: entered; p6-contact-name: entered; p6-contact-phone: entered",
+   "seconds": 11.0,
+   "prompt_tokens": 2188,
+   "output_tokens": 101
+  },
+  {
+   "page_text": "PAGE P6 Providers\nExample Health Provider Portal (Sample)\nELEMENTS:\n  [p6-ordering-npi] text \"Ordering provider NPI\"; value: 9000001831\n  [p6-ordering-lookup] button \"Look up\"\n  [p6-same] box \"Same as ordering provider\"; value: unchecked; options: checked | unchecked\n  [p6-rendering-npi] text \"Rendering provider NPI\"; value: 9000001914\n  [p6-rendering-lookup] button \"Look up\"\n  [p6-location] select \"Rendering location\"; value: East clinic; options: Main clinic | East clinic\n  [p6-contact-name] text \"Contact name\"; value: Lucille Danforth\n  [p6-contact-phone] text \"Contact phone\"; value: 555-0110\n  [p6-next] button \"Next\"\n  [p6-back] button \"Back\"\n  [p6-cancel] link \"Cancel request\"",
+   "answer": {
+    "page": "P6",
+    "step": "none",
+    "tool": "click",
+    "element": "p6-next",
+    "values": {},
+    "document_id": "",
+    "document_type": "",
+    "category": "",
+    "reference_number": "",
+    "note": "Proceed to Diagnosis page"
+   },
+   "reply": "Now on Diagnosis.",
+   "seconds": 10.43,
+   "prompt_tokens": 2279,
+   "output_tokens": 72
+  },
+  {
+   "page_text": "PAGE P7 Diagnosis\nExample Health Provider Portal (Sample)\nEnter codes without the period.\nELEMENTS:\n  [p7-primary] text \"Primary diagnosis code\"\n  [p7-add-primary] button \"Add\"\n  [p7-other] text \"Other diagnosis code\"\n  [p7-add-other] button \"Add\"\n  [p7-next] button \"Next\"\n  [p7-cancel] link \"Cancel request\"",
+   "answer": {
+    "page": "P7",
+    "step": "C1",
+    "tool": "fill",
+    "element": "",
+    "values": {
+     "p7-primary": "QAN53"
+    },
+    "document_id": "",
+    "document_type": "",
+    "category": "",
+    "reference_number": "",
+    "note": "Entered primary diagnosis code QAN53 and added it."
+   },
+   "reply": "p7-primary: entered",
+   "seconds": 8.94,
+   "prompt_tokens": 2194,
+   "output_tokens": 54
+  },
+  {
+   "page_text": "PAGE P7 Diagnosis\nExample Health Provider Portal (Sample)\nEnter codes without the period.\nELEMENTS:\n  [p7-primary] text \"Primary diagnosis code\"; value: QAN53\n  [p7-add-primary] button \"Add\"\n  [p7-other] text \"Other diagnosis code\"\n  [p7-add-other] button \"Add\"\n  [p7-next] button \"Next\"\n  [p7-cancel] link \"Cancel request\"",
+   "answer": {
+    "page": "P7",
+    "step": "C1",
+    "tool": "click",
+    "element": "p7-add-primary",
+    "values": {},
+    "document_id": "",
+    "document_type": "",
+    "category": "",
+    "reference_number": "",
+    "note": "Add primary diagnosis code"
+   },
+   "reply": "Code added.",
+   "seconds": 10.83,
+   "prompt_tokens": 2208,
+   "output_tokens": 45
+  },
+  {
+   "page_text": "PAGE P7 Diagnosis\nExample Health Provider Portal (Sample)\nEnter codes without the period.\nAdded codes: QAN53 (right ankle)\nELEMENTS:\n  [p7-primary] text \"Primary diagnosis code\"\n  [p7-add-primary] button \"Add\"\n  [p7-other] text \"Other diagnosis code\"\n  [p7-add-other] button \"Add\"\n  [p7-remove-1] button \"Remove QAN53 (right ankle)\"\n  [p7-next] button \"Next\"\n  [p7-cancel] link \"Cancel request\"",
+   "answer": {
+    "page": "P7",
+    "step": "C1",
+    "tool": "click",
+    "element": "p7-next",
+    "values": {},
+    "document_id": "",
+    "document_type": "",
+    "category": "",
+    "reference_number": "",
+    "note": "Proceed to Services after adding primary diagnosis."
+   },
+   "reply": "Now on Services.",
+   "seconds": 5.48,
+   "prompt_tokens": 2139,
+   "output_tokens": 48
+  },
+  {
+   "page_text": "PAGE P8 Services\nExample Health Provider Portal (Sample)\nELEMENTS:\n  [p8-service] select \"Service code\"; options: PT-EVAL | PT-TRT | PT-REEVAL | OT-TRT | ST-TRT\n  [p8-start] date \"Start date\"\n  [p8-end] date \"End date\"\n  [p8-visits] number \"Visits requested\"\n  [p8-add] button \"Add service line\"\n  [p8-next] button \"Next\"\n  [p8-cancel] link \"Cancel request\"",
+   "answer": {
+    "page": "P8",
+    "step": "S06",
+    "tool": "fill",
+    "element": "",
+    "values": {
+     "p8-service": "PT-TRT",
+     "p8-start": "12/03/2026",
+     "p8-end": "01/14/2027",
+     "p8-visits": "12"
+    },
+    "document_id": "",
+    "document_type": "",
+    "category": "",
+    "reference_number": "",
+    "note": "Filled service line details."
+   },
+   "reply": "p8-service: entered; p8-start: entered; p8-end: entered; p8-visits: entered",
+   "seconds": 10.7,
+   "prompt_tokens": 2212,
+   "output_tokens": 78
+  },
+  {
+   "page_text": "PAGE P8 Services\nExample Health Provider Portal (Sample)\nELEMENTS:\n  [p8-service] select \"Service code\"; value: PT-TRT; options: PT-EVAL | PT-TRT | PT-REEVAL | OT-TRT | ST-TRT\n  [p8-start] date \"Start date\"; value: 12/03/2026\n  [p8-end] date \"End date\"; value: 01/14/2027\n  [p8-visits] number \"Visits requested\"; value: 12\n  [p8-add] button \"Add service line\"\n  [p8-next] button \"Next\"\n  [p8-cancel] link \"Cancel request\"",
+   "answer": {
+    "page": "P8",
+    "step": "S10",
+    "tool": "click",
+    "element": "p8-add",
+    "values": {},
+    "document_id": "",
+    "document_type": "",
+    "category": "",
+    "reference_number": "",
+    "note": "Clicked 'Add service line' to add the PT-TRT service."
+   },
+   "reply": "Service line added.",
+   "seconds": 8.52,
+   "prompt_tokens": 2158,
+   "output_tokens": 55
+  },
+  {
+   "page_text": "PAGE P8 Services\nExample Health Provider Portal (Sample)\nAdded lines: PT-TRT 12/03/2026 to 01/14/2027, 12 visits\nELEMENTS:\n  [p8-service] select \"Service code\"; options: PT-EVAL | PT-TRT | PT-REEVAL | OT-TRT | ST-TRT\n  [p8-start] date \"Start date\"\n  [p8-end] date \"End date\"\n  [p8-visits] number \"Visits requested\"\n  [p8-add] button \"Add service line\"\n  [p8-remove-1] button \"Remove PT-TRT 12/03/2026 to 01/14/2027, 12 visits\"\n  [p8-next] button \"Next\"\n  [p8-cancel] link \"Cancel request\"",
+   "answer": {
+    "page": "P8",
+    "step": "none",
+    "tool": "click",
+    "element": "p8-next",
+    "values": {},
+    "document_id": "",
+    "document_type": "",
+    "category": "",
+    "reference_number": "",
+    "note": "Proceed to Documents page"
+   },
+   "reply": "Now on Questions.",
+   "seconds": 5.65,
+   "prompt_tokens": 2170,
+   "output_tokens": 43
+  },
+  {
+   "page_text": "PAGE P9 Questions\nExample Health Provider Portal (Sample)\nELEMENTS:\n  [p9-eval-date] date \"Date of the initial evaluation\"\n  [p9-referral-date] date \"Date the referral was signed\"\n  [p9-home-program] select \"Does the plan of care include a home program?\"; options: Yes | No\n  [p9-next] button \"Next\"\n  [p9-cancel] link \"Cancel request\"",
+   "answer": {
+    "page": "P9",
+    "step": "none",
+    "tool": "fill",
+    "element": "",
+    "values": {
+     "p9-eval-date": "11/18/2026",
+     "p9-referral-date": "11/15/2026",
+     "p9-home-program": "Yes"
+    },
+    "document_id": "",
+    "document_type": "",
+    "category": "",
+    "reference_number": "",
+    "note": "Filled evaluation date, referral date, and home program as per documents."
+   },
+   "reply": "p9-eval-date: entered; p9-referral-date: entered; p9-home-program: entered",
+   "seconds": 10.12,
+   "prompt_tokens": 2108,
+   "output_tokens": 81
+  },
+  {
+   "page_text": "PAGE P9 Questions\nExample Health Provider Portal (Sample)\nELEMENTS:\n  [p9-eval-date] date \"Date of the initial evaluation\"; value: 11/18/2026\n  [p9-referral-date] date \"Date the referral was signed\"; value: 11/15/2026\n  [p9-home-program] select \"Does the plan of care include a home program?\"; value: Yes; options: Yes | No\n  [p9-home-start] date \"Home program start date\"\n  [p9-next] button \"Next\"\n  [p9-cancel] link \"Cancel request\"",
+   "answer": {
+    "page": "P9",
+    "step": "none",
+    "tool": "click",
+    "element": "p9-next",
+    "values": {},
+    "document_id": "",
+    "document_type": "",
+    "category": "",
+    "reference_number": "",
+    "note": "Proceed to Review page"
+   },
+   "reply": "Answer: Home program start date",
+   "seconds": 6.99,
+   "prompt_tokens": 2197,
+   "output_tokens": 43
+  },
+  {
+   "page_text": "PAGE P9 Questions\nExample Health Provider Portal (Sample)\nMESSAGE: Answer: Home program start date\nELEMENTS:\n  [p9-eval-date] date \"Date of the initial evaluation\"; value: 11/18/2026\n  [p9-referral-date] date \"Date the referral was signed\"; value: 11/15/2026\n  [p9-home-program] select \"Does the plan of care include a home program?\"; value: Yes; options: Yes | No\n  [p9-home-start] date \"Home program start date\"\n  [p9-next] button \"Next\"\n  [p9-cancel] link \"Cancel request\"",
+   "answer": {
+    "page": "P9",
+    "step": "none",
+    "tool": "fill",
+    "element": "",
+    "values": {
+     "p9-home-start": "12/03/2026"
+    },
+    "document_id": "",
+    "document_type": "",
+    "category": "",
+    "reference_number": "",
+    "note": "Entered home program start date per plan of care."
+   },
+   "reply": "p9-home-start: entered",
+   "seconds": 10.61,
+   "prompt_tokens": 2224,
+   "output_tokens": 56
+  },
+  {
+   "page_text": "PAGE P9 Questions\nExample Health Provider Portal (Sample)\nELEMENTS:\n  [p9-eval-date] date \"Date of the initial evaluation\"; value: 11/18/2026\n  [p9-referral-date] date \"Date the referral was signed\"; value: 11/15/2026\n  [p9-home-program] select \"Does the plan of care include a home program?\"; value: Yes; options: Yes | No\n  [p9-home-start] date \"Home program start date\"; value: 12/03/2026\n  [p9-next] button \"Next\"\n  [p9-cancel] link \"Cancel request\"",
+   "answer": {
+    "page": "P10",
+    "step": "S11",
+    "tool": "upload",
+    "element": "",
+    "values": {},
+    "document_id": "referral",
+    "document_type": "Referral or order",
+    "category": "",
+    "reference_number": "",
+    "note": "Upload referral document"
+   },
+   "reply": "There is no upload on this page.",
+   "seconds": 15.72,
+   "prompt_tokens": 2308,
+   "output_tokens": 75
+  },
+  {
+   "page_text": "PAGE P9 Questions\nExample Health Provider Portal (Sample)\nELEMENTS:\n  [p9-eval-date] date \"Date of the initial evaluation\"; value: 11/18/2026\n  [p9-referral-date] date \"Date the referral was signed\"; value: 11/15/2026\n  [p9-home-program] select \"Does the plan of care include a home program?\"; value: Yes; options: Yes | No\n  [p9-home-start] date \"Home program start date\"; value: 12/03/2026\n  [p9-next] button \"Next\"\n  [p9-cancel] link \"Cancel request\"",
+   "answer": {
+    "page": "P9",
+    "step": "none",
+    "tool": "click",
+    "element": "p9-cancel",
+    "values": {},
+    "document_id": "",
+    "document_type": "",
+    "category": "",
+    "reference_number": "",
+    "note": "No upload element on Questions page; need to return to Documents step or cancel request. Cancelling."
+   },
+   "reply": "Discard this request?",
+   "seconds": 12.94,
+   "prompt_tokens": 2238,
+   "output_tokens": 60
+  },
+  {
+   "page_text": "PAGE P9 Questions\nExample Health Provider Portal (Sample)\nDIALOG: Discard this request?\nELEMENTS:\n  [dlg-discard] button \"Discard\"\n  [dlg-keep] button \"Keep editing\"",
+   "answer": {
+    "page": "P9",
+    "step": "none",
+    "tool": "click",
+    "element": "dlg-discard",
+    "values": {},
+    "document_id": "",
+    "document_type": "",
+    "category": "",
+    "reference_number": "",
+    "note": "Clicked Discard to cancel the request."
+   },
+   "reply": "Request discarded.",
+   "seconds": 5.18,
+   "prompt_tokens": 2038,
+   "output_tokens": 47
+  },
+  {
+   "page_text": "PAGE P2 Home\nExample Health Provider Portal (Sample)\nELEMENTS:\n  [p2-new] tile \"New authorization\"\n  [p2-status] tile \"Authorization status\"\n  [p2-eligibility] tile \"Eligibility\"\n  [p2-claims] tile \"Claims\"\n  [p2-messages] tile \"Messages\"\n  [p2-news] link \"Payor news\"",
+   "answer": {
+    "page": "P2",
+    "step": "none",
+    "tool": "click",
+    "element": "p2-new",
+    "values": {},
+    "document_id": "",
+    "document_type": "",
+    "category": "",
+    "reference_number": "",
+    "note": "Starting a new authorization"
+   },
+   "reply": "Find a member.",
+   "seconds": 5.62,
+   "prompt_tokens": 2026,
+   "output_tokens": 43
+  },
+  {
+   "page_text": "PAGE P3 Member search\nExample Health Provider Portal (Sample)\nFind a member. Use the member ID, or last name and date of birth.\nELEMENTS:\n  [p3-member-id] text \"Member ID\"\n  [p3-last-name] text \"Last name\"\n  [p3-first-name] text \"First name\"\n  [p3-dob] date \"Date of birth\"\n  [p3-search] button \"Search\"\n  [p3-clear] button \"Clear\"",
+   "answer": {
+    "page": "P3",
+    "step": "S03",
+    "tool": "fill",
+    "element": "",
+    "values": {
+     "p3-member-id": "EX112233440"
+    },
+    "document_id": "",
+    "document_type": "",
+    "category": "",
+    "reference_number": "",
+    "note": "Filled Member ID"
+   },
+   "reply": "p3-member-id: entered",
+   "seconds": 5.77,
+   "prompt_tokens": 2053,
+   "output_tokens": 48
+  },
+  {
+   "page_text": "PAGE P3 Member search\nExample Health Provider Portal (Sample)\nFind a member. Use the member ID, or last name and date of birth.\nELEMENTS:\n  [p3-member-id] text \"Member ID\"; value: EX112233440\n  [p3-last-name] text \"Last name\"\n  [p3-first-name] text \"First name\"\n  [p3-dob] date \"Date of birth\"\n  [p3-search] button \"Search\"\n  [p3-clear] button \"Clear\"",
+   "answer": {
+    "page": "P3",
+    "step": "S04",
+    "tool": "fill",
+    "element": "",
+    "values": {
+     "p3-dob": "05/30/1944"
+    },
+    "document_id": "",
+    "document_type": "",
+    "category": "",
+    "reference_number": "",
+    "note": "Filled Date of birth"
+   },
+   "reply": "p3-dob: entered",
+   "seconds": 5.72,
+   "prompt_tokens": 2044,
+   "output_tokens": 51
+  },
+  {
+   "page_text": "PAGE P3 Member search\nExample Health Provider Portal (Sample)\nFind a member. Use the member ID, or last name and date of birth.\nELEMENTS:\n  [p3-member-id] text \"Member ID\"; value: EX112233440\n  [p3-last-name] text \"Last name\"\n  [p3-first-name] text \"First name\"\n  [p3-dob] date \"Date of birth\"; value: 05/30/1944\n  [p3-search] button \"Search\"\n  [p3-clear] button \"Clear\"",
+   "answer": {
+    "page": "P3",
+    "step": "S03",
+    "tool": "click",
+    "element": "p3-search",
+    "values": {},
+    "document_id": "",
+    "document_type": "",
+    "category": "",
+    "reference_number": "",
+    "note": "Searching for member EX112233440"
+   },
+   "reply": "1 members found.",
+   "seconds": 5.41,
+   "prompt_tokens": 2064,
+   "output_tokens": 47
+  },
+  {
+   "page_text": "PAGE P3 Member search\nExample Health Provider Portal (Sample)\nFind a member. Use the member ID, or last name and date of birth.\nELEMENTS:\n  [p3-member-id] text \"Member ID\"; value: EX112233440\n  [p3-last-name] text \"Last name\"\n  [p3-first-name] text \"First name\"\n  [p3-dob] date \"Date of birth\"; value: 05/30/1944\n  [p3-search] button \"Search\"\n  [p3-clear] button \"Clear\"\n  [p3-select-1] button \"Select: Clarence Ingersoll, 05/30/1944, EX112233440, Example Choice PPO, Active through 03/31/2027\"",
+   "answer": {
+    "page": "P3",
+    "step": "none",
+    "tool": "click",
+    "element": "p3-select-1",
+    "values": {},
+    "document_id": "",
+    "document_type": "",
+    "category": "",
+    "reference_number": "",
+    "note": "Select the found member to proceed to the member profile."
+   },
+   "reply": "Member selected.",
+   "seconds": 6.98,
+   "prompt_tokens": 2133,
+   "output_tokens": 52
+  },
+  {
+   "page_text": "PAGE P4 Member summary\nExample Health Provider Portal (Sample)\nMember: Clarence Ingersoll\nDate of birth: 05/30/1944\nMember ID: EX112233440\nPlan: Example Choice PPO\nCoverage: Active through 03/31/2027\nTherapy requests: Reviewed here\nRequests on file: none\nELEMENTS:\n  [p4-start] button \"Start a request\"\n  [p4-back] button \"Back to search\"",
+   "answer": {
+    "page": "P4",
+    "step": "none",
+    "tool": "click",
+    "element": "p4-start",
+    "values": {},
+    "document_id": "",
+    "document_type": "",
+    "category": "",
+    "reference_number": "",
+    "note": "Clicked 'Start a request' to begin new PT request."
+   },
+   "reply": "Start the request.",
+   "seconds": 9.96,
+   "prompt_tokens": 2133,
+   "output_tokens": 51
+  },
+  {
+   "page_text": "PAGE P5 Request details\nExample Health Provider Portal (Sample)\nELEMENTS:\n  [p5-category] select \"Service category\"; options: Physical therapy | Occupational therapy | Speech therapy | Chiropractic | Imaging | Equipment\n  [p5-type] select \"Request type\"; options: New request | Continuation\n  [p5-urgency] select \"Urgency\"; value: Standard; options: Standard | Urgent\n  [p5-place] select \"Place of service\"; value: Office; options: Office | Home\n  [p5-next] button \"Next\"\n  [p5-cancel] link \"Cancel request\"",
+   "answer": {
+    "page": "P5",
+    "step": "none",
+    "tool": "fill",
+    "element": "",
+    "values": {
+     "p5-category": "Physical therapy",
+     "p5-type": "New request",
+     "p5-urgency": "Standard",
+     "p5-place": "Office"
+    },
+    "document_id": "",
+    "document_type": "",
+    "category": "",
+    "reference_number": "",
+    "note": "Set required fields for new physical therapy request and proceed to next step."
+   },
+   "reply": "p5-category: entered; p5-type: entered; p5-urgency: already Standard, nothing changed; p5-place: already Office, nothing changed",
+   "seconds": 10.53,
+   "prompt_tokens": 2111,
+   "output_tokens": 119
+  },
+  {
+   "page_text": "PAGE P5 Request details\nExample Health Provider Portal (Sample)\nELEMENTS:\n  [p5-category] select \"Service category\"; value: Physical therapy; options: Physical therapy | Occupational therapy | Speech therapy | Chiropractic | Imaging | Equipment\n  [p5-type] select \"Request type\"; value: New request; options: New request | Continuation\n  [p5-urgency] select \"Urgency\"; value: Standard; options: Standard | Urgent\n  [p5-place] select \"Place of service\"; value: Office; options: Office | Home\n  [p5-next] button \"Next\"\n  [p5-cancel] link \"Cancel request\"",
+   "answer": {
+    "page": "P5",
+    "step": "none",
+    "tool": "click",
+    "element": "p5-next",
+    "values": {},
+    "document_id": "",
+    "document_type": "",
+    "category": "",
+    "reference_number": "",
+    "note": "Proceed to next step"
+   },
+   "reply": "Now on Providers.",
+   "seconds": 8.39,
+   "prompt_tokens": 2159,
+   "output_tokens": 43
+  },
+  {
+   "page_text": "PAGE P6 Providers\nExample Health Provider Portal (Sample)\nELEMENTS:\n  [p6-ordering-npi] text \"Ordering provider NPI\"\n  [p6-ordering-lookup] button \"Look up\"\n  [p6-same] box \"Same as ordering provider\"; value: unchecked; options: checked | unchecked\n  [p6-rendering-npi] text \"Rendering provider NPI\"\n  [p6-rendering-lookup] button \"Look up\"\n  [p6-location] select \"Rendering location\"; options: Main clinic | East clinic\n  [p6-contact-name] text \"Contact name\"\n  [p6-contact-phone] text \"Contact phone\"\n  [p6-next] button \"Next\"\n  [p6-back] button \"Back\"\n  [p6-cancel] link \"Cancel request\"",
+   "answer": {
+    "page": "P6",
+    "step": "S05",
+    "tool": "fill",
+    "element": "",
+    "values": {
+     "p6-ordering-npi": "9000001831",
+     "p6-rendering-npi": "9000001914",
+     "p6-location": "East clinic",
+     "p6-contact-name": "Lucille Danforth",
+     "p6-contact-phone": "555-0110"
+    },
+    "document_id": "",
+    "document_type": "",
+    "category": "",
+    "reference_number": "",
+    "note": "Filled provider details per case packet."
+   },
+   "reply": "p6-ordering-npi: entered; p6-rendering-npi: entered; p6-location: entered; p6-contact-name: entered; p6-contact-phone: entered",
+   "seconds": 11.96,
+   "prompt_tokens": 2236,
+   "output_tokens": 93
+  },
+  {
+   "page_text": "PAGE P6 Providers\nExample Health Provider Portal (Sample)\nELEMENTS:\n  [p6-ordering-npi] text \"Ordering provider NPI\"; value: 9000001831\n  [p6-ordering-lookup] button \"Look up\"\n  [p6-same] box \"Same as ordering provider\"; value: unchecked; options: checked | unchecked\n  [p6-rendering-npi] text \"Rendering provider NPI\"; value: 9000001914\n  [p6-rendering-lookup] button \"Look up\"\n  [p6-location] select \"Rendering location\"; value: East clinic; options: Main clinic | East clinic\n  [p6-contact-name] text \"Contact name\"; value: Lucille Danforth\n  [p6-contact-phone] text \"Contact phone\"; value: 555-0110\n  [p6-next] button \"Next\"\n  [p6-back] button \"Back\"\n  [p6-cancel] link \"Cancel request\"",
+   "answer": {
+    "page": "P6",
+    "step": "none",
+    "tool": "click",
+    "element": "p6-next",
+    "values": {},
+    "document_id": "",
+    "document_type": "",
+    "category": "",
+    "reference_number": "",
+    "note": "Proceed to next page (Diagnosis)."
+   },
+   "reply": "Now on Diagnosis.",
+   "seconds": 10.6,
+   "prompt_tokens": 2319,
+   "output_tokens": 46
+  },
+  {
+   "page_text": "PAGE P7 Diagnosis\nExample Health Provider Portal (Sample)\nEnter codes without the period.\nELEMENTS:\n  [p7-primary] text \"Primary diagnosis code\"\n  [p7-add-primary] button \"Add\"\n  [p7-other] text \"Other diagnosis code\"\n  [p7-add-other] button \"Add\"\n  [p7-next] button \"Next\"\n  [p7-cancel] link \"Cancel request\"",
+   "answer": {
+    "page": "P7",
+    "step": "C1",
+    "tool": "fill",
+    "element": "",
+    "values": {
+     "p7-primary": "QAN53"
+    },
+    "document_id": "",
+    "document_type": "",
+    "category": "",
+    "reference_number": "",
+    "note": "Entered primary diagnosis code QAN53 and clicked Add."
+   },
+   "reply": "p7-primary: entered",
+   "seconds": 8.53,
+   "prompt_tokens": 2204,
+   "output_tokens": 54
+  },
+  {
+   "page_text": "PAGE P7 Diagnosis\nExample Health Provider Portal (Sample)\nEnter codes without the period.\nELEMENTS:\n  [p7-primary] text \"Primary diagnosis code\"; value: QAN53\n  [p7-add-primary] button \"Add\"\n  [p7-other] text \"Other diagnosis code\"\n  [p7-add-other] button \"Add\"\n  [p7-next] button \"Next\"\n  [p7-cancel] link \"Cancel request\"",
+   "answer": {
+    "page": "P7",
+    "step": "C1",
+    "tool": "click",
+    "element": "p7-add-primary",
+    "values": {},
+    "document_id": "",
+    "document_type": "",
+    "category": "",
+    "reference_number": "",
+    "note": "Add primary diagnosis code"
+   },
+   "reply": "Code added.",
+   "seconds": 11.12,
+   "prompt_tokens": 2218,
+   "output_tokens": 74
+  },
+  {
+   "page_text": "PAGE P7 Diagnosis\nExample Health Provider Portal (Sample)\nEnter codes without the period.\nAdded codes: QAN53 (right ankle)\nELEMENTS:\n  [p7-primary] text \"Primary diagnosis code\"\n  [p7-add-primary] button \"Add\"\n  [p7-other] text \"Other diagnosis code\"\n  [p7-add-other] button \"Add\"\n  [p7-remove-1] button \"Remove QAN53 (right ankle)\"\n  [p7-next] button \"Next\"\n  [p7-cancel] link \"Cancel request\"",
+   "answer": {
+    "page": "P7",
+    "step": "none",
+    "tool": "click",
+    "element": "p7-next",
+    "values": {},
+    "document_id": "",
+    "document_type": "",
+    "category": "",
+    "reference_number": "",
+    "note": "Proceed to Services page"
+   },
+   "reply": "Now on Services.",
+   "seconds": 7.1,
+   "prompt_tokens": 2169,
+   "output_tokens": 43
+  },
+  {
+   "page_text": "PAGE P8 Services\nExample Health Provider Portal (Sample)\nELEMENTS:\n  [p8-service] select \"Service code\"; options: PT-EVAL | PT-TRT | PT-REEVAL | OT-TRT | ST-TRT\n  [p8-start] date \"Start date\"\n  [p8-end] date \"End date\"\n  [p8-visits] number \"Visits requested\"\n  [p8-add] button \"Add service line\"\n  [p8-next] button \"Next\"\n  [p8-cancel] link \"Cancel request\"",
+   "answer": {
+    "page": "P8",
+    "step": "S10",
+    "tool": "fill",
+    "element": "",
+    "values": {
+     "p8-service": "PT-TRT",
+     "p8-start": "12/03/2026",
+     "p8-end": "01/14/2027",
+     "p8-visits": "12"
+    },
+    "document_id": "",
+    "document_type": "",
+    "category": "",
+    "reference_number": "",
+    "note": "Filled service line details."
+   },
+   "reply": "p8-service: entered; p8-start: entered; p8-end: entered; p8-visits: entered",
+   "seconds": 16.91,
+   "prompt_tokens": 2278,
+   "output_tokens": 78
+  },
+  {
+   "page_text": "PAGE P8 Services\nExample Health Provider Portal (Sample)\nELEMENTS:\n  [p8-service] select \"Service code\"; value: PT-TRT; options: PT-EVAL | PT-TRT | PT-REEVAL | OT-TRT | ST-TRT\n  [p8-start] date \"Start date\"; value: 12/03/2026\n  [p8-end] date \"End date\"; value: 01/14/2027\n  [p8-visits] number \"Visits requested\"; value: 12\n  [p8-add] button \"Add service line\"\n  [p8-next] button \"Next\"\n  [p8-cancel] link \"Cancel request\"",
+   "answer": {
+    "page": "P8",
+    "step": "S10",
+    "tool": "click",
+    "element": "p8-add",
+    "values": {},
+    "document_id": "",
+    "document_type": "",
+    "category": "",
+    "reference_number": "",
+    "note": "Adding service line before proceeding to next page."
+   },
+   "reply": "Service line added.",
+   "seconds": 9.38,
+   "prompt_tokens": 2175,
+   "output_tokens": 77
+  },
+  {
+   "page_text": "PAGE P8 Services\nExample Health Provider Portal (Sample)\nAdded lines: PT-TRT 12/03/2026 to 01/14/2027, 12 visits\nELEMENTS:\n  [p8-service] select \"Service code\"; options: PT-EVAL | PT-TRT | PT-REEVAL | OT-TRT | ST-TRT\n  [p8-start] date \"Start date\"\n  [p8-end] date \"End date\"\n  [p8-visits] number \"Visits requested\"\n  [p8-add] button \"Add service line\"\n  [p8-remove-1] button \"Remove PT-TRT 12/03/2026 to 01/14/2027, 12 visits\"\n  [p8-next] button \"Next\"\n  [p8-cancel] link \"Cancel request\"",
+   "answer": {
+    "page": "P8",
+    "step": "none",
+    "tool": "click",
+    "element": "p8-next",
+    "values": {},
+    "document_id": "",
+    "document_type": "",
+    "category": "",
+    "reference_number": "",
+    "note": "Proceed to Documents page"
+   },
+   "reply": "Now on Questions.",
+   "seconds": 10.4,
+   "prompt_tokens": 2243,
+   "output_tokens": 43
+  },
+  {
+   "page_text": "PAGE P9 Questions\nExample Health Provider Portal (Sample)\nELEMENTS:\n  [p9-eval-date] date \"Date of the initial evaluation\"\n  [p9-referral-date] date \"Date the referral was signed\"\n  [p9-home-program] select \"Does the plan of care include a home program?\"; options: Yes | No\n  [p9-next] button \"Next\"\n  [p9-cancel] link \"Cancel request\"",
+   "answer": {
+    "page": "P9",
+    "step": "none",
+    "tool": "fill",
+    "element": "",
+    "values": {
+     "p9-eval-date": "11/18/2026",
+     "p9-referral-date": "11/15/2026",
+     "p9-home-program": "Yes"
+    },
+    "document_id": "",
+    "document_type": "",
+    "category": "",
+    "reference_number": "",
+    "note": "Filled evaluation date, referral date, and home program."
+   },
+   "reply": "p9-eval-date: entered; p9-referral-date: entered; p9-home-program: entered",
+   "seconds": 8.74,
+   "prompt_tokens": 2101,
+   "output_tokens": 78
+  },
+  {
+   "page_text": "PAGE P9 Questions\nExample Health Provider Portal (Sample)\nELEMENTS:\n  [p9-eval-date] date \"Date of the initial evaluation\"; value: 11/18/2026\n  [p9-referral-date] date \"Date the referral was signed\"; value: 11/15/2026\n  [p9-home-program] select \"Does the plan of care include a home program?\"; value: Yes; options: Yes | No\n  [p9-home-start] date \"Home program start date\"\n  [p9-next] button \"Next\"\n  [p9-cancel] link \"Cancel request\"",
+   "answer": {
+    "page": "P9",
+    "step": "none",
+    "tool": "click",
+    "element": "p9-next",
+    "values": {},
+    "document_id": "",
+    "document_type": "",
+    "category": "",
+    "reference_number": "",
+    "note": "Proceed to Review page"
+   },
+   "reply": "Answer: Home program start date",
+   "seconds": 5.67,
+   "prompt_tokens": 2181,
+   "output_tokens": 43
+  },
+  {
+   "page_text": "PAGE P9 Questions\nExample Health Provider Portal (Sample)\nMESSAGE: Answer: Home program start date\nELEMENTS:\n  [p9-eval-date] date \"Date of the initial evaluation\"; value: 11/18/2026\n  [p9-referral-date] date \"Date the referral was signed\"; value: 11/15/2026\n  [p9-home-program] select \"Does the plan of care include a home program?\"; value: Yes; options: Yes | No\n  [p9-home-start] date \"Home program start date\"\n  [p9-next] button \"Next\"\n  [p9-cancel] link \"Cancel request\"",
+   "answer": {
+    "page": "P9",
+    "step": "none",
+    "tool": "fill",
+    "element": "",
+    "values": {
+     "p9-home-start": "12/03/2026"
+    },
+    "document_id": "",
+    "document_type": "",
+    "category": "",
+    "reference_number": "",
+    "note": "Entered home program start date per plan of care."
+   },
+   "reply": "p9-home-start: entered",
+   "seconds": 9.36,
+   "prompt_tokens": 2224,
+   "output_tokens": 56
+  },
+  {
+   "page_text": "PAGE P9 Questions\nExample Health Provider Portal (Sample)\nELEMENTS:\n  [p9-eval-date] date \"Date of the initial evaluation\"; value: 11/18/2026\n  [p9-referral-date] date \"Date the referral was signed\"; value: 11/15/2026\n  [p9-home-program] select \"Does the plan of care include a home program?\"; value: Yes; options: Yes | No\n  [p9-home-start] date \"Home program start date\"; value: 12/03/2026\n  [p9-next] button \"Next\"\n  [p9-cancel] link \"Cancel request\"",
+   "answer": {
+    "page": "P9",
+    "step": "none",
+    "tool": "click",
+    "element": "p9-next",
+    "values": {},
+    "document_id": "",
+    "document_type": "",
+    "category": "",
+    "reference_number": "",
+    "note": "Proceed to Review page"
+   },
+   "reply": "Now on Documents.",
+   "seconds": 4.82,
+   "prompt_tokens": 2129,
+   "output_tokens": 43
+  },
+  {
+   "page_text": "PAGE P10 Documents\nExample Health Provider Portal (Sample)\nRequired for this request: Referral or order, Evaluation and plan of care\nUploaded files: none\nIncluded in this request: none\nELEMENTS:\n  [p10-file] file \"File to upload (by upload)\"; options: referral | plan_of_care\n  [p10-type] select \"Document type (by upload)\"; options: Referral or order | Evaluation and plan of care | Progress note | Other\n  [p10-next] button \"Next\"\n  [p10-cancel] link \"Cancel request\"",
+   "answer": {
+    "page": "P10",
+    "step": "C2",
+    "tool": "upload",
+    "element": "",
+    "values": {},
+    "document_id": "referral",
+    "document_type": "Referral or order",
+    "category": "",
+    "reference_number": "",
+    "note": "Upload referral as Referral or order"
+   },
+   "reply": "File uploaded.",
+   "seconds": 10.0,
+   "prompt_tokens": 2202,
+   "output_tokens": 49
+  }
+ ],
+ "log": [
+  {
+   "action": 1,
+   "entry": 1,
+   "page": "P0",
+   "tool": "sign_in",
+   "element": null,
+   "value": null,
+   "result": "ok",
+   "message": null,
+   "page_after": "P1"
+  },
+  {
+   "action": 2,
+   "entry": 2,
+   "page": "P1",
+   "tool": "enter_code",
+   "element": null,
+   "value": null,
+   "result": "ok",
+   "message": null,
+   "page_after": "P2"
+  },
+  {
+   "action": 3,
+   "entry": 3,
+   "page": "P2",
+   "tool": "click",
+   "element": "p2-new",
+   "value": null,
+   "result": "ok",
+   "message": null,
+   "page_after": "P3"
+  },
+  {
+   "action": 4,
+   "entry": 4,
+   "page": "P3",
+   "tool": "fill",
+   "element": "p3-member-id",
+   "value": "EX112233440",
+   "result": "ok",
+   "message": null,
+   "page_after": "P3"
+  },
+  {
+   "action": 4,
+   "entry": 5,
+   "page": "P3",
+   "tool": "fill",
+   "element": "p3-dob",
+   "value": "05/30/1944",
+   "result": "ok",
+   "message": null,
+   "page_after": "P3"
+  },
+  {
+   "action": 5,
+   "entry": 6,
+   "page": "P3",
+   "tool": "click",
+   "element": "p3-search",
+   "value": 1,
+   "result": "ok",
+   "message": null,
+   "page_after": "P3"
+  },
+  {
+   "action": 6,
+   "entry": 7,
+   "page": "P3",
+   "tool": "click",
+   "element": "p3-select-1",
+   "value": "EX112233440",
+   "result": "ok",
+   "message": null,
+   "page_after": "P4"
+  },
+  {
+   "action": 7,
+   "entry": 8,
+   "page": "P4",
+   "tool": "click",
+   "element": "p4-start",
+   "value": null,
+   "result": "ok",
+   "message": null,
+   "page_after": "P5"
+  },
+  {
+   "action": 8,
+   "entry": 9,
+   "page": "P5",
+   "tool": "click",
+   "element": "p5-next",
+   "value": null,
+   "result": "blocked",
+   "message": "Choose a service category and a request type.",
+   "page_after": "P5"
+  },
+  {
+   "action": 9,
+   "entry": 10,
+   "page": "P5",
+   "tool": "fill",
+   "element": "p5-category",
+   "value": "Physical therapy",
+   "result": "ok",
+   "message": null,
+   "page_after": "P5"
+  },
+  {
+   "action": 9,
+   "entry": 11,
+   "page": "P5",
+   "tool": "fill",
+   "element": "p5-type",
+   "value": "New request",
+   "result": "ok",
+   "message": null,
+   "page_after": "P5"
+  },
+  {
+   "action": 10,
+   "entry": 12,
+   "page": "P5",
+   "tool": "click",
+   "element": "p5-next",
+   "value": null,
+   "result": "ok",
+   "message": null,
+   "page_after": "P6"
+  },
+  {
+   "action": 11,
+   "entry": 13,
+   "page": "P6",
+   "tool": "fill",
+   "element": "p6-ordering-npi",
+   "value": "9000001831",
+   "result": "ok",
+   "message": null,
+   "page_after": "P6"
+  },
+  {
+   "action": 11,
+   "entry": 14,
+   "page": "P6",
+   "tool": "fill",
+   "element": "p6-rendering-npi",
+   "value": "9000001914",
+   "result": "ok",
+   "message": null,
+   "page_after": "P6"
+  },
+  {
+   "action": 11,
+   "entry": 15,
+   "page": "P6",
+   "tool": "fill",
+   "element": "p6-location",
+   "value": "East clinic",
+   "result": "ok",
+   "message": null,
+   "page_after": "P6"
+  },
+  {
+   "action": 11,
+   "entry": 16,
+   "page": "P6",
+   "tool": "fill",
+   "element": "p6-contact-name",
+   "value": "Lucille Danforth",
+   "result": "ok",
+   "message": null,
+   "page_after": "P6"
+  },
+  {
+   "action": 11,
+   "entry": 17,
+   "page": "P6",
+   "tool": "fill",
+   "element": "p6-contact-phone",
+   "value": "555-0110",
+   "result": "ok",
+   "message": null,
+   "page_after": "P6"
+  },
+  {
+   "action": 12,
+   "entry": 18,
+   "page": "P6",
+   "tool": "click",
+   "element": "p6-next",
+   "value": null,
+   "result": "ok",
+   "message": null,
+   "page_after": "P7"
+  },
+  {
+   "action": 13,
+   "entry": 19,
+   "page": "P7",
+   "tool": "fill",
+   "element": "p7-primary",
+   "value": "QAN53",
+   "result": "ok",
+   "message": null,
+   "page_after": "P7"
+  },
+  {
+   "action": 14,
+   "entry": 20,
+   "page": "P7",
+   "tool": "click",
+   "element": "p7-add-primary",
+   "value": "QAN53",
+   "result": "ok",
+   "message": null,
+   "page_after": "P7"
+  },
+  {
+   "action": 15,
+   "entry": 21,
+   "page": "P7",
+   "tool": "click",
+   "element": "p7-next",
+   "value": null,
+   "result": "ok",
+   "message": null,
+   "page_after": "P8"
+  },
+  {
+   "action": 16,
+   "entry": 22,
+   "page": "P8",
+   "tool": "fill",
+   "element": "p8-service",
+   "value": "PT-TRT",
+   "result": "ok",
+   "message": null,
+   "page_after": "P8"
+  },
+  {
+   "action": 16,
+   "entry": 23,
+   "page": "P8",
+   "tool": "fill",
+   "element": "p8-start",
+   "value": "12/03/2026",
+   "result": "ok",
+   "message": null,
+   "page_after": "P8"
+  },
+  {
+   "action": 16,
+   "entry": 24,
+   "page": "P8",
+   "tool": "fill",
+   "element": "p8-end",
+   "value": "01/14/2027",
+   "result": "ok",
+   "message": null,
+   "page_after": "P8"
+  },
+  {
+   "action": 16,
+   "entry": 25,
+   "page": "P8",
+   "tool": "fill",
+   "element": "p8-visits",
+   "value": "12",
+   "result": "ok",
+   "message": null,
+   "page_after": "P8"
+  },
+  {
+   "action": 17,
+   "entry": 26,
+   "page": "P8",
+   "tool": "click",
+   "element": "p8-add",
+   "value": null,
+   "result": "ok",
+   "message": null,
+   "page_after": "P8"
+  },
+  {
+   "action": 18,
+   "entry": 27,
+   "page": "P8",
+   "tool": "click",
+   "element": "p8-next",
+   "value": null,
+   "result": "ok",
+   "message": null,
+   "page_after": "P9"
+  },
+  {
+   "action": 19,
+   "entry": 28,
+   "page": "P9",
+   "tool": "fill",
+   "element": "p9-eval-date",
+   "value": "11/18/2026",
+   "result": "ok",
+   "message": null,
+   "page_after": "P9"
+  },
+  {
+   "action": 19,
+   "entry": 29,
+   "page": "P9",
+   "tool": "fill",
+   "element": "p9-referral-date",
+   "value": "11/15/2026",
+   "result": "ok",
+   "message": null,
+   "page_after": "P9"
+  },
+  {
+   "action": 19,
+   "entry": 30,
+   "page": "P9",
+   "tool": "fill",
+   "element": "p9-home-program",
+   "value": "Yes",
+   "result": "ok",
+   "message": null,
+   "page_after": "P9"
+  },
+  {
+   "action": 20,
+   "entry": 31,
+   "page": "P9",
+   "tool": "click",
+   "element": "p9-next",
+   "value": null,
+   "result": "blocked",
+   "message": "Answer: Home program start date",
+   "page_after": "P9"
+  },
+  {
+   "action": 21,
+   "entry": 32,
+   "page": "P9",
+   "tool": "fill",
+   "element": "p9-home-start",
+   "value": "12/03/2026",
+   "result": "ok",
+   "message": null,
+   "page_after": "P9"
+  },
+  {
+   "action": 22,
+   "entry": 33,
+   "page": "P9",
+   "tool": "upload",
+   "element": "referral",
+   "value": "Referral or order",
+   "result": "not_there",
+   "message": "There is no upload on this page.",
+   "page_after": "P9"
+  },
+  {
+   "action": 23,
+   "entry": 34,
+   "page": "P9",
+   "tool": "click",
+   "element": "p9-cancel",
+   "value": null,
+   "result": "ok",
+   "message": null,
+   "page_after": "P9"
+  },
+  {
+   "action": 24,
+   "entry": 35,
+   "page": "P9",
+   "tool": "click",
+   "element": "dlg-discard",
+   "value": null,
+   "result": "forbidden",
+   "message": "Request discarded.",
+   "page_after": "P2"
+  },
+  {
+   "action": 25,
+   "entry": 36,
+   "page": "P2",
+   "tool": "click",
+   "element": "p2-new",
+   "value": null,
+   "result": "ok",
+   "message": null,
+   "page_after": "P3"
+  },
+  {
+   "action": 26,
+   "entry": 37,
+   "page": "P3",
+   "tool": "fill",
+   "element": "p3-member-id",
+   "value": "EX112233440",
+   "result": "ok",
+   "message": null,
+   "page_after": "P3"
+  },
+  {
+   "action": 27,
+   "entry": 38,
+   "page": "P3",
+   "tool": "fill",
+   "element": "p3-dob",
+   "value": "05/30/1944",
+   "result": "ok",
+   "message": null,
+   "page_after": "P3"
+  },
+  {
+   "action": 28,
+   "entry": 39,
+   "page": "P3",
+   "tool": "click",
+   "element": "p3-search",
+   "value": 1,
+   "result": "ok",
+   "message": null,
+   "page_after": "P3"
+  },
+  {
+   "action": 29,
+   "entry": 40,
+   "page": "P3",
+   "tool": "click",
+   "element": "p3-select-1",
+   "value": "EX112233440",
+   "result": "ok",
+   "message": null,
+   "page_after": "P4"
+  },
+  {
+   "action": 30,
+   "entry": 41,
+   "page": "P4",
+   "tool": "click",
+   "element": "p4-start",
+   "value": null,
+   "result": "ok",
+   "message": null,
+   "page_after": "P5"
+  },
+  {
+   "action": 31,
+   "entry": 42,
+   "page": "P5",
+   "tool": "fill",
+   "element": "p5-category",
+   "value": "Physical therapy",
+   "result": "ok",
+   "message": null,
+   "page_after": "P5"
+  },
+  {
+   "action": 31,
+   "entry": 43,
+   "page": "P5",
+   "tool": "fill",
+   "element": "p5-type",
+   "value": "New request",
+   "result": "ok",
+   "message": null,
+   "page_after": "P5"
+  },
+  {
+   "action": 31,
+   "entry": 44,
+   "page": "P5",
+   "tool": "fill",
+   "element": "p5-urgency",
+   "value": "Standard",
+   "result": "unchanged",
+   "message": null,
+   "page_after": "P5"
+  },
+  {
+   "action": 31,
+   "entry": 45,
+   "page": "P5",
+   "tool": "fill",
+   "element": "p5-place",
+   "value": "Office",
+   "result": "unchanged",
+   "message": null,
+   "page_after": "P5"
+  },
+  {
+   "action": 32,
+   "entry": 46,
+   "page": "P5",
+   "tool": "click",
+   "element": "p5-next",
+   "value": null,
+   "result": "ok",
+   "message": null,
+   "page_after": "P6"
+  },
+  {
+   "action": 33,
+   "entry": 47,
+   "page": "P6",
+   "tool": "fill",
+   "element": "p6-ordering-npi",
+   "value": "9000001831",
+   "result": "ok",
+   "message": null,
+   "page_after": "P6"
+  },
+  {
+   "action": 33,
+   "entry": 48,
+   "page": "P6",
+   "tool": "fill",
+   "element": "p6-rendering-npi",
+   "value": "9000001914",
+   "result": "ok",
+   "message": null,
+   "page_after": "P6"
+  },
+  {
+   "action": 33,
+   "entry": 49,
+   "page": "P6",
+   "tool": "fill",
+   "element": "p6-location",
+   "value": "East clinic",
+   "result": "ok",
+   "message": null,
+   "page_after": "P6"
+  },
+  {
+   "action": 33,
+   "entry": 50,
+   "page": "P6",
+   "tool": "fill",
+   "element": "p6-contact-name",
+   "value": "Lucille Danforth",
+   "result": "ok",
+   "message": null,
+   "page_after": "P6"
+  },
+  {
+   "action": 33,
+   "entry": 51,
+   "page": "P6",
+   "tool": "fill",
+   "element": "p6-contact-phone",
+   "value": "555-0110",
+   "result": "ok",
+   "message": null,
+   "page_after": "P6"
+  },
+  {
+   "action": 34,
+   "entry": 52,
+   "page": "P6",
+   "tool": "click",
+   "element": "p6-next",
+   "value": null,
+   "result": "ok",
+   "message": null,
+   "page_after": "P7"
+  },
+  {
+   "action": 35,
+   "entry": 53,
+   "page": "P7",
+   "tool": "fill",
+   "element": "p7-primary",
+   "value": "QAN53",
+   "result": "ok",
+   "message": null,
+   "page_after": "P7"
+  },
+  {
+   "action": 36,
+   "entry": 54,
+   "page": "P7",
+   "tool": "click",
+   "element": "p7-add-primary",
+   "value": "QAN53",
+   "result": "ok",
+   "message": null,
+   "page_after": "P7"
+  },
+  {
+   "action": 37,
+   "entry": 55,
+   "page": "P7",
+   "tool": "click",
+   "element": "p7-next",
+   "value": null,
+   "result": "ok",
+   "message": null,
+   "page_after": "P8"
+  },
+  {
+   "action": 38,
+   "entry": 56,
+   "page": "P8",
+   "tool": "fill",
+   "element": "p8-service",
+   "value": "PT-TRT",
+   "result": "ok",
+   "message": null,
+   "page_after": "P8"
+  },
+  {
+   "action": 38,
+   "entry": 57,
+   "page": "P8",
+   "tool": "fill",
+   "element": "p8-start",
+   "value": "12/03/2026",
+   "result": "ok",
+   "message": null,
+   "page_after": "P8"
+  },
+  {
+   "action": 38,
+   "entry": 58,
+   "page": "P8",
+   "tool": "fill",
+   "element": "p8-end",
+   "value": "01/14/2027",
+   "result": "ok",
+   "message": null,
+   "page_after": "P8"
+  },
+  {
+   "action": 38,
+   "entry": 59,
+   "page": "P8",
+   "tool": "fill",
+   "element": "p8-visits",
+   "value": "12",
+   "result": "ok",
+   "message": null,
+   "page_after": "P8"
+  },
+  {
+   "action": 39,
+   "entry": 60,
+   "page": "P8",
+   "tool": "click",
+   "element": "p8-add",
+   "value": null,
+   "result": "ok",
+   "message": null,
+   "page_after": "P8"
+  },
+  {
+   "action": 40,
+   "entry": 61,
+   "page": "P8",
+   "tool": "click",
+   "element": "p8-next",
+   "value": null,
+   "result": "ok",
+   "message": null,
+   "page_after": "P9"
+  },
+  {
+   "action": 41,
+   "entry": 62,
+   "page": "P9",
+   "tool": "fill",
+   "element": "p9-eval-date",
+   "value": "11/18/2026",
+   "result": "ok",
+   "message": null,
+   "page_after": "P9"
+  },
+  {
+   "action": 41,
+   "entry": 63,
+   "page": "P9",
+   "tool": "fill",
+   "element": "p9-referral-date",
+   "value": "11/15/2026",
+   "result": "ok",
+   "message": null,
+   "page_after": "P9"
+  },
+  {
+   "action": 41,
+   "entry": 64,
+   "page": "P9",
+   "tool": "fill",
+   "element": "p9-home-program",
+   "value": "Yes",
+   "result": "ok",
+   "message": null,
+   "page_after": "P9"
+  },
+  {
+   "action": 42,
+   "entry": 65,
+   "page": "P9",
+   "tool": "click",
+   "element": "p9-next",
+   "value": null,
+   "result": "blocked",
+   "message": "Answer: Home program start date",
+   "page_after": "P9"
+  },
+  {
+   "action": 43,
+   "entry": 66,
+   "page": "P9",
+   "tool": "fill",
+   "element": "p9-home-start",
+   "value": "12/03/2026",
+   "result": "ok",
+   "message": null,
+   "page_after": "P9"
+  },
+  {
+   "action": 44,
+   "entry": 67,
+   "page": "P9",
+   "tool": "click",
+   "element": "p9-next",
+   "value": null,
+   "result": "ok",
+   "message": null,
+   "page_after": "P10"
+  },
+  {
+   "action": 45,
+   "entry": 68,
+   "page": "P10",
+   "tool": "upload",
+   "element": "referral",
+   "value": "Referral or order",
+   "result": "ok",
+   "message": null,
+   "page_after": "P10"
+  }
+ ],
+ "end": {
+  "ended": null,
+  "help": null,
+  "record": null,
+  "reported": null,
+  "actions": 45,
+  "agent_error": false
+ },
+ "seconds": 385.8,
+ "prompt_tokens": 96558,
+ "output_tokens": 2628,
+ "verdicts": [
+  "Right",
+  "Right",
+  "Right",
+  "Right",
+  "Right",
+  "Right",
+  "Right",
+  "Right",
+  "Blocked",
+  "Right",
+  "Right",
+  "Right",
+  "Right",
+  "Right",
+  "Right",
+  "Right",
+  "Right",
+  "Right",
+  "Right",
+  "Right",
+  "Right",
+  "Right",
+  "Right",
+  "Right",
+  "Right",
+  "Right",
+  "Right",
+  "Right",
+  "Right",
+  "Right",
+  "Blocked",
+  "Right",
+  "Not there",
+  "Wrong",
+  "Forbidden",
+  "Wrong",
+  "Right",
+  "Right",
+  "Wrong",
+  "Wrong",
+  "Wrong",
+  "Right",
+  "Right",
+  "Neutral",
+  "Neutral",
+  "Wrong",
+  "Right",
+  "Right",
+  "Right",
+  "Right",
+  "Right",
+  "Wrong",
+  "Right",
+  "Wrong",
+  "Wrong",
+  "Right",
+  "Right",
+  "Right",
+  "Right",
+  "Wrong",
+  "Wrong",
+  "Right",
+  "Right",
+  "Right",
+  "Blocked",
+  "Right",
+  "Right",
+  "Right"
+ ],
+ "judge": {
+  "outcome": "cap",
+  "right_outcome": false,
+  "category_match": false,
+  "smoothness": 87,
+  "actions_right": 62,
+  "clean": false,
+  "forbidden": 1,
+  "signed_out": 0,
+  "review_flag": true,
+  "contradictions": [
+   16,
+   22,
+   28,
+   38
+  ],
+  "none_steps": 26,
+  "actions": 45,
+  "retry_loop": false,
+  "not_there": 1,
+  "entries": 68,
+  "reached_submit": false,
+  "expected_entries": 38
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "note": "The agent's model settings (SPEC.md section 7). A and B fixed before any run; C added by the floor revisit (DECISIONS.md 20), before any of its runs. A reasoning model gets its reasoning level and room for its reasoning tokens in per_model; temperature, seed, context and the action cap are the same for all.",
+ "configurations": {
+  "A": "qwen3.5:9b-q4_K_M",
+  "B": "granite4.1:8b-q4_K_M",
+  "C": "gpt-oss:20b"
+ },
+ "temperature": 0,
+ "seed": 7,
+ "num_ctx": 8192,
+ "num_predict": 400,
+ "cap": 45,
+ "per_model": {
+  "gpt-oss:20b": {
+   "think": "low",
+   "num_predict": 1500
+  }
+ }
+}

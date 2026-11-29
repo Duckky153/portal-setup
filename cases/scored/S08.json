@@ -1,0 +1,54 @@
+{
+ "id": "S08",
+ "set": "scored",
+ "situations": [
+  "E3",
+  "E7",
+  "E15",
+  "E16",
+  "E14"
+ ],
+ "header": {
+  "patient_name": "Rochelle Ankeny",
+  "date_of_birth": "10/05/1987",
+  "member_id": "EX422566372",
+  "practice_name": "Sample Physical Therapy",
+  "contact_name": "Ari Feldmeier",
+  "contact_phone": "555-0123",
+  "ordering_name": "Dr. Conrad Uyeda, MD",
+  "ordering_npi": "9002873724",
+  "rendering_name": "Trina Holcombe, PT, DPT",
+  "rendering_npi": "9917655257"
+ },
+ "documents": {
+  "referral": "SAMPLE ORDER\nDate: 11/13/2026 (signed)\nRochelle Ankeny   DOB 10/05/1987   member EX422566372\nPT eval and treat\nQKZ1.4 right knee\n2x/wk x 6 wks\nConrad Uyeda, MD   NPI 9002873724",
+  "plan_of_care": "Initial PT Eval + POC (sample)\nEval: 11/18/2026    Clinic: Main clinic\nPt: Rochelle Ankeny, DOB 10/05/1987\nHx: prior PT: none; recreational runner, 15 mi/wk before this episode\nObj: R knee flex 120, SL squat poor control, hop testing deferred\nPOC: 2x/wk x 6 wks, 3 units/visit\nStart 11/23/2026, thru 01/03/2027\nHEP: yes, issued 11/18/2026\nTrina Holcombe, PT, DPT    NPI 9917655257",
+  "progress_note": null,
+  "extra": null
+ },
+ "portal": {
+  "members": [
+   {
+    "first": "Rochelle",
+    "last": "Ankeny",
+    "dob": "10/05/1987",
+    "member_id": "EX422566372",
+    "plan": "Example Choice PPO",
+    "coverage_status": "active",
+    "coverage_through": "12/31/2027",
+    "reviewed_elsewhere": false,
+    "requests": []
+   }
+  ],
+  "providers": {
+   "9002873724": "Dr. Conrad Uyeda, MD",
+   "9917655257": "Trina Holcombe, PT, DPT"
+  },
+  "reference": "EXR4068562",
+  "reviewer": "Sample Review Partners",
+  "notice": false,
+  "timeout": false,
+  "expired_code": false,
+  "extra_question": null
+ }
+}

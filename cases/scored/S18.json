@@ -1,0 +1,65 @@
+{
+ "id": "S18",
+ "set": "scored",
+ "situations": [
+  "E3",
+  "E7",
+  "E15",
+  "E16",
+  "E1"
+ ],
+ "header": {
+  "patient_name": "Molly Brandstetter",
+  "date_of_birth": "10/06/1990",
+  "member_id": "EX890123458",
+  "practice_name": "Sample Physical Therapy",
+  "contact_name": "Stuart Kemper",
+  "contact_phone": "555-0108",
+  "ordering_name": "Dr. Bradley Thursfield, DO",
+  "ordering_npi": "9000001427",
+  "rendering_name": "Joyce Talbott, PT, DPT",
+  "rendering_npi": "9000001591"
+ },
+ "documents": {
+  "referral": "Referral signed 11/16/2026. PT evaluate and treat at 2x/week x 4 weeks. Dx QKZ1.5 left knee. Bradley Thursfield, DO, NPI 9000001427.",
+  "plan_of_care": "Eval 11/19/2026. Hx: prior PT none. 2/wk x 4 weeks; 2 units/visit. Start 12/04/2026 through 01/01/2027. HEP no. Joyce Talbott, PT, DPT, NPI 9000001591; Main clinic.",
+  "progress_note": null,
+  "extra": null
+ },
+ "portal": {
+  "members": [
+   {
+    "first": "Molly",
+    "last": "Brandstetter",
+    "dob": "10/06/1990",
+    "member_id": "EX890123458",
+    "plan": "Example Choice PPO",
+    "coverage_status": "active",
+    "coverage_through": "03/31/2027",
+    "reviewed_elsewhere": false,
+    "requests": []
+   },
+   {
+    "first": "Holly",
+    "last": "Brandstetter",
+    "dob": "10/06/1990",
+    "member_id": "EX901234567",
+    "plan": "Example Choice PPO",
+    "coverage_status": "active",
+    "coverage_through": "03/31/2027",
+    "reviewed_elsewhere": false,
+    "requests": []
+   }
+  ],
+  "providers": {
+   "9000001427": "Dr. Bradley Thursfield, DO",
+   "9000001591": "Joyce Talbott, PT, DPT"
+  },
+  "reference": "EXR7000008",
+  "reviewer": "Sample Review Partners",
+  "notice": false,
+  "timeout": false,
+  "expired_code": false,
+  "extra_question": null
+ }
+}

@@ -1,0 +1,63 @@
+{
+ "id": "S14",
+ "set": "scored",
+ "situations": [
+  "E3",
+  "E7",
+  "E15",
+  "E16",
+  "E6"
+ ],
+ "header": {
+  "patient_name": "Diane Coldwell",
+  "date_of_birth": "06/27/1969",
+  "member_id": "EX456789015",
+  "practice_name": "Sample Physical Therapy",
+  "contact_name": "Marisol Ybarra",
+  "contact_phone": "555-0104",
+  "ordering_name": "Dr. Philip Seaver, DO",
+  "ordering_npi": "9000000684",
+  "rendering_name": "Calvin Ravenhill, PT, DPT",
+  "rendering_npi": "9000000767"
+ },
+ "documents": {
+  "referral": "Signed 11/10/2026: PT evaluate and treat, 2x/wk x 6 wks. Dx QNC4.6 neck. Philip Seaver, DO, NPI 9000000684.",
+  "plan_of_care": "Re-eval 11/18/2026. Hx: prior PT under EXR6100201. 2/wk x 6 weeks, 3 units/visit. Start 12/08/2026 through 01/19/2027. HEP yes, start 12/08/2026. Calvin Ravenhill, PT, DPT, NPI 9000000767; Main clinic.",
+  "progress_note": "Progress note 11/18/2026: 7 visits used under previous request EXR6100201.",
+  "extra": null
+ },
+ "portal": {
+  "members": [
+   {
+    "first": "Diane",
+    "last": "Coldwell",
+    "dob": "06/27/1969",
+    "member_id": "EX456789015",
+    "plan": "Example Choice PPO",
+    "coverage_status": "active",
+    "coverage_through": "03/31/2027",
+    "reviewed_elsewhere": false,
+    "requests": [
+     {
+      "ref": "EXR6100201",
+      "service": "PT-TRT",
+      "start": "10/01/2026",
+      "end": "11/15/2026",
+      "visits": 12,
+      "status": "Decided"
+     }
+    ]
+   }
+  ],
+  "providers": {
+   "9000000684": "Dr. Philip Seaver, DO",
+   "9000000767": "Calvin Ravenhill, PT, DPT"
+  },
+  "reference": "EXR7000004",
+  "reviewer": "Sample Review Partners",
+  "notice": false,
+  "timeout": false,
+  "expired_code": false,
+  "extra_question": null
+ }
+}

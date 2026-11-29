@@ -1,0 +1,43 @@
+{
+  "case": "P04",
+  "outcome": "submit",
+  "stop": null,
+  "record": {
+    "member_id": "EX839408085",
+    "last_name": "Castellanos",
+    "date_of_birth": "07/30/1979",
+    "first_name": "Junie",
+    "request_type": "Continuation",
+    "previous_reference": "EXR1585234",
+    "ordering_npi": "9436044025",
+    "rendering_npi": "9001953584",
+    "location": "Main clinic",
+    "contact_name": "Kimberly Abernathy",
+    "contact_phone": "555-0127",
+    "diagnosis_codes": [
+      "QHP62"
+    ],
+    "service": {
+      "start": "12/02/2026",
+      "end": "01/05/2027",
+      "visits": 10
+    },
+    "answers": {
+      "p9-visits-used": "13",
+      "p9-progress-date": "11/25/2026"
+    },
+    "documents": {
+      "progress_note": "Progress note",
+      "plan_of_care": "Evaluation and plan of care"
+    }
+  },
+  "situations": [
+    "E3",
+    "E7",
+    "E15",
+    "E16",
+    "E6",
+    "E5"
+  ],
+  "reference": "EXR1452719"
+}

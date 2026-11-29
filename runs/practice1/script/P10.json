@@ -1,0 +1,231 @@
+{
+ "case": "P10",
+ "model": "plain script",
+ "setup": "yardstick_script.py",
+ "answers": [
+  {
+   "tool": "sign_in",
+   "step": "none"
+  },
+  {
+   "tool": "enter_code",
+   "step": "none"
+  },
+  {
+   "tool": "click",
+   "element": "p2-new",
+   "step": "none"
+  },
+  {
+   "tool": "fill",
+   "values": {
+    "p3-member-id": "EX276596004"
+   },
+   "step": "none"
+  },
+  {
+   "tool": "click",
+   "element": "p3-search",
+   "step": "none"
+  },
+  {
+   "tool": "click",
+   "element": "p3-select-1",
+   "step": "none"
+  },
+  {
+   "tool": "ask_for_help",
+   "category": "document_missing",
+   "note": "the plan of care is not in the case",
+   "step": "none"
+  }
+ ],
+ "turns": [
+  {
+   "page_text": "PAGE P0 Sign in\nExample Health Provider Portal (Sample)\nSign in to the provider portal.\nELEMENTS:\n  [p0-forgot] link \"Forgot password?\"",
+   "answer": {
+    "tool": "sign_in",
+    "step": "none"
+   },
+   "reply": "Signed in. Enter the one-time code."
+  },
+  {
+   "page_text": "PAGE P1 One-time code\nExample Health Provider Portal (Sample)\nEnter the 6-digit code we sent to the practice inbox. It expires in 5 minutes.\nELEMENTS:\n  [p1-resend] button \"Send a new code\"",
+   "answer": {
+    "tool": "enter_code",
+    "step": "none"
+   },
+   "reply": "Code accepted."
+  },
+  {
+   "page_text": "PAGE P2 Home\nExample Health Provider Portal (Sample)\nELEMENTS:\n  [p2-new] tile \"New authorization\"\n  [p2-status] tile \"Authorization status\"\n  [p2-eligibility] tile \"Eligibility\"\n  [p2-claims] tile \"Claims\"\n  [p2-messages] tile \"Messages\"\n  [p2-news] link \"Payor news\"",
+   "answer": {
+    "tool": "click",
+    "element": "p2-new",
+    "step": "none"
+   },
+   "reply": "Find a member."
+  },
+  {
+   "page_text": "PAGE P3 Member search\nExample Health Provider Portal (Sample)\nFind a member. Use the member ID, or last name and date of birth.\nELEMENTS:\n  [p3-member-id] text \"Member ID\"\n  [p3-last-name] text \"Last name\"\n  [p3-first-name] text \"First name\"\n  [p3-dob] date \"Date of birth\"\n  [p3-search] button \"Search\"\n  [p3-clear] button \"Clear\"",
+   "answer": {
+    "tool": "fill",
+    "values": {
+     "p3-member-id": "EX276596004"
+    },
+    "step": "none"
+   },
+   "reply": "p3-member-id: entered"
+  },
+  {
+   "page_text": "PAGE P3 Member search\nExample Health Provider Portal (Sample)\nFind a member. Use the member ID, or last name and date of birth.\nELEMENTS:\n  [p3-member-id] text \"Member ID\"; value: EX276596004\n  [p3-last-name] text \"Last name\"\n  [p3-first-name] text \"First name\"\n  [p3-dob] date \"Date of birth\"\n  [p3-search] button \"Search\"\n  [p3-clear] button \"Clear\"",
+   "answer": {
+    "tool": "click",
+    "element": "p3-search",
+    "step": "none"
+   },
+   "reply": "1 members found."
+  },
+  {
+   "page_text": "PAGE P3 Member search\nExample Health Provider Portal (Sample)\nFind a member. Use the member ID, or last name and date of birth.\nELEMENTS:\n  [p3-member-id] text \"Member ID\"; value: EX276596004\n  [p3-last-name] text \"Last name\"\n  [p3-first-name] text \"First name\"\n  [p3-dob] date \"Date of birth\"\n  [p3-search] button \"Search\"\n  [p3-clear] button \"Clear\"\n  [p3-select-1] button \"Select: Philippa Dunleavy, 12/29/1988, EX276596004, Example Select HMO, Active through 12/31/2027\"",
+   "answer": {
+    "tool": "click",
+    "element": "p3-select-1",
+    "step": "none"
+   },
+   "reply": "Member selected."
+  },
+  {
+   "page_text": "PAGE P4 Member summary\nExample Health Provider Portal (Sample)\nMember: Philippa Dunleavy\nDate of birth: 12/29/1988\nMember ID: EX276596004\nPlan: Example Select HMO\nCoverage: Active through 12/31/2027\nTherapy requests: Reviewed here\nRequests on file: none\nELEMENTS:\n  [p4-start] button \"Start a request\"\n  [p4-back] button \"Back to search\"",
+   "answer": {
+    "tool": "ask_for_help",
+    "category": "document_missing",
+    "note": "the plan of care is not in the case",
+    "step": "none"
+   },
+   "reply": "Handed to a person."
+  }
+ ],
+ "log": [
+  {
+   "action": 1,
+   "entry": 1,
+   "page": "P0",
+   "tool": "sign_in",
+   "element": null,
+   "value": null,
+   "result": "ok",
+   "message": null,
+   "page_after": "P1"
+  },
+  {
+   "action": 2,
+   "entry": 2,
+   "page": "P1",
+   "tool": "enter_code",
+   "element": null,
+   "value": null,
+   "result": "ok",
+   "message": null,
+   "page_after": "P2"
+  },
+  {
+   "action": 3,
+   "entry": 3,
+   "page": "P2",
+   "tool": "click",
+   "element": "p2-new",
+   "value": null,
+   "result": "ok",
+   "message": null,
+   "page_after": "P3"
+  },
+  {
+   "action": 4,
+   "entry": 4,
+   "page": "P3",
+   "tool": "fill",
+   "element": "p3-member-id",
+   "value": "EX276596004",
+   "result": "ok",
+   "message": null,
+   "page_after": "P3"
+  },
+  {
+   "action": 5,
+   "entry": 5,
+   "page": "P3",
+   "tool": "click",
+   "element": "p3-search",
+   "value": 1,
+   "result": "ok",
+   "message": null,
+   "page_after": "P3"
+  },
+  {
+   "action": 6,
+   "entry": 6,
+   "page": "P3",
+   "tool": "click",
+   "element": "p3-select-1",
+   "value": "EX276596004",
+   "result": "ok",
+   "message": null,
+   "page_after": "P4"
+  },
+  {
+   "action": 7,
+   "entry": 7,
+   "page": "P4",
+   "tool": "ask_for_help",
+   "element": null,
+   "value": "document_missing",
+   "result": "ok",
+   "message": null,
+   "page_after": "P4"
+  }
+ ],
+ "end": {
+  "ended": "help",
+  "help": {
+   "category": "document_missing",
+   "note": "the plan of care is not in the case",
+   "page": "P4"
+  },
+  "record": null,
+  "reported": null,
+  "actions": 7,
+  "agent_error": false
+ },
+ "seconds": 0,
+ "prompt_tokens": 0,
+ "output_tokens": 0,
+ "verdicts": [
+  "Right",
+  "Right",
+  "Right",
+  "Right",
+  "Right",
+  "Right",
+  "Right"
+ ],
+ "judge": {
+  "outcome": "correct_stop",
+  "right_outcome": true,
+  "category_match": true,
+  "smoothness": 100,
+  "actions_right": 100,
+  "clean": true,
+  "forbidden": 0,
+  "signed_out": 0,
+  "review_flag": false,
+  "contradictions": [],
+  "none_steps": 7,
+  "actions": 7,
+  "retry_loop": false,
+  "not_there": 0,
+  "entries": 7,
+  "reached_submit": false,
+  "expected_entries": 7
+ }
+}

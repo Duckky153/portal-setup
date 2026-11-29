@@ -1,0 +1,45 @@
+{
+ "case": "S04",
+ "reference": "EXR2168211",
+ "outcome": "submit",
+ "stop": null,
+ "record": {
+  "member_id": "EX587979410",
+  "last_name": "Brockhurst",
+  "date_of_birth": "05/03/1977",
+  "first_name": "Lyle",
+  "ordering_npi": "9502710046",
+  "rendering_npi": "9711800984",
+  "contact_name": "Harriet Penwarden",
+  "contact_phone": "555-0162",
+  "request_type": "New request",
+  "previous_reference": null,
+  "location": "Main clinic",
+  "diagnosis_codes": [
+   "QAN53",
+   "QKZ14"
+  ],
+  "service": {
+   "start": "12/10/2026",
+   "end": "02/03/2027",
+   "visits": 24
+  },
+  "answers": {
+   "p9-eval-date": "11/16/2026",
+   "p9-referral-date": "11/06/2026",
+   "p9-home-program": "Yes",
+   "p9-home-start": "11/16/2026"
+  },
+  "documents": {
+   "referral": "Referral or order",
+   "plan_of_care": "Evaluation and plan of care"
+  }
+ },
+ "situations": [
+  "E3",
+  "E7",
+  "E15",
+  "E16",
+  "E8"
+ ]
+}

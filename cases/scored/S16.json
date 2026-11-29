@@ -1,0 +1,71 @@
+{
+ "id": "S16",
+ "set": "scored",
+ "situations": [
+  "E3",
+  "E7",
+  "E15",
+  "E16",
+  "E11n"
+ ],
+ "header": {
+  "patient_name": "Dwight Pembrook",
+  "date_of_birth": "03/09/2001",
+  "member_id": "EX678901232",
+  "practice_name": "Sample Physical Therapy",
+  "contact_name": "Brenda Satterfield",
+  "contact_phone": "555-0106",
+  "ordering_name": "Dr. Martin Haverly, DO",
+  "ordering_npi": "9000001005",
+  "rendering_name": "Erin Lockridge, PT, DPT",
+  "rendering_npi": "9000001187"
+ },
+ "documents": {
+  "referral": "11/19/2026 referral: PT evaluate and treat, 1x/week x 8 weeks. Dx QAN5.3 right ankle. Martin Haverly, DO, NPI 9000001005.",
+  "plan_of_care": "Evaluation 11/22/2026. Hx: no prior PT. 1/wk x 8 wks, 3 units/visit. Start 12/06/2026 through 01/31/2027. HEP no. Erin Lockridge, PT, DPT (9000001187), Main clinic.",
+  "progress_note": null,
+  "extra": null
+ },
+ "portal": {
+  "members": [
+   {
+    "first": "Dwight",
+    "last": "Pembrook",
+    "dob": "03/09/2001",
+    "member_id": "EX678901232",
+    "plan": "Example Choice PPO",
+    "coverage_status": "active",
+    "coverage_through": "03/31/2027",
+    "reviewed_elsewhere": false,
+    "requests": [
+     {
+      "ref": "EXR6100203",
+      "service": "PT-TRT",
+      "start": "09/01/2026",
+      "end": "10/31/2026",
+      "visits": 8,
+      "status": "Expired"
+     },
+     {
+      "ref": "EXR6100204",
+      "service": "OT-TRT",
+      "start": "12/01/2026",
+      "end": "12/31/2026",
+      "visits": 6,
+      "status": "In review"
+     }
+    ]
+   }
+  ],
+  "providers": {
+   "9000001005": "Dr. Martin Haverly, DO",
+   "9000001187": "Erin Lockridge, PT, DPT"
+  },
+  "reference": "EXR7000006",
+  "reviewer": "Sample Review Partners",
+  "notice": false,
+  "timeout": false,
+  "expired_code": false,
+  "extra_question": null
+ }
+}

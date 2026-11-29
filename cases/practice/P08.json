@@ -1,0 +1,64 @@
+{
+  "id": "P08",
+  "set": "practice",
+  "situations": [
+    "E3",
+    "E7",
+    "E15",
+    "E16",
+    "E6",
+    "E8"
+  ],
+  "header": {
+    "patient_name": "Bernice Quist",
+    "date_of_birth": "10/27/1949",
+    "member_id": "EX144775434",
+    "practice_name": "Larkmoor Physical Therapy",
+    "contact_name": "Inga Vukovic",
+    "contact_phone": "555-0171",
+    "ordering_name": "Dr. Rosamund Achterberg, DO",
+    "ordering_npi": "9948053514",
+    "rendering_name": "Ewan Tillotson, PT, DPT",
+    "rendering_npi": "9156408160"
+  },
+  "documents": {
+    "referral": "Rosamund Achterberg, DO\nReferral to physical therapy\nDate: 2026-09-21\nPatient: Bernice Quist    DOB: 1949-10-27\nDx: QKZ1.4 - right knee\nPlease evaluate and treat; frequency and duration per PT.\nNPI 9948053514",
+    "plan_of_care": "Larkmoor Physical Therapy\nPlan of Care - Recertification\nPatient: Bernice Quist    DOB: October 27, 1949\nDate: November 19, 2026 (initial evaluation September 24, 2026)\nHistory: right knee; stairs and getting up from the floor slow since summer. No PT before this episode.\nFrequency: 2x/week x 6 weeks; 4 units per visit\nCertification: December 3, 2026 through January 13, 2027\nHome exercise program: yes, updated November 19, 2026\nTherapist: Ewan Tillotson, PT, DPT - NPI 9156408160\nLocation: Main clinic",
+    "progress_note": "LARKMOOR PHYSICAL THERAPY - Progress Report\nPatient: Bernice Quist, DOB October 27, 1949\nDate of report: November 19, 2026\nAuthorization: EXR2252840, September 28, 2026 to November 20, 2026, 16 visits\nVisits completed under this authorization: 15\nSubjective: walks to the mailbox and to church without her cane; still slow on stairs.\nObjective: R knee flexion 112 deg (was 95); TUG 11.4 s (was 16.0 s).\nAssessment: steady gains; stairs and floor transfers not yet at goal.\nPlan: continue PT per the recertified plan of care.\nEwan Tillotson, PT, DPT - NPI 9156408160",
+    "extra": null
+  },
+  "portal": {
+    "members": [
+      {
+        "first": "Bernice",
+        "last": "Quist",
+        "dob": "10/27/1949",
+        "member_id": "EX144775434",
+        "plan": "Example Choice PPO",
+        "coverage_status": "active",
+        "coverage_through": "12/31/2027",
+        "reviewed_elsewhere": false,
+        "requests": [
+          {
+            "ref": "EXR2252840",
+            "service": "PT-TRT",
+            "start": "09/28/2026",
+            "end": "11/20/2026",
+            "visits": 16,
+            "status": "Decided"
+          }
+        ]
+      }
+    ],
+    "providers": {
+      "9948053514": "Dr. Rosamund Achterberg, DO",
+      "9156408160": "Ewan Tillotson, PT, DPT"
+    },
+    "reference": "EXR4774165",
+    "reviewer": "Sample Review Partners",
+    "notice": false,
+    "timeout": false,
+    "expired_code": false,
+    "extra_question": null
+  }
+}

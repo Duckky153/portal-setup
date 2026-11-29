@@ -1,0 +1,37 @@
+{
+ "drafted": 157,
+ "keyed": 37,
+ "matched": 30,
+ "matched_ignoring_source": 32,
+ "precision": 19,
+ "recall": 81,
+ "stop_rules": {
+  "drafted": 1,
+  "keyed": 1,
+  "matched": 1
+ },
+ "tools_exact": true,
+ "tools": [
+  "ask_for_help",
+  "click",
+  "enter_code",
+  "fill",
+  "finish",
+  "sign_in",
+  "upload"
+ ],
+ "tools_key": [
+  "ask_for_help",
+  "click",
+  "enter_code",
+  "fill",
+  "finish",
+  "sign_in",
+  "upload"
+ ],
+ "open_questions": 0,
+ "key_gaps": 17,
+ "right_questions": 0
+}
+missed: [(3, 'P3', 'p3-search', 'click', None, None), (6, 'P5', 'p5-category', 'fill', 'a fixed choice the line itself names', 'Physical therapy'), (6, 'P5', 'p5-urgency', 'fill', 'a fixed choice the line itself names', 'Standard'), (7, 'P6', 'p6-ordering-npi', 'fill', 'case field ordering_npi', None), (8, 'P6', 'p6-rendering-npi', 'fill', 'case field rendering_npi', None), (8, 'P6', 'p6-same', 'fill', 'a fixed choice the line itself names', 'checked'), (11, 'P8', 'p8-service', 'fill', 'a fixed choice the line itself names', 'PT-TRT')]
+extra: [(1, 'P1', 'p1-resend', 'click', None, None), (1, 'P2', 'p2-new', 'click', None, None), (1, 'P2', 'p2-news', 'click', None, None), (1, 'P5', 'p5-type', 'fill', 'the line does not say', None), (1, 'P8', 'p8-service', 'fill', 'the line does not say', None), (2, 'P2', 'p2-news', 'click', None, None), (2, 'P2', 'p2-status', 'click', None, None), (2, 'P6', 'p6-ordering-lookup', 'click', None, None), (2, 'P6', 'p6-rendering-lookup', 'click', None, None), (3, 'P3', 'p3-first-name', 'fill', 'case field patient_name', None), (3, 'P6', 'p6-contact-name', 'fill', 'case field contact_name', None), (3, 'P8', 'p8-end', 'fill', 'case field date_of_birth', None)]

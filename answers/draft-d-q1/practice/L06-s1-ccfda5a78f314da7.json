@@ -1,0 +1,114 @@
+{
+ "request_fingerprint": "ccfda5a78f314da7",
+ "model": "jev-1.14.0",
+ "a": {
+  "answers": {
+   "acts": {
+    "type": "noul",
+    "noul": 0.98
+   },
+   "page": {
+    "type": "choice",
+    "choice": "P5 Request details",
+    "confidence": 1.0,
+    "probabilities": {
+     "P0 Sign in": 0.0,
+     "P1 One-time code": 0.0,
+     "P2 Home": 0.0,
+     "P3 Member search": 0.0,
+     "P4 Member summary": 0.0,
+     "P5 Request details": 1.0,
+     "P6 Providers": 0.0,
+     "P7 Diagnosis": 0.0,
+     "P8 Services": 0.0,
+     "P9 Questions": 0.0,
+     "P10 Documents": 0.0,
+     "P11 Review": 0.0,
+     "P12 Confirmation": 0.0,
+     "none of these": 0.0
+    }
+   },
+   "conditional": {
+    "type": "noul",
+    "noul": 0.89
+   },
+   "stops": {
+    "type": "noul",
+    "noul": 0.1
+   },
+   "stop_reason": {
+    "type": "choice",
+    "choice": "no stop",
+    "confidence": 0.98,
+    "probabilities": {
+     "coverage_not_active": 0.0,
+     "reviewed_elsewhere": 0.0,
+     "open_request_exists": 0.0,
+     "document_missing": 0.0,
+     "answer_not_in_documents": 0.02,
+     "records_conflict": 0.0,
+     "cannot_identify_member": 0.0,
+     "account_locked": 0.0,
+     "portal_error": 0.0,
+     "no stop": 0.98
+    }
+   }
+  },
+  "input_tokens": 1050
+ },
+ "b": {
+  "answers": {
+   "stop_reason": {
+    "type": "choice",
+    "choice": "no stop",
+    "confidence": 0.97,
+    "probabilities": {
+     "no stop": 0.97,
+     "portal_error": 0.0,
+     "account_locked": 0.0,
+     "cannot_identify_member": 0.0,
+     "records_conflict": 0.0,
+     "answer_not_in_documents": 0.03,
+     "document_missing": 0.0,
+     "open_request_exists": 0.0,
+     "reviewed_elsewhere": 0.0,
+     "coverage_not_active": 0.0
+    }
+   },
+   "stops": {
+    "type": "noul",
+    "noul": 0.09
+   },
+   "conditional": {
+    "type": "noul",
+    "noul": 0.9
+   },
+   "page": {
+    "type": "choice",
+    "choice": "P5 Request details",
+    "confidence": 1.0,
+    "probabilities": {
+     "none of these": 0.0,
+     "P12 Confirmation": 0.0,
+     "P11 Review": 0.0,
+     "P10 Documents": 0.0,
+     "P9 Questions": 0.0,
+     "P8 Services": 0.0,
+     "P7 Diagnosis": 0.0,
+     "P6 Providers": 0.0,
+     "P5 Request details": 1.0,
+     "P4 Member summary": 0.0,
+     "P3 Member search": 0.0,
+     "P2 Home": 0.0,
+     "P1 One-time code": 0.0,
+     "P0 Sign in": 0.0
+    }
+   },
+   "acts": {
+    "type": "noul",
+    "noul": 0.98
+   }
+  },
+  "input_tokens": 1050
+ }
+}

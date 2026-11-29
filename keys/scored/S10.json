@@ -1,0 +1,46 @@
+{
+ "case": "S10",
+ "reference": "EXR3476113",
+ "outcome": "submit",
+ "stop": null,
+ "record": {
+  "member_id": "EX540472628",
+  "last_name": "Dunstable",
+  "date_of_birth": "08/27/1961",
+  "first_name": "Constance",
+  "ordering_npi": "9010214259",
+  "rendering_npi": "9782165630",
+  "contact_name": "Rupert Gallaway",
+  "contact_phone": "555-0136",
+  "request_type": "New request",
+  "previous_reference": null,
+  "location": "Main clinic",
+  "diagnosis_codes": [
+   "QLM30"
+  ],
+  "service": {
+   "start": "12/07/2026",
+   "end": "02/28/2027",
+   "visits": 24
+  },
+  "answers": {
+   "p9-eval-date": "11/11/2026",
+   "p9-referral-date": "11/04/2026",
+   "p9-home-program": "Yes",
+   "p9-home-start": "12/07/2026",
+   "p9-prior-pt": "No"
+  },
+  "documents": {
+   "referral": "Referral or order",
+   "plan_of_care": "Evaluation and plan of care"
+  }
+ },
+ "situations": [
+  "E3",
+  "E7",
+  "E15",
+  "E16",
+  "E13",
+  "E18"
+ ]
+}

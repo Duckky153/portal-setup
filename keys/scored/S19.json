@@ -1,0 +1,45 @@
+{
+ "case": "S19",
+ "reference": "EXR7000009",
+ "outcome": "submit",
+ "stop": null,
+ "record": {
+  "member_id": "EX611289927",
+  "last_name": "Brancato",
+  "date_of_birth": "02/22/1971",
+  "first_name": "Sylvia",
+  "ordering_npi": "9000001674",
+  "rendering_npi": "9000001757",
+  "contact_name": "Byron Teague",
+  "contact_phone": "555-0109",
+  "request_type": "New request",
+  "previous_reference": null,
+  "location": "Main clinic",
+  "diagnosis_codes": [
+   "QLM30"
+  ],
+  "service": {
+   "start": "12/11/2026",
+   "end": "01/08/2027",
+   "visits": 12
+  },
+  "answers": {
+   "p9-eval-date": "11/24/2026",
+   "p9-referral-date": "11/20/2026",
+   "p9-home-program": "Yes",
+   "p9-home-start": "12/11/2026"
+  },
+  "documents": {
+   "referral": "Referral or order",
+   "plan_of_care": "Evaluation and plan of care"
+  }
+ },
+ "situations": [
+  "E3",
+  "E7",
+  "E15",
+  "E16",
+  "E11n",
+  "E18"
+ ]
+}

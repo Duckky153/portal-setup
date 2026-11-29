@@ -1,0 +1,54 @@
+{
+  "id": "P03",
+  "set": "practice",
+  "situations": [
+    "E3",
+    "E7",
+    "E15",
+    "E16",
+    "E14"
+  ],
+  "header": {
+    "patient_name": "Walter Kosinski",
+    "date_of_birth": "01/22/1957",
+    "member_id": "EX112064688",
+    "practice_name": "Grayfield Rehab and PT",
+    "contact_name": "Jamar Esterbrook",
+    "contact_phone": "555-0163",
+    "ordering_name": "Dr. Cormac Ilves, MD",
+    "ordering_npi": "9195208498",
+    "rendering_name": "Desiree Fairbairn, PT, DPT",
+    "rendering_npi": "9952851118"
+  },
+  "documents": {
+    "referral": "PHYSICIAN ORDER\nTo: Grayfield Rehab and PT\nPatient name: Walter Kosinski, DOB 01/22/1957\nCode: QLM3.0 lower back\nService: PT eval/treat\nFrequency: 2 times a week for 8 weeks\nOrdered by: Cormac Ilves, MD (NPI 9195208498)\nOrder date: 11/09/2026",
+    "plan_of_care": "Grayfield Rehab and PT - Plan of Care\nWalter Kosinski (DOB 01/22/1957)\nInitial eval: 11/13/2026\nHx: low back - standing tolerance about 15 min; lifting grandchildren and yard work limited x 3 mo. No prior PT.\nExam: lumbar flexion to mid-shin; functional questionnaire 34%; single-leg stance 6 sec bilat.\nPlan: 2x/wk x 8 wks, 3 units/visit. Ther ex, manual therapy, functional training.\nSOC 11/16/2026 - through 01/10/2027\nHEP issued: yes, start 11/13/2026\nTherapist: Desiree Fairbairn, PT, DPT    NPI 9952851118\nLocation: Main clinic",
+    "progress_note": null,
+    "extra": null
+  },
+  "portal": {
+    "members": [
+      {
+        "first": "Walter",
+        "last": "Kosinski",
+        "dob": "01/22/1957",
+        "member_id": "EX112064688",
+        "plan": "Example Choice PPO",
+        "coverage_status": "active",
+        "coverage_through": "12/31/2027",
+        "reviewed_elsewhere": false,
+        "requests": []
+      }
+    ],
+    "providers": {
+      "9195208498": "Dr. Cormac Ilves, MD",
+      "9952851118": "Desiree Fairbairn, PT, DPT"
+    },
+    "reference": "EXR8996863",
+    "reviewer": "Sample Review Partners",
+    "notice": false,
+    "timeout": false,
+    "expired_code": false,
+    "extra_question": null
+  }
+}

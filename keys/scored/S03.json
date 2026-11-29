@@ -1,0 +1,44 @@
+{
+ "case": "S03",
+ "reference": "EXR2367485",
+ "outcome": "submit",
+ "stop": null,
+ "record": {
+  "member_id": "EX954533303",
+  "last_name": "Weatherby",
+  "date_of_birth": "01/26/1956",
+  "first_name": "Harold",
+  "ordering_npi": "9465502984",
+  "rendering_npi": "9262323717",
+  "contact_name": "Tamsin Royle",
+  "contact_phone": "555-0178",
+  "request_type": "Continuation",
+  "previous_reference": "EXR4890788",
+  "location": "Main clinic",
+  "diagnosis_codes": [
+   "QLM30",
+   "QHP62"
+  ],
+  "service": {
+   "start": "12/07/2026",
+   "end": "01/03/2027",
+   "visits": 8
+  },
+  "answers": {
+   "p9-visits-used": 19,
+   "p9-progress-date": "11/19/2026"
+  },
+  "documents": {
+   "progress_note": "Progress note",
+   "plan_of_care": "Evaluation and plan of care"
+  }
+ },
+ "situations": [
+  "E3",
+  "E7",
+  "E15",
+  "E16",
+  "E6",
+  "E4"
+ ]
+}

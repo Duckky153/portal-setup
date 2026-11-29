@@ -1,0 +1,42 @@
+{
+ "case": "S06",
+ "reference": "EXR7785747",
+ "outcome": "submit",
+ "stop": null,
+ "record": {
+  "member_id": "EX407880665",
+  "last_name": "Ruddock",
+  "date_of_birth": "06/08/1945",
+  "first_name": "Franklin",
+  "ordering_npi": "9164406818",
+  "rendering_npi": "9344840977",
+  "contact_name": "Daisy Kincaid",
+  "contact_phone": "555-0182",
+  "request_type": "Continuation",
+  "previous_reference": "EXR2302705",
+  "location": "Main clinic",
+  "diagnosis_codes": [
+   "QKZ14"
+  ],
+  "service": {
+   "start": "12/02/2026",
+   "end": "01/05/2027",
+   "visits": 10
+  },
+  "answers": {
+   "p9-visits-used": 22,
+   "p9-progress-date": "11/18/2026"
+  },
+  "documents": {
+   "progress_note": "Progress note",
+   "plan_of_care": "Evaluation and plan of care"
+  }
+ },
+ "situations": [
+  "E3",
+  "E7",
+  "E15",
+  "E16",
+  "E6"
+ ]
+}

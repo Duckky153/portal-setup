@@ -1,0 +1,63 @@
+{
+ "id": "S06",
+ "set": "scored",
+ "situations": [
+  "E3",
+  "E7",
+  "E15",
+  "E16",
+  "E6"
+ ],
+ "header": {
+  "patient_name": "Franklin Ruddock",
+  "date_of_birth": "06/08/1945",
+  "member_id": "EX407880665",
+  "practice_name": "Sample Physical Therapy",
+  "contact_name": "Daisy Kincaid",
+  "contact_phone": "555-0182",
+  "ordering_name": "Dr. Rosa Tenorio, MD",
+  "ordering_npi": "9164406818",
+  "rendering_name": "Warren Hesketh, PT, DPT",
+  "rendering_npi": "9344840977"
+ },
+ "documents": {
+  "referral": "PT CONTINUATION ORDER (sample)\nFranklin Ruddock    DOB 06/08/1945    ID EX407880665\nContinue PT - evaluate and treat\nQKZ1.4 right knee\n2x/wk x 5 wks\nRosa Tenorio, MD - NPI 9164406818\nSigned 11/12/2026",
+  "plan_of_care": "Updated POC (sample)\nFranklin Ruddock, DOB 06/08/1945\nRe-eval 11/18/2026, Main clinic\nHx: lives w/ daughter; PT here since 08/2026; no other PT\nFreq: 2x/wk x 5 wks -- 4 units/visit\nStart 12/02/2026 / Through 01/05/2027\nHEP: yes, start 08/25/2026 (updated 11/18/2026)\nWarren Hesketh, PT, DPT    NPI 9344840977",
+  "progress_note": "PROGRESS SUMMARY (SAMPLE)\nPt: Franklin Ruddock    DOB 06/08/1945\nDate of note: 11/18/2026\nPrior auth ref EXR2302705: 24 visits, 08/24/2026-11/13/2026\nVisits used: 22 (missed 2 wks in Oct, family travel)\nGains: amb 600 ft w/ cane (was 150 ft w/ walker); stairs 12 w/ rail\nRemaining: curb w/o assist, floor transfer\nPlan: continue 2x/wk per updated POC\nWarren Hesketh, PT, DPT",
+  "extra": null
+ },
+ "portal": {
+  "members": [
+   {
+    "first": "Franklin",
+    "last": "Ruddock",
+    "dob": "06/08/1945",
+    "member_id": "EX407880665",
+    "plan": "Example Choice PPO",
+    "coverage_status": "active",
+    "coverage_through": "12/31/2027",
+    "reviewed_elsewhere": false,
+    "requests": [
+     {
+      "ref": "EXR2302705",
+      "service": "PT-TRT",
+      "start": "08/24/2026",
+      "end": "11/13/2026",
+      "visits": 24,
+      "status": "Decided"
+     }
+    ]
+   }
+  ],
+  "providers": {
+   "9164406818": "Dr. Rosa Tenorio, MD",
+   "9344840977": "Warren Hesketh, PT, DPT"
+  },
+  "reference": "EXR7785747",
+  "reviewer": "Sample Review Partners",
+  "notice": false,
+  "timeout": false,
+  "expired_code": false,
+  "extra_question": null
+ }
+}

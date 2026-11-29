@@ -1,0 +1,35 @@
+[
+ {
+  "id": "C1",
+  "group": 1,
+  "kind": "step",
+  "case": "P01",
+  "action": 5,
+  "page": "P3",
+  "tool": "page",
+  "element": "p3-search",
+  "text": "On Member search, enter the case's member ID in «Member ID» once, click «Search», then click the «Select» result whose member ID matches the case card."
+ },
+ {
+  "id": "C2",
+  "group": 2,
+  "kind": "step",
+  "case": "P05",
+  "action": 19,
+  "page": "P6",
+  "tool": "page",
+  "element": null,
+  "text": "On Providers, enter «Ordering provider NPI» and «Rendering provider NPI» from the case card before any «Look up»; choose the clinic the plan of care names in «Rendering location»; enter «Contact name» and «Contact phone» from the case card; then click «Next»."
+ },
+ {
+  "id": "C3",
+  "group": 5,
+  "kind": "step",
+  "case": "P05",
+  "action": 5,
+  "page": "P2",
+  "tool": "page",
+  "element": "p2-new",
+  "text": "On Home, if a notice shows, click «Close»; then click «New authorization». Do not click any other tile or link."
+ }
+]

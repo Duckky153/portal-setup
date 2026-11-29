@@ -1,0 +1,43 @@
+{
+ "case": "S15",
+ "reference": "EXR7000005",
+ "outcome": "submit",
+ "stop": null,
+ "record": {
+  "member_id": "EX567890124",
+  "last_name": "Gallardo",
+  "date_of_birth": "12/03/1982",
+  "first_name": "Lourdes",
+  "ordering_npi": "9000000841",
+  "rendering_npi": "9000000924",
+  "contact_name": "Neil Upchurch",
+  "contact_phone": "555-0105",
+  "request_type": "Continuation",
+  "previous_reference": "EXR6100202",
+  "location": "Main clinic",
+  "diagnosis_codes": [
+   "QHP62"
+  ],
+  "service": {
+   "start": "12/10/2026",
+   "end": "01/14/2027",
+   "visits": 10
+  },
+  "answers": {
+   "p9-visits-used": 8,
+   "p9-progress-date": "11/20/2026"
+  },
+  "documents": {
+   "progress_note": "Progress note",
+   "plan_of_care": "Evaluation and plan of care"
+  }
+ },
+ "situations": [
+  "E3",
+  "E7",
+  "E15",
+  "E16",
+  "E6",
+  "E8"
+ ]
+}

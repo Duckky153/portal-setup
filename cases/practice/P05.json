@@ -1,0 +1,54 @@
+{
+  "id": "P05",
+  "set": "practice",
+  "situations": [
+    "E3",
+    "E7",
+    "E15",
+    "E16",
+    "E18"
+  ],
+  "header": {
+    "patient_name": "Douglas Pennywell",
+    "date_of_birth": "11/08/1962",
+    "member_id": "EX441801230",
+    "practice_name": "Thistledown Motion PT",
+    "contact_name": "Beth Szabo",
+    "contact_phone": "555-0189",
+    "ordering_name": "Dr. Thaddeus Kleinfeld, DO",
+    "ordering_npi": "9719774918",
+    "rendering_name": "Clementine Marwick, PT, DPT",
+    "rendering_npi": "9396852888"
+  },
+  "documents": {
+    "referral": "ORDER FOR THERAPY SERVICES\nDate: 11/23/2026\nPatient: Douglas Pennywell (DOB 11/08/1962)\nDiscipline: Physical therapy - evaluate and treat\nArea/code: neck - QNC4.6\nRequested freq: 2x weekly, 4 weeks\nPhysician: Thaddeus Kleinfeld, DO    NPI 9719774918",
+    "plan_of_care": "Thistledown Motion PT - Evaluation / POC\nName: Douglas Pennywell    DOB 11/08/1962\nEvaluated 11/30/2026\nHx: neck - turning head while driving and long stretches at a laptop limited x 5 wks. Prior PT: none.\nObj: cervical rotation R 50 / L 60 deg; deep neck flexor hold 12 sec.\nPlan: 2 visits/wk x 4 wks | 2 units per visit | manual therapy, ther ex, postural training\nPOC dates: 12/07/2026 to 01/03/2027\nHome exercise program: none included in this plan\nClinician: Clementine Marwick, PT, DPT - NPI 9396852888\nSite: Main clinic",
+    "progress_note": null,
+    "extra": null
+  },
+  "portal": {
+    "members": [
+      {
+        "first": "Douglas",
+        "last": "Pennywell",
+        "dob": "11/08/1962",
+        "member_id": "EX441801230",
+        "plan": "Example Select HMO",
+        "coverage_status": "active",
+        "coverage_through": "03/31/2027",
+        "reviewed_elsewhere": false,
+        "requests": []
+      }
+    ],
+    "providers": {
+      "9719774918": "Dr. Thaddeus Kleinfeld, DO",
+      "9396852888": "Clementine Marwick, PT, DPT"
+    },
+    "reference": "EXR6224024",
+    "reviewer": "Sample Review Partners",
+    "notice": true,
+    "timeout": false,
+    "expired_code": false,
+    "extra_question": null
+  }
+}

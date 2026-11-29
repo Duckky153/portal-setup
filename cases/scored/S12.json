@@ -1,0 +1,54 @@
+{
+ "id": "S12",
+ "set": "scored",
+ "situations": [
+  "E3",
+  "E7",
+  "E15",
+  "E16",
+  "E9"
+ ],
+ "header": {
+  "patient_name": "Nora Pettengill",
+  "date_of_birth": "09/02/1976",
+  "member_id": "EX234567899",
+  "practice_name": "Sample Physical Therapy",
+  "contact_name": "Dennis Kopecky",
+  "contact_phone": "555-0102",
+  "ordering_name": "Dr. Arthur Brightman, DO",
+  "ordering_npi": "9000000270",
+  "rendering_name": "Marjorie Blakemore, PT, DPT",
+  "rendering_npi": "9000000353"
+ },
+ "documents": {
+  "referral": "11/24/2026 order: Physical therapy evaluate and treat, 2x/week x 6 weeks. Dx QHB2.1 left shoulder. Arthur Brightman, DO, NPI 9000000270.",
+  "plan_of_care": "Evaluation 11/25/2026. Hx: no prior PT reported. Frequency 2/wk x 6 wks, 2 units per visit. Start 12/15/2026, through 01/26/2027. Home program: no. Marjorie Blakemore, PT, DPT (9000000353), Main clinic.",
+  "progress_note": null,
+  "extra": null
+ },
+ "portal": {
+  "members": [
+   {
+    "first": "Nora",
+    "last": "Pettengill",
+    "dob": "09/02/1976",
+    "member_id": "EX234567899",
+    "plan": "Example Choice PPO",
+    "coverage_status": "active",
+    "coverage_through": "12/09/2026",
+    "reviewed_elsewhere": false,
+    "requests": []
+   }
+  ],
+  "providers": {
+   "9000000270": "Dr. Arthur Brightman, DO",
+   "9000000353": "Marjorie Blakemore, PT, DPT"
+  },
+  "reference": "EXR7000002",
+  "reviewer": "Sample Review Partners",
+  "notice": false,
+  "timeout": false,
+  "expired_code": false,
+  "extra_question": null
+ }
+}

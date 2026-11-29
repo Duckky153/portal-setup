@@ -1,0 +1,63 @@
+{
+  "id": "P09",
+  "set": "practice",
+  "situations": [
+    "E3",
+    "E7",
+    "E15",
+    "E16",
+    "E11"
+  ],
+  "header": {
+    "patient_name": "Anil Pemberton",
+    "date_of_birth": "03/11/1984",
+    "member_id": "EX920453065",
+    "practice_name": "Hollin Park Therapy",
+    "contact_name": "Royce Delacroix",
+    "contact_phone": "555-0109",
+    "ordering_name": "Dr. Emeka Stroud, MD",
+    "ordering_npi": "9279557471",
+    "rendering_name": "Prudence Duvall, PT, DPT",
+    "rendering_npi": "9881030040"
+  },
+  "documents": {
+    "referral": "REFERRAL\nEmeka Stroud, MD - Orthopedics\nPt name: Anil Pemberton    DOB 03/11/1984\nDx: QAN5.3 right ankle\nOrders: PT eval and treat 2x/wk x 7 wks\nReferring MD: Emeka Stroud, MD, NPI 9279557471\nDate of order: 11/17/2026",
+    "plan_of_care": "Hollin Park Therapy - Physical Therapy Plan of Care\nPatient: Anil Pemberton    DOB: 03/11/1984\nEval: 11/20/2026\nHx: R ankle - can't jog; uneven ground difficult x 4 wks. Prior PT: none.\nObj: R ankle DF 4 deg; eversion 4-/5; anterior reach R 55 cm / L 66 cm.\nPlan: 2 visits per wk x 7 wks with 3 units per visit; ther ex, balance, manual therapy.\nDates of service: 12/02/2026 to 01/19/2027\nHEP: Yes - begins 11/20/2026\nTreating therapist: Prudence Duvall, PT, DPT    NPI 9881030040\nClinic: Main clinic",
+    "progress_note": null,
+    "extra": null
+  },
+  "portal": {
+    "members": [
+      {
+        "first": "Anil",
+        "last": "Pemberton",
+        "dob": "03/11/1984",
+        "member_id": "EX920453065",
+        "plan": "Example Core EPO",
+        "coverage_status": "active",
+        "coverage_through": "12/31/2027",
+        "reviewed_elsewhere": false,
+        "requests": [
+          {
+            "ref": "EXR8695394",
+            "service": "PT-TRT",
+            "start": "11/23/2026",
+            "end": "01/03/2027",
+            "visits": 12,
+            "status": "In review"
+          }
+        ]
+      }
+    ],
+    "providers": {
+      "9279557471": "Dr. Emeka Stroud, MD",
+      "9881030040": "Prudence Duvall, PT, DPT"
+    },
+    "reference": "EXR1144254",
+    "reviewer": "Sample Review Partners",
+    "notice": false,
+    "timeout": false,
+    "expired_code": false,
+    "extra_question": null
+  }
+}

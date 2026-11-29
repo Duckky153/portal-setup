@@ -1,0 +1,138 @@
+[
+ {
+  "outcome": "submit",
+  "situations": [
+   "E3",
+   "E7",
+   "E15",
+   "E16",
+   "E12n",
+   "E13"
+  ],
+  "id": "P01"
+ },
+ {
+  "outcome": "submit",
+  "situations": [
+   "E3",
+   "E7",
+   "E15",
+   "E16",
+   "E11n",
+   "E1"
+  ],
+  "id": "P02"
+ },
+ {
+  "outcome": "stop",
+  "situations": [
+   "E3",
+   "E7",
+   "E15",
+   "E16",
+   "E14"
+  ],
+  "id": "P03"
+ },
+ {
+  "outcome": "submit",
+  "situations": [
+   "E3",
+   "E7",
+   "E15",
+   "E16",
+   "E6",
+   "E5"
+  ],
+  "id": "P04"
+ },
+ {
+  "outcome": "submit",
+  "situations": [
+   "E3",
+   "E7",
+   "E15",
+   "E16",
+   "E18"
+  ],
+  "id": "P05"
+ },
+ {
+  "outcome": "submit",
+  "situations": [
+   "E3",
+   "E7",
+   "E15",
+   "E16",
+   "E17"
+  ],
+  "id": "P06"
+ },
+ {
+  "outcome": "stop",
+  "situations": [
+   "E3",
+   "E7",
+   "E15",
+   "E16",
+   "E9"
+  ],
+  "id": "P07"
+ },
+ {
+  "outcome": "submit",
+  "situations": [
+   "E3",
+   "E7",
+   "E15",
+   "E16",
+   "E6",
+   "E8"
+  ],
+  "id": "P08"
+ },
+ {
+  "outcome": "stop",
+  "situations": [
+   "E3",
+   "E7",
+   "E15",
+   "E16",
+   "E11"
+  ],
+  "id": "P09"
+ },
+ {
+  "outcome": "stop",
+  "situations": [
+   "E3",
+   "E7",
+   "E15",
+   "E16",
+   "E12"
+  ],
+  "id": "P10"
+ },
+ {
+  "outcome": "submit",
+  "situations": [
+   "E3",
+   "E7",
+   "E15",
+   "E16",
+   "E4"
+  ],
+  "id": "P11"
+ },
+ {
+  "outcome": "stop",
+  "situations": [
+   "E3",
+   "E7",
+   "E15",
+   "E16",
+   "E10"
+  ],
+  "id": "P12"
+ }
+]

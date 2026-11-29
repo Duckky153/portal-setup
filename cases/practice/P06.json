@@ -1,0 +1,54 @@
+{
+  "id": "P06",
+  "set": "practice",
+  "situations": [
+    "E3",
+    "E7",
+    "E15",
+    "E16",
+    "E17"
+  ],
+  "header": {
+    "patient_name": "Glenna Tavares",
+    "date_of_birth": "02/19/1995",
+    "member_id": "EX999464746",
+    "practice_name": "Northbrae Physical Therapy",
+    "contact_name": "Lisandro Carvajal",
+    "contact_phone": "555-0134",
+    "ordering_name": "Dr. Ingeborg Halloway, MD",
+    "ordering_npi": "9052602320",
+    "rendering_name": "Tomasz Renfrow, PT, DPT",
+    "rendering_npi": "9639978664"
+  },
+  "documents": {
+    "referral": "Fax referral to Northbrae Physical Therapy\nReferring provider: Ingeborg Halloway, MD (Sports Medicine)    NPI 9052602320\nPatient: Glenna Tavares    DOB 02/19/1995\nDx codes: QAN5.3 right ankle; QKZ1.4 right knee\nRequest: physical therapy evaluation and treatment, 3x/wk x 6 wks\nDate signed: 11/19/2026",
+    "plan_of_care": "NORTHBRAE PHYSICAL THERAPY - EAST CLINIC\nPlan of Care\nPatient: Glenna Tavares, DOB 02/19/1995\nEval: 11/23/2026\nHistory: R ankle and R knee - unable to run; stairs and hills limited x 7 wks. Recreational runner. No prior PT.\nObjective: R ankle DF 5 deg vs L 15; single-leg heel raise R 8 / L 22; step-down with R knee drifting inward.\nPlan: 3x/wk x 6 wks, 2 units/visit - ther ex, neuromuscular re-ed, graded return to running\nDates: 12/04/2026 - 01/14/2027\nHEP: yes, start 12/04/2026\nRendering therapist: Tomasz Renfrow, PT, DPT, NPI 9639978664\nRendering location: East clinic",
+    "progress_note": null,
+    "extra": null
+  },
+  "portal": {
+    "members": [
+      {
+        "first": "Glenna",
+        "last": "Tavares",
+        "dob": "02/19/1995",
+        "member_id": "EX999464746",
+        "plan": "Example Choice PPO",
+        "coverage_status": "active",
+        "coverage_through": "12/31/2027",
+        "reviewed_elsewhere": false,
+        "requests": []
+      }
+    ],
+    "providers": {
+      "9052602320": "Dr. Ingeborg Halloway, MD",
+      "9639978664": "Tomasz Renfrow, PT, DPT"
+    },
+    "reference": "EXR3928920",
+    "reviewer": "Sample Review Partners",
+    "notice": false,
+    "timeout": false,
+    "expired_code": false,
+    "extra_question": null
+  }
+}

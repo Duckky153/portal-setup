@@ -1,0 +1,43 @@
+{
+  "case": "P08",
+  "outcome": "submit",
+  "stop": null,
+  "record": {
+    "member_id": "EX144775434",
+    "last_name": "Quist",
+    "date_of_birth": "10/27/1949",
+    "first_name": "Bernice",
+    "request_type": "Continuation",
+    "previous_reference": "EXR2252840",
+    "ordering_npi": "9948053514",
+    "rendering_npi": "9156408160",
+    "location": "Main clinic",
+    "contact_name": "Inga Vukovic",
+    "contact_phone": "555-0171",
+    "diagnosis_codes": [
+      "QKZ14"
+    ],
+    "service": {
+      "start": "12/03/2026",
+      "end": "01/13/2027",
+      "visits": 12
+    },
+    "answers": {
+      "p9-visits-used": "15",
+      "p9-progress-date": "11/19/2026"
+    },
+    "documents": {
+      "progress_note": "Progress note",
+      "plan_of_care": "Evaluation and plan of care"
+    }
+  },
+  "situations": [
+    "E3",
+    "E7",
+    "E15",
+    "E16",
+    "E6",
+    "E8"
+  ],
+  "reference": "EXR4774165"
+}

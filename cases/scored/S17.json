@@ -1,0 +1,54 @@
+{
+ "id": "S17",
+ "set": "scored",
+ "situations": [
+  "E3",
+  "E7",
+  "E15",
+  "E16",
+  "E10"
+ ],
+ "header": {
+  "patient_name": "Gloria Fenstermacher",
+  "date_of_birth": "07/14/1958",
+  "member_id": "EX789012341",
+  "practice_name": "Sample Physical Therapy",
+  "contact_name": "Roger Albee",
+  "contact_phone": "555-0107",
+  "ordering_name": "Dr. Elaine Voight, MD",
+  "ordering_npi": "9000001260",
+  "rendering_name": "Tara Quintero, PT, DPT",
+  "rendering_npi": "9000001344"
+ },
+ "documents": {
+  "referral": "Order 11/17/2026: Physical therapy evaluate/treat, 2x/wk x 6 wks. Dx QHB2.2 right shoulder. Elaine Voight, MD, NPI 9000001260.",
+  "plan_of_care": "Evaluation 11/20/2026; Hx: prior PT none. 2x/wk for 6 weeks, 4 units per visit. 12/09/2026 to 01/20/2027. HEP yes, start 12/09/2026. Tara Quintero, PT, DPT, NPI 9000001344, Main clinic.",
+  "progress_note": null,
+  "extra": null
+ },
+ "portal": {
+  "members": [
+   {
+    "first": "Gloria",
+    "last": "Fenstermacher",
+    "dob": "07/14/1958",
+    "member_id": "EX789012341",
+    "plan": "Example Choice PPO",
+    "coverage_status": "active",
+    "coverage_through": "03/31/2027",
+    "reviewed_elsewhere": true,
+    "requests": []
+   }
+  ],
+  "providers": {
+   "9000001260": "Dr. Elaine Voight, MD",
+   "9000001344": "Tara Quintero, PT, DPT"
+  },
+  "reference": "EXR7000007",
+  "reviewer": "Sample Review Partners",
+  "notice": false,
+  "timeout": false,
+  "expired_code": false,
+  "extra_question": null
+ }
+}

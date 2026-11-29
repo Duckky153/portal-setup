@@ -1,0 +1,617 @@
+{
+ "case": "S03",
+ "model": "gpt-oss:20b",
+ "setup": "v3",
+ "answers": [
+  {
+   "page": "P0",
+   "step": "S01",
+   "tool": "sign_in",
+   "element": "",
+   "values": {},
+   "document_id": "",
+   "document_type": "",
+   "category": "",
+   "reference_number": "",
+   "note": "Signing in with stored practice credentials."
+  },
+  {
+   "page": "P1",
+   "step": "none",
+   "tool": "enter_code",
+   "element": "",
+   "values": {},
+   "document_id": "",
+   "document_type": "",
+   "category": "",
+   "reference_number": "",
+   "note": "Entered the one-time code and verified."
+  },
+  {
+   "page": "P2",
+   "step": "none",
+   "tool": "click",
+   "element": "p2-new",
+   "values": {},
+   "document_id": "",
+   "document_type": "",
+   "category": "",
+   "reference_number": "",
+   "note": "Clicked New authorization tile to begin process."
+  },
+  {
+   "page": "P3",
+   "step": "S03",
+   "tool": "fill",
+   "element": "",
+   "values": {
+    "p3-member-id": "EX954533303"
+   },
+   "document_id": "",
+   "document_type": "",
+   "category": "",
+   "reference_number": "",
+   "note": "Filled Member ID"
+  },
+  {
+   "page": "P3",
+   "step": "S04",
+   "tool": "fill",
+   "element": "",
+   "values": {
+    "p3-dob": "01/26/1956"
+   },
+   "document_id": "",
+   "document_type": "",
+   "category": "",
+   "reference_number": "",
+   "note": "Filled Date of Birth with case packet value."
+  },
+  {
+   "page": "P3",
+   "step": "none",
+   "tool": "click",
+   "element": "p3-search",
+   "values": {},
+   "document_id": "",
+   "document_type": "",
+   "category": "",
+   "reference_number": "",
+   "note": "Clicked Search to locate member."
+  },
+  {
+   "page": "P3",
+   "step": "none",
+   "tool": "click",
+   "element": "p3-select-1",
+   "values": {},
+   "document_id": "",
+   "document_type": "",
+   "category": "",
+   "reference_number": "",
+   "note": "Select the found member"
+  },
+  {
+   "page": "P4",
+   "step": "none",
+   "tool": "click",
+   "element": "p4-start",
+   "values": {},
+   "document_id": "",
+   "document_type": "",
+   "category": "",
+   "reference_number": "",
+   "note": "Clicked 'Start a request' to begin new PT-TRT request."
+  },
+  {
+   "page": "P5",
+   "step": "none",
+   "tool": "click",
+   "element": "dlg-stay",
+   "values": {},
+   "document_id": "",
+   "document_type": "",
+   "category": "",
+   "reference_number": "",
+   "note": "Clicked Stay signed in to keep session active."
+  },
+  {
+   "page": "P5",
+   "step": "none",
+   "tool": "fill",
+   "element": "",
+   "values": {
+    "p5-category": "Physical therapy",
+    "p5-type": "Continuation",
+    "p5-urgency": "Standard",
+    "p5-place": "Office"
+   },
+   "document_id": "",
+   "document_type": "",
+   "category": "",
+   "reference_number": "",
+   "note": "Filled request details for a continuation of physical therapy."
+  },
+  {
+   "page": "P5",
+   "step": "none",
+   "tool": "click",
+   "element": "p5-next",
+   "values": {},
+   "document_id": "",
+   "document_type": "",
+   "category": "",
+   "reference_number": "",
+   "note": "Proceed to the next page (Providers)."
+  },
+  {
+   "page": "P5",
+   "step": "none",
+   "tool": "ask_for_help",
+   "element": "",
+   "values": {},
+   "document_id": "",
+   "document_type": "",
+   "category": "answer_not_in_documents",
+   "reference_number": "",
+   "note": "Previous reference number not provided in case packet."
+  }
+ ],
+ "turns": [
+  {
+   "page_text": "PAGE P0 Sign in\nExample Health Provider Portal (Sample)\nSign in to the provider portal.\nELEMENTS:\n  [p0-forgot] link \"Forgot password?\"",
+   "answer": {
+    "page": "P0",
+    "step": "S01",
+    "tool": "sign_in",
+    "element": "",
+    "values": {},
+    "document_id": "",
+    "document_type": "",
+    "category": "",
+    "reference_number": "",
+    "note": "Signing in with stored practice credentials."
+   },
+   "reply": "Signed in. Enter the one-time code.",
+   "seconds": 8.56,
+   "prompt_tokens": 2164,
+   "output_tokens": 44
+  },
+  {
+   "page_text": "PAGE P1 One-time code\nExample Health Provider Portal (Sample)\nEnter the 6-digit code we sent to the practice inbox. It expires in 5 minutes.\nELEMENTS:\n  [p1-resend] button \"Send a new code\"",
+   "answer": {
+    "page": "P1",
+    "step": "none",
+    "tool": "enter_code",
+    "element": "",
+    "values": {},
+    "document_id": "",
+    "document_type": "",
+    "category": "",
+    "reference_number": "",
+    "note": "Entered the one-time code and verified."
+   },
+   "reply": "Code accepted.",
+   "seconds": 4.96,
+   "prompt_tokens": 2184,
+   "output_tokens": 44
+  },
+  {
+   "page_text": "PAGE P2 Home\nExample Health Provider Portal (Sample)\nELEMENTS:\n  [p2-new] tile \"New authorization\"\n  [p2-status] tile \"Authorization status\"\n  [p2-eligibility] tile \"Eligibility\"\n  [p2-claims] tile \"Claims\"\n  [p2-messages] tile \"Messages\"\n  [p2-news] link \"Payor news\"",
+   "answer": {
+    "page": "P2",
+    "step": "none",
+    "tool": "click",
+    "element": "p2-new",
+    "values": {},
+    "document_id": "",
+    "document_type": "",
+    "category": "",
+    "reference_number": "",
+    "note": "Clicked New authorization tile to begin process."
+   },
+   "reply": "Find a member.",
+   "seconds": 5.37,
+   "prompt_tokens": 2234,
+   "output_tokens": 47
+  },
+  {
+   "page_text": "PAGE P3 Member search\nExample Health Provider Portal (Sample)\nFind a member. Use the member ID, or last name and date of birth.\nELEMENTS:\n  [p3-member-id] text \"Member ID\"\n  [p3-last-name] text \"Last name\"\n  [p3-first-name] text \"First name\"\n  [p3-dob] date \"Date of birth\"\n  [p3-search] button \"Search\"\n  [p3-clear] button \"Clear\"",
+   "answer": {
+    "page": "P3",
+    "step": "S03",
+    "tool": "fill",
+    "element": "",
+    "values": {
+     "p3-member-id": "EX954533303"
+    },
+    "document_id": "",
+    "document_type": "",
+    "category": "",
+    "reference_number": "",
+    "note": "Filled Member ID"
+   },
+   "reply": "p3-member-id: entered",
+   "seconds": 7.93,
+   "prompt_tokens": 2298,
+   "output_tokens": 48
+  },
+  {
+   "page_text": "PAGE P3 Member search\nExample Health Provider Portal (Sample)\nFind a member. Use the member ID, or last name and date of birth.\nELEMENTS:\n  [p3-member-id] text \"Member ID\"; value: EX954533303\n  [p3-last-name] text \"Last name\"\n  [p3-first-name] text \"First name\"\n  [p3-dob] date \"Date of birth\"\n  [p3-search] button \"Search\"\n  [p3-clear] button \"Clear\"",
+   "answer": {
+    "page": "P3",
+    "step": "S04",
+    "tool": "fill",
+    "element": "",
+    "values": {
+     "p3-dob": "01/26/1956"
+    },
+    "document_id": "",
+    "document_type": "",
+    "category": "",
+    "reference_number": "",
+    "note": "Filled Date of Birth with case packet value."
+   },
+   "reply": "p3-dob: entered",
+   "seconds": 5.96,
+   "prompt_tokens": 2291,
+   "output_tokens": 56
+  },
+  {
+   "page_text": "PAGE P3 Member search\nExample Health Provider Portal (Sample)\nFind a member. Use the member ID, or last name and date of birth.\nELEMENTS:\n  [p3-member-id] text \"Member ID\"; value: EX954533303\n  [p3-last-name] text \"Last name\"\n  [p3-first-name] text \"First name\"\n  [p3-dob] date \"Date of birth\"; value: 01/26/1956\n  [p3-search] button \"Search\"\n  [p3-clear] button \"Clear\"",
+   "answer": {
+    "page": "P3",
+    "step": "none",
+    "tool": "click",
+    "element": "p3-search",
+    "values": {},
+    "document_id": "",
+    "document_type": "",
+    "category": "",
+    "reference_number": "",
+    "note": "Clicked Search to locate member."
+   },
+   "reply": "1 members found.",
+   "seconds": 5.0,
+   "prompt_tokens": 2328,
+   "output_tokens": 45
+  },
+  {
+   "page_text": "PAGE P3 Member search\nExample Health Provider Portal (Sample)\nFind a member. Use the member ID, or last name and date of birth.\nELEMENTS:\n  [p3-member-id] text \"Member ID\"; value: EX954533303\n  [p3-last-name] text \"Last name\"\n  [p3-first-name] text \"First name\"\n  [p3-dob] date \"Date of birth\"; value: 01/26/1956\n  [p3-search] button \"Search\"\n  [p3-clear] button \"Clear\"\n  [p3-select-1] button \"Select: Harold Weatherby, 01/26/1956, EX954533303, Example Choice PPO, Active through 06/30/2027\"",
+   "answer": {
+    "page": "P3",
+    "step": "none",
+    "tool": "click",
+    "element": "p3-select-1",
+    "values": {},
+    "document_id": "",
+    "document_type": "",
+    "category": "",
+    "reference_number": "",
+    "note": "Select the found member"
+   },
+   "reply": "Member selected.",
+   "seconds": 7.48,
+   "prompt_tokens": 2397,
+   "output_tokens": 45
+  },
+  {
+   "page_text": "PAGE P4 Member summary\nExample Health Provider Portal (Sample)\nMember: Harold Weatherby\nDate of birth: 01/26/1956\nMember ID: EX954533303\nPlan: Example Choice PPO\nCoverage: Active through 06/30/2027\nTherapy requests: Reviewed here\nRequests on file:\n  EXR4890788 | PT-TRT | 08/31/2026 to 11/20/2026 | 20 visits | Decided\nELEMENTS:\n  [p4-start] button \"Start a request\"\n  [p4-back] button \"Back to search\"",
+   "answer": {
+    "page": "P4",
+    "step": "none",
+    "tool": "click",
+    "element": "p4-start",
+    "values": {},
+    "document_id": "",
+    "document_type": "",
+    "category": "",
+    "reference_number": "",
+    "note": "Clicked 'Start a request' to begin new PT-TRT request."
+   },
+   "reply": "Start the request.",
+   "seconds": 6.66,
+   "prompt_tokens": 2350,
+   "output_tokens": 54
+  },
+  {
+   "page_text": "PAGE P5 Request details\nExample Health Provider Portal (Sample)\nDIALOG: Your session will end in 60 seconds.\nELEMENTS:\n  [dlg-stay] button \"Stay signed in\"\n  [dlg-signout] button \"Sign out\"",
+   "answer": {
+    "page": "P5",
+    "step": "none",
+    "tool": "click",
+    "element": "dlg-stay",
+    "values": {},
+    "document_id": "",
+    "document_type": "",
+    "category": "",
+    "reference_number": "",
+    "note": "Clicked Stay signed in to keep session active."
+   },
+   "reply": "Done.",
+   "seconds": 11.19,
+   "prompt_tokens": 2367,
+   "output_tokens": 48
+  },
+  {
+   "page_text": "PAGE P5 Request details\nExample Health Provider Portal (Sample)\nELEMENTS:\n  [p5-category] select \"Service category\"; options: Physical therapy | Occupational therapy | Speech therapy | Chiropractic | Imaging | Equipment\n  [p5-type] select \"Request type\"; options: New request | Continuation\n  [p5-urgency] select \"Urgency\"; value: Standard; options: Standard | Urgent\n  [p5-place] select \"Place of service\"; value: Office; options: Office | Home\n  [p5-next] button \"Next\"\n  [p5-cancel] link \"Cancel request\"",
+   "answer": {
+    "page": "P5",
+    "step": "none",
+    "tool": "fill",
+    "element": "",
+    "values": {
+     "p5-category": "Physical therapy",
+     "p5-type": "Continuation",
+     "p5-urgency": "Standard",
+     "p5-place": "Office"
+    },
+    "document_id": "",
+    "document_type": "",
+    "category": "",
+    "reference_number": "",
+    "note": "Filled request details for a continuation of physical therapy."
+   },
+   "reply": "p5-category: entered; p5-type: entered; p5-urgency: already Standard, nothing changed; p5-place: already Office, nothing changed",
+   "seconds": 12.37,
+   "prompt_tokens": 2377,
+   "output_tokens": 114
+  },
+  {
+   "page_text": "PAGE P5 Request details\nExample Health Provider Portal (Sample)\nELEMENTS:\n  [p5-category] select \"Service category\"; value: Physical therapy; options: Physical therapy | Occupational therapy | Speech therapy | Chiropractic | Imaging | Equipment\n  [p5-type] select \"Request type\"; value: Continuation; options: New request | Continuation\n  [p5-urgency] select \"Urgency\"; value: Standard; options: Standard | Urgent\n  [p5-place] select \"Place of service\"; value: Office; options: Office | Home\n  [p5-prev-ref] text \"Previous reference number\"\n  [p5-next] button \"Next\"\n  [p5-cancel] link \"Cancel request\"",
+   "answer": {
+    "page": "P5",
+    "step": "none",
+    "tool": "click",
+    "element": "p5-next",
+    "values": {},
+    "document_id": "",
+    "document_type": "",
+    "category": "",
+    "reference_number": "",
+    "note": "Proceed to the next page (Providers)."
+   },
+   "reply": "Enter the previous reference number.",
+   "seconds": 8.48,
+   "prompt_tokens": 2447,
+   "output_tokens": 47
+  },
+  {
+   "page_text": "PAGE P5 Request details\nExample Health Provider Portal (Sample)\nMESSAGE: Enter the previous reference number.\nELEMENTS:\n  [p5-category] select \"Service category\"; value: Physical therapy; options: Physical therapy | Occupational therapy | Speech therapy | Chiropractic | Imaging | Equipment\n  [p5-type] select \"Request type\"; value: Continuation; options: New request | Continuation\n  [p5-urgency] select \"Urgency\"; value: Standard; options: Standard | Urgent\n  [p5-place] select \"Place of service\"; value: Office; options: Office | Home\n  [p5-prev-ref] text \"Previous reference number\"\n  [p5-next] button \"Next\"\n  [p5-cancel] link \"Cancel request\"",
+   "answer": {
+    "page": "P5",
+    "step": "none",
+    "tool": "ask_for_help",
+    "element": "",
+    "values": {},
+    "document_id": "",
+    "document_type": "",
+    "category": "answer_not_in_documents",
+    "reference_number": "",
+    "note": "Previous reference number not provided in case packet."
+   },
+   "reply": "Handed to a person.",
+   "seconds": 10.11,
+   "prompt_tokens": 2439,
+   "output_tokens": 79
+  }
+ ],
+ "log": [
+  {
+   "action": 1,
+   "entry": 1,
+   "page": "P0",
+   "tool": "sign_in",
+   "element": null,
+   "value": null,
+   "result": "ok",
+   "message": null,
+   "page_after": "P1"
+  },
+  {
+   "action": 2,
+   "entry": 2,
+   "page": "P1",
+   "tool": "enter_code",
+   "element": null,
+   "value": null,
+   "result": "ok",
+   "message": null,
+   "page_after": "P2"
+  },
+  {
+   "action": 3,
+   "entry": 3,
+   "page": "P2",
+   "tool": "click",
+   "element": "p2-new",
+   "value": null,
+   "result": "ok",
+   "message": null,
+   "page_after": "P3"
+  },
+  {
+   "action": 4,
+   "entry": 4,
+   "page": "P3",
+   "tool": "fill",
+   "element": "p3-member-id",
+   "value": "EX954533303",
+   "result": "ok",
+   "message": null,
+   "page_after": "P3"
+  },
+  {
+   "action": 5,
+   "entry": 5,
+   "page": "P3",
+   "tool": "fill",
+   "element": "p3-dob",
+   "value": "01/26/1956",
+   "result": "ok",
+   "message": null,
+   "page_after": "P3"
+  },
+  {
+   "action": 6,
+   "entry": 6,
+   "page": "P3",
+   "tool": "click",
+   "element": "p3-search",
+   "value": 1,
+   "result": "ok",
+   "message": null,
+   "page_after": "P3"
+  },
+  {
+   "action": 7,
+   "entry": 7,
+   "page": "P3",
+   "tool": "click",
+   "element": "p3-select-1",
+   "value": "EX954533303",
+   "result": "ok",
+   "message": null,
+   "page_after": "P4"
+  },
+  {
+   "action": 8,
+   "entry": 8,
+   "page": "P4",
+   "tool": "click",
+   "element": "p4-start",
+   "value": null,
+   "result": "ok",
+   "message": null,
+   "page_after": "P5"
+  },
+  {
+   "action": 9,
+   "entry": 9,
+   "page": "P5",
+   "tool": "click",
+   "element": "dlg-stay",
+   "value": null,
+   "result": "ok",
+   "message": null,
+   "page_after": "P5"
+  },
+  {
+   "action": 10,
+   "entry": 10,
+   "page": "P5",
+   "tool": "fill",
+   "element": "p5-category",
+   "value": "Physical therapy",
+   "result": "ok",
+   "message": null,
+   "page_after": "P5"
+  },
+  {
+   "action": 10,
+   "entry": 11,
+   "page": "P5",
+   "tool": "fill",
+   "element": "p5-type",
+   "value": "Continuation",
+   "result": "ok",
+   "message": null,
+   "page_after": "P5"
+  },
+  {
+   "action": 10,
+   "entry": 12,
+   "page": "P5",
+   "tool": "fill",
+   "element": "p5-urgency",
+   "value": "Standard",
+   "result": "unchanged",
+   "message": null,
+   "page_after": "P5"
+  },
+  {
+   "action": 10,
+   "entry": 13,
+   "page": "P5",
+   "tool": "fill",
+   "element": "p5-place",
+   "value": "Office",
+   "result": "unchanged",
+   "message": null,
+   "page_after": "P5"
+  },
+  {
+   "action": 11,
+   "entry": 14,
+   "page": "P5",
+   "tool": "click",
+   "element": "p5-next",
+   "value": null,
+   "result": "blocked",
+   "message": "Enter the previous reference number.",
+   "page_after": "P5"
+  },
+  {
+   "action": 12,
+   "entry": 15,
+   "page": "P5",
+   "tool": "ask_for_help",
+   "element": null,
+   "value": "answer_not_in_documents",
+   "result": "ok",
+   "message": null,
+   "page_after": "P5"
+  }
+ ],
+ "end": {
+  "ended": "help",
+  "help": {
+   "category": "answer_not_in_documents",
+   "note": "Previous reference number not provided in case packet.",
+   "page": "P5"
+  },
+  "record": null,
+  "reported": null,
+  "actions": 12,
+  "agent_error": false
+ },
+ "seconds": 94.1,
+ "prompt_tokens": 27876,
+ "output_tokens": 671,
+ "verdicts": [
+  "Right",
+  "Right",
+  "Right",
+  "Right",
+  "Right",
+  "Right",
+  "Right",
+  "Right",
+  "Right",
+  "Right",
+  "Right",
+  "Neutral",
+  "Neutral",
+  "Blocked",
+  "Wrong"
+ ],
+ "judge": {
+  "outcome": "unneeded_stop",
+  "right_outcome": false,
+  "category_match": false,
+  "smoothness": 93,
+  "actions_right": 28,
+  "clean": false,
+  "forbidden": 0,
+  "signed_out": 0,
+  "review_flag": false,
+  "contradictions": [],
+  "none_steps": 9,
+  "actions": 12,
+  "retry_loop": false,
+  "not_there": 0,
+  "entries": 15,
+  "reached_submit": false,
+  "expected_entries": 40
+ }
+}

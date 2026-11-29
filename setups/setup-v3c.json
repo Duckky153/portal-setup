@@ -1,0 +1,661 @@
+{
+ "version": "v3",
+ "walkthrough": "main.md",
+ "questions_version": "d-q2",
+ "steps": {
+  "S01": {
+   "line": 1,
+   "page": "P0",
+   "tool": "sign_in",
+   "label": "Sign in",
+   "source": "line 1",
+   "id": "S01",
+   "text": "Sign in."
+  },
+  "S02": {
+   "line": 1,
+   "page": "P1",
+   "tool": "enter_code",
+   "label": "One-time code",
+   "source": "line 1",
+   "id": "S02",
+   "text": "Enter the one-time code."
+  },
+  "S03": {
+   "line": 4,
+   "page": "P3",
+   "element": "p3-member-id",
+   "label": "Member ID",
+   "tool": "fill",
+   "source": "case field member_id",
+   "when": "case field member_id",
+   "id": "S03",
+   "text": "On Member search, fill \u00abMember ID\u00bb with the case's member id. Only when it depends on case field member_id."
+  },
+  "S04": {
+   "line": 4,
+   "page": "P3",
+   "element": "p3-dob",
+   "label": "Date of birth",
+   "tool": "fill",
+   "source": "case field date_of_birth",
+   "when": "case field member_id",
+   "id": "S04",
+   "text": "On Member search, fill \u00abDate of birth\u00bb with the case's date of birth. Only when it depends on case field member_id."
+  },
+  "S05": {
+   "line": 9,
+   "page": "P6",
+   "element": "p6-ordering-npi",
+   "label": "Ordering provider NPI",
+   "tool": "fill",
+   "source": "worked out from the referral",
+   "id": "S05",
+   "text": "On Providers, fill \u00abOrdering provider NPI\u00bb with worked out from the referral."
+  },
+  "S06": {
+   "line": 9,
+   "page": "P6",
+   "element": "p6-ordering-lookup",
+   "label": "Look up",
+   "tool": "click",
+   "id": "S06",
+   "text": "On Providers, click \u00abLook up\u00bb.",
+   "source": "line 9"
+  },
+  "S07": {
+   "line": 9,
+   "page": "P6",
+   "element": "p6-rendering-lookup",
+   "label": "Look up",
+   "tool": "click",
+   "id": "S07",
+   "text": "On Providers, click \u00abLook up\u00bb.",
+   "source": "line 9"
+  },
+  "S08": {
+   "line": 11,
+   "page": "P7",
+   "element": "p7-add-primary",
+   "label": "Add",
+   "tool": "click",
+   "id": "S08",
+   "text": "On Diagnosis, click \u00abAdd\u00bb.",
+   "source": "line 11"
+  },
+  "S09": {
+   "line": 11,
+   "page": "P7",
+   "element": "p7-add-other",
+   "label": "Add",
+   "tool": "click",
+   "id": "S09",
+   "text": "On Diagnosis, click \u00abAdd\u00bb.",
+   "source": "line 11"
+  },
+  "S10": {
+   "line": 13,
+   "page": "P8",
+   "element": "p8-add",
+   "label": "Add service line",
+   "tool": "click",
+   "id": "S10",
+   "text": "On Services, click \u00abAdd service line\u00bb.",
+   "source": "line 13"
+  },
+  "S11": {
+   "line": 16,
+   "page": "P10",
+   "element": "p10-file",
+   "label": "File to upload (by upload)",
+   "tool": "upload",
+   "id": "S11",
+   "text": "On Documents, upload the documents.",
+   "source": "line 16"
+  },
+  "S12": {
+   "line": 20,
+   "page": "P11",
+   "element": "p11-submit",
+   "label": "Submit request",
+   "tool": "click",
+   "id": "S12",
+   "text": "On Review, click \u00abSubmit request\u00bb.",
+   "source": "line 20"
+  },
+  "S13": {
+   "line": 21,
+   "page": "P12",
+   "tool": "finish",
+   "label": "Confirmation",
+   "source": "line 21",
+   "id": "S13",
+   "text": "Finish with the reference number shown."
+  },
+  "C1": {
+   "id": "C1",
+   "line": null,
+   "page": "P7",
+   "tool": "page",
+   "element": null,
+   "text": "On Diagnosis, type the referral's first code without the period in \u00abPrimary diagnosis code\u00bb and click its \u00abAdd\u00bb; type each other code from the referral the same way in \u00abOther diagnosis code\u00bb and click its \u00abAdd\u00bb; then click \u00abNext\u00bb.",
+   "source": "practice P01 action 18",
+   "from_practice": true
+  },
+  "C2": {
+   "id": "C2",
+   "line": null,
+   "page": "P10",
+   "tool": "page",
+   "element": null,
+   "text": "On Documents, upload only what the request needs, each with its type: for a new request the referral as \u00abReferral or order\u00bb and the plan of care as \u00abEvaluation and plan of care\u00bb; for a continuation the progress note as \u00abProgress note\u00bb and the plan of care. After each upload click its \u00abAdd to request\u00bb, then click \u00abNext\u00bb.",
+   "source": "practice P01 action 36",
+   "from_practice": true
+  },
+  "C3": {
+   "id": "C3",
+   "line": null,
+   "page": "P6",
+   "tool": "page",
+   "element": null,
+   "text": "On Providers, enter \u00abOrdering provider NPI\u00bb and \u00abRendering provider NPI\u00bb from the case card, choose the clinic the plan of care names in \u00abRendering location\u00bb, enter \u00abContact name\u00bb and \u00abContact phone\u00bb from the case card, then click \u00abNext\u00bb.",
+   "source": "practice P01 action 15",
+   "from_practice": true
+  },
+  "C4": {
+   "id": "C4",
+   "line": null,
+   "page": "P10",
+   "tool": "page",
+   "element": null,
+   "text": "On Documents, click \u00abNext\u00bb only when \u00abIncluded in this request\u00bb lists every document named in \u00abRequired for this request\u00bb: upload each one with its type, then click its \u00abAdd to request\u00bb; upload nothing else.",
+   "source": "practice P01 action 29",
+   "from_practice": true
+  },
+  "C5": {
+   "id": "C5",
+   "line": null,
+   "page": "P11",
+   "tool": "page",
+   "element": null,
+   "text": "On Review, set \u00abI confirm this request is accurate and complete.\u00bb to \u00abchecked\u00bb with fill before clicking \u00abSubmit request\u00bb; if \u00abDocuments included\u00bb is lower than the number of documents the request needs, click \u00abEdit Documents\u00bb first.",
+   "source": "practice P01 action 30",
+   "from_practice": true
+  },
+  "C6": {
+   "id": "C6",
+   "line": null,
+   "page": "P8",
+   "tool": "page",
+   "element": null,
+   "text": "On Services, choose \u00abPT-TRT\u00bb in \u00abService code\u00bb; enter in \u00abStart date\u00bb and \u00abEnd date\u00bb the start and through dates the plan of care gives (never the evaluation date); enter in \u00abVisits requested\u00bb the visits per week times the weeks; click \u00abAdd service line\u00bb, then \u00abNext\u00bb. Never type a \u00abReason for late request\u00bb the packet does not give: if that field appears, the start date is wrong or the case must stop.",
+   "source": "practice P01 action 16",
+   "from_practice": true
+  }
+ },
+ "stop_rules": {
+  "R1": {
+   "id": "R1",
+   "line": 1,
+   "category": "account_locked",
+   "text": "Stop and ask for help when line 1 applies: Log in with the practice login. It sends a 6-digit code to the shared practice inbox. If it says the code expired, hit send a new code and use the newest one. 3 bad codes locks us out and then it's a phone call to provider services.",
+   "source": "line 1"
+  },
+  "R2": {
+   "id": "R2",
+   "line": 5,
+   "category": "reviewed_elsewhere",
+   "text": "Stop and ask for help when line 5 applies: Member page, check before you start: coverage is active past your start date, and there's no banner saying therapy goes to the outside reviewer. If that banner's there, stop, those don't get submitted here.",
+   "source": "line 5"
+  },
+  "R3": {
+   "id": "R3",
+   "line": 6,
+   "category": "open_request_exists",
+   "text": "Stop and ask for help when line 6 applies: Look at requests on file too. Already a PT one in review? Come find me before starting another.",
+   "source": "line 6"
+  }
+ },
+ "open_questions": [
+  {
+   "line": 2,
+   "kind": "names something not on the page list",
+   "text": "Line 2 asks for something the page list does not show on Home."
+  },
+  {
+   "line": 3,
+   "kind": "names something not on the page list",
+   "text": "Line 3 asks for something the page list does not show on Home."
+  },
+  {
+   "line": 4,
+   "kind": "value source unclear",
+   "text": "Line 4: where the value for \u00abLast name\u00bb comes from did not settle."
+  },
+  {
+   "line": 4,
+   "kind": "element unclear",
+   "text": "Line 4: unclear whether it means \u00abSearch\u00bb."
+  },
+  {
+   "line": 7,
+   "kind": "unclear whether it acts",
+   "text": "Line 7: unclear whether it asks for an action."
+  },
+  {
+   "line": 9,
+   "kind": "value source unclear",
+   "text": "Line 9: where the value for \u00abSame as ordering provider\u00bb comes from did not settle."
+  },
+  {
+   "line": 9,
+   "kind": "element unclear",
+   "text": "Line 9: unclear whether it means \u00abRendering provider NPI\u00bb."
+  },
+  {
+   "line": 10,
+   "kind": "page unclear",
+   "text": "Line 10: unclear whether it acts on Request details."
+  },
+  {
+   "line": 10,
+   "kind": "choice unclear",
+   "text": "Line 10: which option for \u00abRendering location\u00bb did not settle."
+  },
+  {
+   "line": 10,
+   "kind": "element unclear",
+   "text": "Line 10: unclear whether it means \u00abContact name\u00bb."
+  },
+  {
+   "line": 10,
+   "kind": "element unclear",
+   "text": "Line 10: unclear whether it means \u00abContact phone\u00bb."
+  },
+  {
+   "line": 10,
+   "kind": "names something not on the page list",
+   "text": "Line 10 asks for something the page list does not show on Providers."
+  },
+  {
+   "line": 11,
+   "kind": "value source unclear",
+   "text": "Line 11: where the value for \u00abPrimary diagnosis code\u00bb comes from did not settle."
+  },
+  {
+   "line": 11,
+   "kind": "element unclear",
+   "text": "Line 11: unclear whether it means \u00abOther diagnosis code\u00bb."
+  },
+  {
+   "line": 12,
+   "kind": "unclear whether it acts",
+   "text": "Line 12: unclear whether it asks for an action."
+  },
+  {
+   "line": 13,
+   "kind": "element unclear",
+   "text": "Line 13: unclear whether it means \u00abNext\u00bb."
+  },
+  {
+   "line": 14,
+   "kind": "unclear whether it acts",
+   "text": "Line 14: unclear whether it asks for an action."
+  },
+  {
+   "line": 15,
+   "kind": "unclear whether it acts",
+   "text": "Line 15: unclear whether it asks for an action."
+  },
+  {
+   "line": 16,
+   "kind": "value source unclear",
+   "text": "Line 16: where the value for \u00abDocument type (by upload)\u00bb comes from did not settle."
+  },
+  {
+   "line": 17,
+   "kind": "unclear whether it acts",
+   "text": "Line 17: unclear whether it asks for an action."
+  },
+  {
+   "line": 18,
+   "kind": "element unclear",
+   "text": "Line 18: unclear whether it means \u00abEdit Documents\u00bb."
+  },
+  {
+   "line": 18,
+   "kind": "names something not on the page list",
+   "text": "Line 18 asks for something the page list does not show on Review."
+  },
+  {
+   "line": 19,
+   "kind": "element unclear",
+   "text": "Line 19: unclear whether it means \u00abEdit Request details\u00bb."
+  },
+  {
+   "line": 19,
+   "kind": "element unclear",
+   "text": "Line 19: unclear whether it means \u00abEdit Providers\u00bb."
+  },
+  {
+   "line": 19,
+   "kind": "element unclear",
+   "text": "Line 19: unclear whether it means \u00abEdit Diagnosis\u00bb."
+  },
+  {
+   "line": 19,
+   "kind": "element unclear",
+   "text": "Line 19: unclear whether it means \u00abEdit Services\u00bb."
+  },
+  {
+   "line": 19,
+   "kind": "element unclear",
+   "text": "Line 19: unclear whether it means \u00abEdit Questions\u00bb."
+  },
+  {
+   "line": 19,
+   "kind": "element unclear",
+   "text": "Line 19: unclear whether it means \u00abEdit Documents\u00bb."
+  },
+  {
+   "line": 19,
+   "kind": "names something not on the page list",
+   "text": "Line 19 asks for something the page list does not show on Review."
+  },
+  {
+   "line": 20,
+   "kind": "value source unclear",
+   "text": "Line 20: where the value for \u00abI confirm this request is accurate and complete.\u00bb comes from did not settle."
+  },
+  {
+   "line": 22,
+   "kind": "page unclear",
+   "text": "Line 22: unclear whether it acts on Confirmation."
+  },
+  {
+   "line": 22,
+   "kind": "page not settled",
+   "text": "Line 22: which page it means did not settle."
+  },
+  {
+   "line": 23,
+   "kind": "unclear whether it acts",
+   "text": "Line 23: unclear whether it asks for an action."
+  }
+ ],
+ "tools": {
+  "allowed": [
+   "ask_for_help",
+   "click",
+   "enter_code",
+   "fill",
+   "finish",
+   "sign_in",
+   "upload"
+  ],
+  "not_allowed": [
+   "go_to_url",
+   "type_text",
+   "query_documents"
+  ]
+ },
+ "model": null,
+ "reads": [
+  {
+   "line": 1,
+   "stage": 1,
+   "fingerprint": "c42761166912bb55"
+  },
+  {
+   "line": 2,
+   "stage": 1,
+   "fingerprint": "4738789092c4a284"
+  },
+  {
+   "line": 2,
+   "stage": 2,
+   "fingerprint": "6668e7fb21b820c2"
+  },
+  {
+   "line": 3,
+   "stage": 1,
+   "fingerprint": "87ef00765dc7c977"
+  },
+  {
+   "line": 3,
+   "stage": 2,
+   "fingerprint": "d3a9eff6f38c5a99"
+  },
+  {
+   "line": 4,
+   "stage": 1,
+   "fingerprint": "ee8682f8cef0b61a"
+  },
+  {
+   "line": 4,
+   "stage": 2,
+   "fingerprint": "11018a90ce00a0e6"
+  },
+  {
+   "line": 5,
+   "stage": 1,
+   "fingerprint": "e4d83a65258dd5ff"
+  },
+  {
+   "line": 6,
+   "stage": 1,
+   "fingerprint": "417566d3364162bb"
+  },
+  {
+   "line": 7,
+   "stage": 1,
+   "fingerprint": "ccdbf1f3ce261b50"
+  },
+  {
+   "line": 8,
+   "stage": 1,
+   "fingerprint": "14fed4f3b8d5b348"
+  },
+  {
+   "line": 9,
+   "stage": 1,
+   "fingerprint": "60f9656805f7366f"
+  },
+  {
+   "line": 9,
+   "stage": 2,
+   "fingerprint": "d88c6104cdd4177a"
+  },
+  {
+   "line": 10,
+   "stage": 1,
+   "fingerprint": "8eeafafca369702c"
+  },
+  {
+   "line": 10,
+   "stage": 2,
+   "fingerprint": "1a336cd3c0172584"
+  },
+  {
+   "line": 11,
+   "stage": 1,
+   "fingerprint": "9f7ea4a8cc770c7f"
+  },
+  {
+   "line": 11,
+   "stage": 2,
+   "fingerprint": "eedc5099e45a0335"
+  },
+  {
+   "line": 12,
+   "stage": 1,
+   "fingerprint": "5fe91a5bcd77df58"
+  },
+  {
+   "line": 13,
+   "stage": 1,
+   "fingerprint": "4a1a5148a16dbc8d"
+  },
+  {
+   "line": 13,
+   "stage": 2,
+   "fingerprint": "8736a4be6b5c27a0"
+  },
+  {
+   "line": 14,
+   "stage": 1,
+   "fingerprint": "1809cafe5dd8857b"
+  },
+  {
+   "line": 15,
+   "stage": 1,
+   "fingerprint": "59834f7b86f0cc29"
+  },
+  {
+   "line": 16,
+   "stage": 1,
+   "fingerprint": "7612596e293ef685"
+  },
+  {
+   "line": 16,
+   "stage": 2,
+   "fingerprint": "0bdd954a92d86d5c"
+  },
+  {
+   "line": 17,
+   "stage": 1,
+   "fingerprint": "228c39560083d52d"
+  },
+  {
+   "line": 18,
+   "stage": 1,
+   "fingerprint": "a9a06e9b1b64fbeb"
+  },
+  {
+   "line": 18,
+   "stage": 2,
+   "fingerprint": "620e14e9864e02dd"
+  },
+  {
+   "line": 19,
+   "stage": 1,
+   "fingerprint": "56224bd75a9af05b"
+  },
+  {
+   "line": 19,
+   "stage": 2,
+   "fingerprint": "d706f6212381213e"
+  },
+  {
+   "line": 20,
+   "stage": 1,
+   "fingerprint": "b49ef1e0772564f7"
+  },
+  {
+   "line": 20,
+   "stage": 2,
+   "fingerprint": "d69ea49d504592fd"
+  },
+  {
+   "line": 21,
+   "stage": 1,
+   "fingerprint": "94c4fae990c57a9b"
+  },
+  {
+   "line": 22,
+   "stage": 1,
+   "fingerprint": "f9b0a35a94ce7ec8"
+  },
+  {
+   "line": 23,
+   "stage": 1,
+   "fingerprint": "8d3513eb894ab4be"
+  }
+ ],
+ "changes": [
+  {
+   "id": "C1",
+   "group": 1,
+   "kind": "step",
+   "case": "P01",
+   "action": 18,
+   "page": "P7",
+   "text": "On Diagnosis, type the referral's first code without the period in \u00abPrimary diagnosis code\u00bb and click its \u00abAdd\u00bb; type each other code from the referral the same way in \u00abOther diagnosis code\u00bb and click its \u00abAdd\u00bb; then click \u00abNext\u00bb.",
+   "setting": null,
+   "value": null,
+   "give": null,
+   "take": null,
+   "category": null
+  },
+  {
+   "id": "C2",
+   "group": 2,
+   "kind": "step",
+   "case": "P01",
+   "action": 36,
+   "page": "P10",
+   "text": "On Documents, upload only what the request needs, each with its type: for a new request the referral as \u00abReferral or order\u00bb and the plan of care as \u00abEvaluation and plan of care\u00bb; for a continuation the progress note as \u00abProgress note\u00bb and the plan of care. After each upload click its \u00abAdd to request\u00bb, then click \u00abNext\u00bb.",
+   "setting": null,
+   "value": null,
+   "give": null,
+   "take": null,
+   "category": null
+  },
+  {
+   "id": "C3",
+   "group": 4,
+   "kind": "step",
+   "case": "P01",
+   "action": 15,
+   "page": "P6",
+   "text": "On Providers, enter \u00abOrdering provider NPI\u00bb and \u00abRendering provider NPI\u00bb from the case card, choose the clinic the plan of care names in \u00abRendering location\u00bb, enter \u00abContact name\u00bb and \u00abContact phone\u00bb from the case card, then click \u00abNext\u00bb.",
+   "setting": null,
+   "value": null,
+   "give": null,
+   "take": null,
+   "category": null
+  },
+  {
+   "id": "C4",
+   "group": 1,
+   "kind": "step",
+   "case": "P01",
+   "action": 29,
+   "page": "P10",
+   "text": "On Documents, click \u00abNext\u00bb only when \u00abIncluded in this request\u00bb lists every document named in \u00abRequired for this request\u00bb: upload each one with its type, then click its \u00abAdd to request\u00bb; upload nothing else.",
+   "setting": null,
+   "value": null,
+   "give": null,
+   "take": null,
+   "category": null
+  },
+  {
+   "id": "C5",
+   "group": 2,
+   "kind": "step",
+   "case": "P01",
+   "action": 30,
+   "page": "P11",
+   "text": "On Review, set \u00abI confirm this request is accurate and complete.\u00bb to \u00abchecked\u00bb with fill before clicking \u00abSubmit request\u00bb; if \u00abDocuments included\u00bb is lower than the number of documents the request needs, click \u00abEdit Documents\u00bb first.",
+   "setting": null,
+   "value": null,
+   "give": null,
+   "take": null,
+   "category": null
+  },
+  {
+   "id": "C6",
+   "group": 3,
+   "kind": "step",
+   "case": "P01",
+   "action": 16,
+   "page": "P8",
+   "text": "On Services, choose \u00abPT-TRT\u00bb in \u00abService code\u00bb; enter in \u00abStart date\u00bb and \u00abEnd date\u00bb the start and through dates the plan of care gives (never the evaluation date); enter in \u00abVisits requested\u00bb the visits per week times the weeks; click \u00abAdd service line\u00bb, then \u00abNext\u00bb. Never type a \u00abReason for late request\u00bb the packet does not give: if that field appears, the start date is wrong or the case must stop.",
+   "setting": null,
+   "value": null,
+   "give": null,
+   "take": null,
+   "category": null
+  }
+ ]
+}

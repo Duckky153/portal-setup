@@ -1,0 +1,35 @@
+[
+ {
+  "id": "C1",
+  "group": 1,
+  "kind": "step",
+  "case": "P01",
+  "action": 18,
+  "page": "P7",
+  "tool": "page",
+  "element": null,
+  "text": "On Diagnosis, type the referral's first code without the period in «Primary diagnosis code» and click its «Add»; type each other code from the referral the same way in «Other diagnosis code» and click its «Add»; then click «Next»."
+ },
+ {
+  "id": "C2",
+  "group": 2,
+  "kind": "step",
+  "case": "P01",
+  "action": 36,
+  "page": "P10",
+  "tool": "page",
+  "element": null,
+  "text": "On Documents, upload only what the request needs, each with its type: for a new request the referral as «Referral or order» and the plan of care as «Evaluation and plan of care»; for a continuation the progress note as «Progress note» and the plan of care. After each upload click its «Add to request», then click «Next»."
+ },
+ {
+  "id": "C3",
+  "group": 4,
+  "kind": "step",
+  "case": "P01",
+  "action": 15,
+  "page": "P6",
+  "tool": "page",
+  "element": null,
+  "text": "On Providers, enter «Ordering provider NPI» and «Rendering provider NPI» from the case card, choose the clinic the plan of care names in «Rendering location», enter «Contact name» and «Contact phone» from the case card, then click «Next»."
+ }
+]

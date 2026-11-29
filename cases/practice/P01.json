@@ -1,0 +1,57 @@
+{
+  "id": "P01",
+  "set": "practice",
+  "situations": [
+    "E3",
+    "E7",
+    "E15",
+    "E16",
+    "E12n",
+    "E13"
+  ],
+  "header": {
+    "patient_name": "Teresa Lindvall",
+    "date_of_birth": "04/17/1968",
+    "member_id": "EX607648391",
+    "practice_name": "Corbel Street Physical Therapy",
+    "contact_name": "Dorota Petrakis",
+    "contact_phone": "555-0142",
+    "ordering_name": "Dr. Renske Ostlund, MD",
+    "ordering_npi": "9686460764",
+    "rendering_name": "Joaquin Pruett, PT, DPT",
+    "rendering_npi": "9035903969"
+  },
+  "documents": {
+    "referral": "REFERRAL / ORDER - OUTPATIENT THERAPY\nPatient: Teresa Lindvall    DOB: 04/17/1968\nMember ID: EX607648391\nDx: QKZ1.5 (left knee)\nOrder: Physical therapy - eval and treat\nFrequency: 2x/wk x 6 wks\nOrdering physician: Renske Ostlund, MD    NPI: 9686460764\nOffice phone: 555-0131\nSigned: 11/18/2026",
+    "plan_of_care": "Corbel Street Physical Therapy\nINITIAL EVALUATION & PLAN OF CARE\nPt: Teresa Lindvall | DOB 04/17/1968 | Eval date: 11/24/2026\nReferring: Renske Ostlund, MD\nHx: L knee - trouble w/ stairs, kneeling and rising from low chairs x approx. 2 mo. Prior PT: yes, 8 visits at another practice, discharged about 5 months ago; no PT since.\nObj: L knee AROM 0-108 deg (R 0-135). 5x sit-to-stand 15.8 sec. Descends stairs step-to w/ rail.\nAssessment: limited w/ stairs and transfers; good rehab potential.\nInterventions: ther ex, neuromuscular re-ed, manual therapy\nFreq/duration: 2x/wk x 6 wks - 3 units per visit\nCert period: 12/03/2026 through 01/13/2027\nHEP: yes - start 11/24/2026\nGoals (6 wks): reciprocal stairs w/o rail; 5x STS under 12 sec; kneel in garden 10 min\nTherapist: Joaquin Pruett, PT, DPT | NPI 9035903969\nClinic: Main clinic",
+    "progress_note": null,
+    "extra": "NEW PATIENT INTAKE - Corbel Street Physical Therapy\nName: Teresa Lindvall\nDate of birth: 04/17/1968\nMobile: 555-0152    Email: tlindvall@mail.example\nPreferred contact: text message\nEmergency contact: spouse, 555-0177\nBest appointment times: weekday mornings before 10\nHow did you hear about us: physician referral\nParking pass needed: yes\nConsent to appointment reminders: yes\nSignature on file - 11/24/2026"
+  },
+  "portal": {
+    "members": [
+      {
+        "first": "Teresa",
+        "last": "Lindvall",
+        "dob": "04/17/1968",
+        "member_id": "EX607648391",
+        "plan": "Example Choice PPO",
+        "coverage_status": "active",
+        "coverage_through": "12/31/2027",
+        "reviewed_elsewhere": false,
+        "requests": []
+      }
+    ],
+    "providers": {
+      "9686460764": "Dr. Renske Ostlund, MD",
+      "9035903969": "Joaquin Pruett, PT, DPT"
+    },
+    "reference": "EXR7653033",
+    "reviewer": "Sample Review Partners",
+    "notice": false,
+    "timeout": false,
+    "expired_code": false,
+    "extra_question": {
+      "answer": "Yes"
+    }
+  }
+}

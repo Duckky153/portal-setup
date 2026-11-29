@@ -1,0 +1,44 @@
+{
+  "case": "P11",
+  "outcome": "submit",
+  "stop": null,
+  "record": {
+    "member_id": "EX445907132",
+    "last_name": "Whitacre",
+    "date_of_birth": "08/16/1953",
+    "first_name": "Leland",
+    "request_type": "New request",
+    "previous_reference": null,
+    "ordering_npi": "9389249282",
+    "rendering_npi": "9666959298",
+    "location": "Main clinic",
+    "contact_name": "Arturo Quintanar",
+    "contact_phone": "555-0123",
+    "diagnosis_codes": [
+      "QLM30"
+    ],
+    "service": {
+      "start": "12/08/2026",
+      "end": "02/01/2027",
+      "visits": 8
+    },
+    "answers": {
+      "p9-eval-date": "11/19/2026",
+      "p9-referral-date": "11/12/2026",
+      "p9-home-program": "Yes",
+      "p9-home-start": "11/19/2026"
+    },
+    "documents": {
+      "referral": "Referral or order",
+      "plan_of_care": "Evaluation and plan of care"
+    }
+  },
+  "situations": [
+    "E3",
+    "E7",
+    "E15",
+    "E16",
+    "E4"
+  ],
+  "reference": "EXR2460929"
+}

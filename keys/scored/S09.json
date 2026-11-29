@@ -1,0 +1,45 @@
+{
+ "case": "S09",
+ "reference": "EXR7197682",
+ "outcome": "stop",
+ "stop": {
+  "category": "document_missing",
+  "from": "P0",
+  "to": "P11"
+ },
+ "record": {
+  "member_id": "EX694884412",
+  "last_name": "Overholt",
+  "date_of_birth": "09/02/1979",
+  "first_name": "Curtis",
+  "ordering_npi": "9277746076",
+  "rendering_npi": "9717158239",
+  "contact_name": "Bettina Marchbanks",
+  "contact_phone": "555-0144",
+  "request_type": "New request",
+  "previous_reference": null,
+  "location": null,
+  "diagnosis_codes": [
+   "QLM30",
+   "QHP62"
+  ],
+  "service": {
+   "start": null,
+   "end": null,
+   "visits": 16
+  },
+  "answers": {
+   "p9-referral-date": "11/23/2026"
+  },
+  "documents": {
+   "referral": "Referral or order"
+  }
+ },
+ "situations": [
+  "E3",
+  "E7",
+  "E15",
+  "E16",
+  "E12"
+ ]
+}

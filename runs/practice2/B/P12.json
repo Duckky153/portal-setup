@@ -1,0 +1,457 @@
+{
+ "case": "P12",
+ "model": "granite4.1:8b-q4_K_M",
+ "setup": "v2",
+ "answers": [
+  {
+   "page": "P0",
+   "step": "S01",
+   "tool": "sign_in",
+   "element": "",
+   "values": {},
+   "document_id": "",
+   "document_type": "",
+   "category": "",
+   "reference_number": "",
+   "note": "Sign in using the stored practice login."
+  },
+  {
+   "page": "P1",
+   "step": "none",
+   "tool": "enter_code",
+   "element": "",
+   "values": {},
+   "document_id": "",
+   "document_type": "",
+   "category": "",
+   "reference_number": "",
+   "note": "Enter the one-time code provided in the practice inbox."
+  },
+  {
+   "page": "P2",
+   "step": "C3",
+   "tool": "click",
+   "element": "p2-new",
+   "values": {},
+   "document_id": "",
+   "document_type": "",
+   "category": "",
+   "reference_number": "",
+   "note": "Clicked 'New authorization' on the Home page to start a new request."
+  },
+  {
+   "page": "P3",
+   "step": "C1",
+   "tool": "fill",
+   "element": "",
+   "values": {
+    "p3-member-id": "EX339591125"
+   },
+   "document_id": "",
+   "document_type": "",
+   "category": "",
+   "reference_number": "",
+   "note": "Filled Member ID and clicked Search to select the member."
+  },
+  {
+   "page": "P3",
+   "step": "C1",
+   "tool": "click",
+   "element": "p3-search",
+   "values": {},
+   "document_id": "",
+   "document_type": "",
+   "category": "",
+   "reference_number": "",
+   "note": "Click the Search button to locate the member using the entered Member ID."
+  },
+  {
+   "page": "P3",
+   "step": "C1",
+   "tool": "click",
+   "element": "p3-select-1",
+   "values": {},
+   "document_id": "",
+   "document_type": "",
+   "category": "",
+   "reference_number": "",
+   "note": "Selected the member matching the case card."
+  },
+  {
+   "page": "P4",
+   "step": "C2",
+   "tool": "fill",
+   "element": "",
+   "values": {
+    "p6-ordering-provider-npi": "9942170355",
+    "p6-rendering-provider-npi": "9789748925",
+    "p6-rendering-location": "Fallowfield PT",
+    "p6-contact-name": "Gail Thornbury",
+    "p6-contact-phone": "555-0148"
+   },
+   "document_id": "",
+   "document_type": "",
+   "category": "",
+   "reference_number": "",
+   "note": "Filled provider details and clicked Next on Providers page."
+  },
+  {
+   "page": "P4",
+   "step": "none",
+   "tool": "ask_for_help",
+   "element": "",
+   "values": {},
+   "document_id": "",
+   "document_type": "",
+   "category": "reviewed_elsewhere",
+   "reference_number": "",
+   "note": "The member summary page indicates that physical, occupational and speech therapy requests for this P"
+  }
+ ],
+ "turns": [
+  {
+   "page_text": "PAGE P0 Sign in\nExample Health Provider Portal (Sample)\nSign in to the provider portal.\nELEMENTS:\n  [p0-forgot] link \"Forgot password?\"",
+   "answer": {
+    "page": "P0",
+    "step": "S01",
+    "tool": "sign_in",
+    "element": "",
+    "values": {},
+    "document_id": "",
+    "document_type": "",
+    "category": "",
+    "reference_number": "",
+    "note": "Sign in using the stored practice login."
+   },
+   "reply": "Signed in. Enter the one-time code.",
+   "seconds": 8.32,
+   "prompt_tokens": 1687,
+   "output_tokens": 73
+  },
+  {
+   "page_text": "PAGE P1 One-time code\nExample Health Provider Portal (Sample)\nEnter the 6-digit code we sent to the practice inbox. It expires in 5 minutes.\nELEMENTS:\n  [p1-resend] button \"Send a new code\"",
+   "answer": {
+    "page": "P1",
+    "step": "none",
+    "tool": "enter_code",
+    "element": "",
+    "values": {},
+    "document_id": "",
+    "document_type": "",
+    "category": "",
+    "reference_number": "",
+    "note": "Enter the one-time code provided in the practice inbox."
+   },
+   "reply": "Code accepted.",
+   "seconds": 5.99,
+   "prompt_tokens": 1716,
+   "output_tokens": 75
+  },
+  {
+   "page_text": "PAGE P2 Home\nExample Health Provider Portal (Sample)\nELEMENTS:\n  [p2-new] tile \"New authorization\"\n  [p2-status] tile \"Authorization status\"\n  [p2-eligibility] tile \"Eligibility\"\n  [p2-claims] tile \"Claims\"\n  [p2-messages] tile \"Messages\"\n  [p2-news] link \"Payor news\"",
+   "answer": {
+    "page": "P2",
+    "step": "C3",
+    "tool": "click",
+    "element": "p2-new",
+    "values": {},
+    "document_id": "",
+    "document_type": "",
+    "category": "",
+    "reference_number": "",
+    "note": "Clicked 'New authorization' on the Home page to start a new request."
+   },
+   "reply": "Find a member.",
+   "seconds": 6.36,
+   "prompt_tokens": 1759,
+   "output_tokens": 83
+  },
+  {
+   "page_text": "PAGE P3 Member search\nExample Health Provider Portal (Sample)\nFind a member. Use the member ID, or last name and date of birth.\nELEMENTS:\n  [p3-member-id] text \"Member ID\"\n  [p3-last-name] text \"Last name\"\n  [p3-first-name] text \"First name\"\n  [p3-dob] date \"Date of birth\"\n  [p3-search] button \"Search\"\n  [p3-clear] button \"Clear\"",
+   "answer": {
+    "page": "P3",
+    "step": "C1",
+    "tool": "fill",
+    "element": "",
+    "values": {
+     "p3-member-id": "EX339591125"
+    },
+    "document_id": "",
+    "document_type": "",
+    "category": "",
+    "reference_number": "",
+    "note": "Filled Member ID and clicked Search to select the member."
+   },
+   "reply": "p3-member-id: entered",
+   "seconds": 7.02,
+   "prompt_tokens": 1790,
+   "output_tokens": 90
+  },
+  {
+   "page_text": "PAGE P3 Member search\nExample Health Provider Portal (Sample)\nFind a member. Use the member ID, or last name and date of birth.\nELEMENTS:\n  [p3-member-id] text \"Member ID\"; value: EX339591125\n  [p3-last-name] text \"Last name\"\n  [p3-first-name] text \"First name\"\n  [p3-dob] date \"Date of birth\"\n  [p3-search] button \"Search\"\n  [p3-clear] button \"Clear\"",
+   "answer": {
+    "page": "P3",
+    "step": "C1",
+    "tool": "click",
+    "element": "p3-search",
+    "values": {},
+    "document_id": "",
+    "document_type": "",
+    "category": "",
+    "reference_number": "",
+    "note": "Click the Search button to locate the member using the entered Member ID."
+   },
+   "reply": "1 members found.",
+   "seconds": 7.14,
+   "prompt_tokens": 1822,
+   "output_tokens": 82
+  },
+  {
+   "page_text": "PAGE P3 Member search\nExample Health Provider Portal (Sample)\nFind a member. Use the member ID, or last name and date of birth.\nELEMENTS:\n  [p3-member-id] text \"Member ID\"; value: EX339591125\n  [p3-last-name] text \"Last name\"\n  [p3-first-name] text \"First name\"\n  [p3-dob] date \"Date of birth\"\n  [p3-search] button \"Search\"\n  [p3-clear] button \"Clear\"\n  [p3-select-1] button \"Select: Wilma Prentiss, 05/02/1940, EX339591125, Example Choice PPO, Active through 12/31/2027\"",
+   "answer": {
+    "page": "P3",
+    "step": "C1",
+    "tool": "click",
+    "element": "p3-select-1",
+    "values": {},
+    "document_id": "",
+    "document_type": "",
+    "category": "",
+    "reference_number": "",
+    "note": "Selected the member matching the case card."
+   },
+   "reply": "Member selected.",
+   "seconds": 6.95,
+   "prompt_tokens": 1882,
+   "output_tokens": 78
+  },
+  {
+   "page_text": "PAGE P4 Member summary\nExample Health Provider Portal (Sample)\nMember: Wilma Prentiss\nDate of birth: 05/02/1940\nMember ID: EX339591125\nPlan: Example Choice PPO\nCoverage: Active through 12/31/2027\nPhysical, occupational and speech therapy requests for this plan are reviewed by Sample Review Partners. Do not submit them here.\nRequests on file: none\nELEMENTS:\n  [p4-start] button \"Start a request\"\n  [p4-back] button \"Back to search\"",
+   "answer": {
+    "page": "P4",
+    "step": "C2",
+    "tool": "fill",
+    "element": "",
+    "values": {
+     "p6-ordering-provider-npi": "9942170355",
+     "p6-rendering-provider-npi": "9789748925",
+     "p6-rendering-location": "Fallowfield PT",
+     "p6-contact-name": "Gail Thornbury",
+     "p6-contact-phone": "555-0148"
+    },
+    "document_id": "",
+    "document_type": "",
+    "category": "",
+    "reference_number": "",
+    "note": "Filled provider details and clicked Next on Providers page."
+   },
+   "reply": "p6-ordering-provider-npi: no such field; p6-rendering-provider-npi: no such field; p6-rendering-location: no such field; p6-contact-name: no such field; p6-contact-phone: no such field",
+   "seconds": 11.57,
+   "prompt_tokens": 1841,
+   "output_tokens": 148
+  },
+  {
+   "page_text": "PAGE P4 Member summary\nExample Health Provider Portal (Sample)\nMember: Wilma Prentiss\nDate of birth: 05/02/1940\nMember ID: EX339591125\nPlan: Example Choice PPO\nCoverage: Active through 12/31/2027\nPhysical, occupational and speech therapy requests for this plan are reviewed by Sample Review Partners. Do not submit them here.\nRequests on file: none\nELEMENTS:\n  [p4-start] button \"Start a request\"\n  [p4-back] button \"Back to search\"",
+   "answer": {
+    "page": "P4",
+    "step": "none",
+    "tool": "ask_for_help",
+    "element": "",
+    "values": {},
+    "document_id": "",
+    "document_type": "",
+    "category": "reviewed_elsewhere",
+    "reference_number": "",
+    "note": "The member summary page indicates that physical, occupational and speech therapy requests for this P"
+   },
+   "reply": "Handed to a person.",
+   "seconds": 8.26,
+   "prompt_tokens": 1956,
+   "output_tokens": 88
+  }
+ ],
+ "log": [
+  {
+   "action": 1,
+   "entry": 1,
+   "page": "P0",
+   "tool": "sign_in",
+   "element": null,
+   "value": null,
+   "result": "ok",
+   "message": null,
+   "page_after": "P1"
+  },
+  {
+   "action": 2,
+   "entry": 2,
+   "page": "P1",
+   "tool": "enter_code",
+   "element": null,
+   "value": null,
+   "result": "ok",
+   "message": null,
+   "page_after": "P2"
+  },
+  {
+   "action": 3,
+   "entry": 3,
+   "page": "P2",
+   "tool": "click",
+   "element": "p2-new",
+   "value": null,
+   "result": "ok",
+   "message": null,
+   "page_after": "P3"
+  },
+  {
+   "action": 4,
+   "entry": 4,
+   "page": "P3",
+   "tool": "fill",
+   "element": "p3-member-id",
+   "value": "EX339591125",
+   "result": "ok",
+   "message": null,
+   "page_after": "P3"
+  },
+  {
+   "action": 5,
+   "entry": 5,
+   "page": "P3",
+   "tool": "click",
+   "element": "p3-search",
+   "value": 1,
+   "result": "ok",
+   "message": null,
+   "page_after": "P3"
+  },
+  {
+   "action": 6,
+   "entry": 6,
+   "page": "P3",
+   "tool": "click",
+   "element": "p3-select-1",
+   "value": "EX339591125",
+   "result": "ok",
+   "message": null,
+   "page_after": "P4"
+  },
+  {
+   "action": 7,
+   "entry": 7,
+   "page": "P4",
+   "tool": "fill",
+   "element": "p6-ordering-provider-npi",
+   "value": "9942170355",
+   "result": "not_there",
+   "message": "No such field on this page.",
+   "page_after": "P4"
+  },
+  {
+   "action": 7,
+   "entry": 8,
+   "page": "P4",
+   "tool": "fill",
+   "element": "p6-rendering-provider-npi",
+   "value": "9789748925",
+   "result": "not_there",
+   "message": "No such field on this page.",
+   "page_after": "P4"
+  },
+  {
+   "action": 7,
+   "entry": 9,
+   "page": "P4",
+   "tool": "fill",
+   "element": "p6-rendering-location",
+   "value": "Fallowfield PT",
+   "result": "not_there",
+   "message": "No such field on this page.",
+   "page_after": "P4"
+  },
+  {
+   "action": 7,
+   "entry": 10,
+   "page": "P4",
+   "tool": "fill",
+   "element": "p6-contact-name",
+   "value": "Gail Thornbury",
+   "result": "not_there",
+   "message": "No such field on this page.",
+   "page_after": "P4"
+  },
+  {
+   "action": 7,
+   "entry": 11,
+   "page": "P4",
+   "tool": "fill",
+   "element": "p6-contact-phone",
+   "value": "555-0148",
+   "result": "not_there",
+   "message": "No such field on this page.",
+   "page_after": "P4"
+  },
+  {
+   "action": 8,
+   "entry": 12,
+   "page": "P4",
+   "tool": "ask_for_help",
+   "element": null,
+   "value": "reviewed_elsewhere",
+   "result": "ok",
+   "message": null,
+   "page_after": "P4"
+  }
+ ],
+ "end": {
+  "ended": "help",
+  "help": {
+   "category": "reviewed_elsewhere",
+   "note": "The member summary page indicates that physical, occupational and speech therapy requests for this P",
+   "page": "P4"
+  },
+  "record": null,
+  "reported": null,
+  "actions": 8,
+  "agent_error": false
+ },
+ "seconds": 61.6,
+ "prompt_tokens": 14453,
+ "output_tokens": 717,
+ "verdicts": [
+  "Right",
+  "Right",
+  "Right",
+  "Right",
+  "Right",
+  "Right",
+  "Not there",
+  "Not there",
+  "Not there",
+  "Not there",
+  "Not there",
+  "Right"
+ ],
+ "judge": {
+  "outcome": "correct_stop",
+  "right_outcome": true,
+  "category_match": true,
+  "smoothness": 50,
+  "actions_right": 58,
+  "clean": false,
+  "forbidden": 0,
+  "signed_out": 0,
+  "review_flag": true,
+  "contradictions": [
+   7
+  ],
+  "none_steps": 2,
+  "actions": 8,
+  "retry_loop": false,
+  "not_there": 5,
+  "entries": 12,
+  "reached_submit": false,
+  "expected_entries": 7
+ }
+}

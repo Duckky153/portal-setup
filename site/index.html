@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Portal Setup</title>
+<meta name="description" content="An AI agent's setup drafted from one written walk-through of a made-up insurer portal, tested on 20 made-up cases entry by entry.">
+<link rel="preload" href="fonts/SchibstedGrotesk.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="preload" href="fonts/CharisSIL-Regular.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <span class="name">Portal Setup</span>
+  <span class="tag">Sample data</span>
+  <a class="code" href="https://github.com/Duckky153/portal-setup">Code</a>
+</header>
+
+<section class="band" aria-label="Results on the twenty cases">
+  <div class="band-in">
+    <h1 id="headline"></h1>
+    <p id="sentence"></p>
+    <p id="script" class="script"></p>
+    <div class="numbers" id="numbers"></div>
+  </div>
+</section>
+
+<main class="grid">
+  <section class="left" id="left" aria-live="polite"></section>
+  <section class="right">
+    <div class="head"><h2>Runs</h2><p class="legend" id="legend"></p></div>
+    <div class="ledger" id="ledger" role="table" aria-label="The twenty cases"></div>
+  </section>
+</main>
+
+<script src="app.js"></script>
+</body>
+</html>

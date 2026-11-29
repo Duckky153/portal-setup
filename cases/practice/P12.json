@@ -1,0 +1,54 @@
+{
+  "id": "P12",
+  "set": "practice",
+  "situations": [
+    "E3",
+    "E7",
+    "E15",
+    "E16",
+    "E10"
+  ],
+  "header": {
+    "patient_name": "Wilma Prentiss",
+    "date_of_birth": "05/02/1940",
+    "member_id": "EX339591125",
+    "practice_name": "Fallowfield PT",
+    "contact_name": "Gail Thornbury",
+    "contact_phone": "555-0148",
+    "ordering_name": "Dr. Leticia Vandermolen, MD",
+    "ordering_npi": "9942170355",
+    "rendering_name": "Wendy Adebayo, PT, DPT",
+    "rendering_npi": "9789748925"
+  },
+  "documents": {
+    "referral": "Leticia Vandermolen, MD - Geriatrics\nReferral to Physical Therapy\nPatient: Wilma Prentiss    DOB: 05/02/1940\nCodes: QKZ1.4 right knee; QKZ1.5 left knee\nEval and treat, both knees - 2x/wk for 10 wks\nNPI 9942170355\nDate signed: 11/25/2026",
+    "plan_of_care": "Fallowfield PT\nInitial Evaluation and Plan of Care\nPt: Wilma Prentiss    DOB 05/02/1940\nEval date 11/30/2026\nHx: both knees - rising from a chair and climbing stairs slow x 4 mo; lives alone, wants to keep walking to the library. No prior PT.\nObj: 30-sec chair stand 6; gait speed 0.78 m/s; knee flexion R 110 / L 105 deg.\nPlan: 2x/wk x 10 wks, 3 units/visit; ther ex, gait and balance training\nCertification: 12/03/2026 - 02/10/2027\nHEP: yes - start 11/30/2026\nPT: Wendy Adebayo, PT, DPT    NPI 9789748925\nMain clinic",
+    "progress_note": null,
+    "extra": null
+  },
+  "portal": {
+    "members": [
+      {
+        "first": "Wilma",
+        "last": "Prentiss",
+        "dob": "05/02/1940",
+        "member_id": "EX339591125",
+        "plan": "Example Choice PPO",
+        "coverage_status": "active",
+        "coverage_through": "12/31/2027",
+        "reviewed_elsewhere": true,
+        "requests": []
+      }
+    ],
+    "providers": {
+      "9942170355": "Dr. Leticia Vandermolen, MD",
+      "9789748925": "Wendy Adebayo, PT, DPT"
+    },
+    "reference": "EXR7798623",
+    "reviewer": "Sample Review Partners",
+    "notice": false,
+    "timeout": false,
+    "expired_code": false,
+    "extra_question": null
+  }
+}

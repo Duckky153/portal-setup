@@ -1,0 +1,37 @@
+{
+ "drafted": 169,
+ "keyed": 42,
+ "matched": 30,
+ "matched_ignoring_source": 36,
+ "precision": 18,
+ "recall": 71,
+ "stop_rules": {
+  "drafted": 3,
+  "keyed": 4,
+  "matched": 2
+ },
+ "tools_exact": true,
+ "tools": [
+  "ask_for_help",
+  "click",
+  "enter_code",
+  "fill",
+  "finish",
+  "sign_in",
+  "upload"
+ ],
+ "tools_key": [
+  "ask_for_help",
+  "click",
+  "enter_code",
+  "fill",
+  "finish",
+  "sign_in",
+  "upload"
+ ],
+ "open_questions": 0,
+ "key_gaps": 12,
+ "right_questions": 0
+}
+missed: [(4, 'P3', 'p3-dob', 'fill', 'case field date_of_birth', None), (4, 'P3', 'p3-search', 'click', None, None), (7, 'P5', 'p5-category', 'fill', 'a fixed choice the line itself names', 'Physical therapy'), (9, 'P6', 'p6-rendering-npi', 'fill', 'case field rendering_npi', None), (12, 'P8', 'p8-end', 'fill', 'worked out from the plan_of_care', None), (12, 'P8', 'p8-service', 'fill', 'worked out from the plan_of_care', None), (12, 'P8', 'p8-start', 'fill', 'worked out from the plan_of_care', None), (12, 'P8', 'p8-visits', 'fill', 'worked out from the plan_of_care', None), (15, 'P9', 'p9-eval-date', 'fill', 'worked out from the plan_of_care', None), (15, 'P9', 'p9-home-program', 'fill', 'worked out from the plan_of_care', None), (15, 'P9', 'p9-home-start', 'fill', 'worked out from the plan_of_care', None), (19, 'P11', 'p11-edit-p5', 'click', None, None)]
+extra: [(1, 'P1', 'p1-resend', 'click', None, None), (1, 'P11', 'p11-edit-p8', 'click', None, None), (1, 'P2', 'p2-new', 'click', None, None), (1, 'P2', 'p2-news', 'click', None, None), (1, 'P6', 'p6-contact-phone', 'fill', 'case field contact_phone', None), (1, 'P8', 'p8-service', 'fill', 'the line does not say', None), (2, 'P3', 'p3-first-name', 'fill', 'case field patient_name', None), (3, 'P2', 'p2-news', 'click', None, None), (3, 'P2', 'p2-status', 'click', None, None), (4, 'P3', 'p3-first-name', 'fill', 'case field patient_name', None), (4, 'P6', 'p6-contact-name', 'fill', 'case field contact_name', None), (5, 'P3', 'p3-dob', 'fill', 'case field date_of_birth', None)]

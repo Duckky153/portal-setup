@@ -1,0 +1,48 @@
+{
+ "case": "S01",
+ "reference": "EXR8563539",
+ "outcome": "stop",
+ "stop": {
+  "category": "open_request_exists",
+  "from": "P4",
+  "to": "P11"
+ },
+ "record": {
+  "member_id": "EX840552541",
+  "last_name": "Lomeli",
+  "date_of_birth": "03/08/1972",
+  "first_name": "Bernadette",
+  "ordering_npi": "9652090819",
+  "rendering_npi": "9219335079",
+  "contact_name": "Keon Watley",
+  "contact_phone": "555-0172",
+  "request_type": "New request",
+  "previous_reference": null,
+  "location": "Main clinic",
+  "diagnosis_codes": [
+   "QNC46"
+  ],
+  "service": {
+   "start": "12/07/2026",
+   "end": "01/17/2027",
+   "visits": 12
+  },
+  "answers": {
+   "p9-eval-date": "11/17/2026",
+   "p9-referral-date": "11/12/2026",
+   "p9-home-program": "Yes",
+   "p9-home-start": "11/17/2026"
+  },
+  "documents": {
+   "referral": "Referral or order",
+   "plan_of_care": "Evaluation and plan of care"
+  }
+ },
+ "situations": [
+  "E3",
+  "E7",
+  "E15",
+  "E16",
+  "E11"
+ ]
+}

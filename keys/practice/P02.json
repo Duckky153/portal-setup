@@ -1,0 +1,46 @@
+{
+  "case": "P02",
+  "outcome": "submit",
+  "stop": null,
+  "record": {
+    "member_id": "EX269962239",
+    "last_name": "Haddad",
+    "date_of_birth": "09/03/1991",
+    "first_name": "Mira",
+    "request_type": "New request",
+    "previous_reference": null,
+    "ordering_npi": "9898148165",
+    "rendering_npi": "9282926333",
+    "location": "Main clinic",
+    "contact_name": "Ruthanne Lindgren",
+    "contact_phone": "555-0118",
+    "diagnosis_codes": [
+      "QHB22"
+    ],
+    "service": {
+      "start": "12/02/2026",
+      "end": "12/29/2026",
+      "visits": 12
+    },
+    "answers": {
+      "p9-eval-date": "11/30/2026",
+      "p9-referral-date": "11/20/2026",
+      "p9-home-program": "Yes",
+      "p9-home-start": "12/02/2026"
+    },
+    "documents": {
+      "referral": "Referral or order",
+      "plan_of_care": "Evaluation and plan of care"
+    }
+  },
+  "situations": [
+    "E3",
+    "E7",
+    "E15",
+    "E16",
+    "E11n",
+    "E1"
+  ],
+  "reference": "EXR2367666",
+  "member_row": 1
+}

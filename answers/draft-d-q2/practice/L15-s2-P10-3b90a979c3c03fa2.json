@@ -1,0 +1,158 @@
+{
+ "request_fingerprint": "3b90a979c3c03fa2",
+ "model": "jev-1.14.0",
+ "a": {
+  "answers": {
+   "acts_on__p10-file": {
+    "type": "noul",
+    "noul": 0.79
+   },
+   "acts_on__p10-type": {
+    "type": "noul",
+    "noul": 0.04
+   },
+   "source__p10-type": {
+    "type": "choice",
+    "choice": "worked out from the plan_of_care",
+    "confidence": 0.41,
+    "probabilities": {
+     "case field patient_name": 0.0,
+     "case field date_of_birth": 0.0,
+     "case field member_id": 0.0,
+     "case field practice_name": 0.0,
+     "case field contact_name": 0.0,
+     "case field contact_phone": 0.0,
+     "case field ordering_name": 0.01,
+     "case field ordering_npi": 0.0,
+     "case field rendering_name": 0.0,
+     "case field rendering_npi": 0.0,
+     "worked out from the referral": 0.3,
+     "worked out from the plan_of_care": 0.45,
+     "worked out from the progress_note": 0.0,
+     "a fixed choice the line itself names": 0.02,
+     "the line does not say": 0.22
+    }
+   },
+   "fixed__p10-type": {
+    "type": "choice",
+    "choice": "none named",
+    "confidence": 0.84,
+    "probabilities": {
+     "Referral or order": 0.02,
+     "Evaluation and plan of care": 0.11,
+     "Progress note": 0.0,
+     "Other": 0.0,
+     "none named": 0.87
+    }
+   },
+   "acts_on__p10-next": {
+    "type": "noul",
+    "noul": 0.01
+   },
+   "acts_on__p10-cancel": {
+    "type": "noul",
+    "noul": 0.0
+   },
+   "condition_on": {
+    "type": "choice",
+    "choice": "what the page shows",
+    "confidence": 0.51,
+    "probabilities": {
+     "case field patient_name": 0.0,
+     "case field date_of_birth": 0.0,
+     "case field member_id": 0.0,
+     "case field practice_name": 0.0,
+     "case field contact_name": 0.0,
+     "case field contact_phone": 0.0,
+     "case field ordering_name": 0.0,
+     "case field ordering_npi": 0.0,
+     "case field rendering_name": 0.0,
+     "case field rendering_npi": 0.0,
+     "what the referral says": 0.01,
+     "what the plan_of_care says": 0.02,
+     "what the progress_note says": 0.0,
+     "what the page shows": 0.54,
+     "no condition": 0.43
+    }
+   }
+  },
+  "input_tokens": 1270
+ },
+ "b": {
+  "answers": {
+   "condition_on": {
+    "type": "choice",
+    "choice": "what the page shows",
+    "confidence": 0.6,
+    "probabilities": {
+     "no condition": 0.36,
+     "what the page shows": 0.63,
+     "what the progress_note says": 0.0,
+     "what the plan_of_care says": 0.01,
+     "what the referral says": 0.0,
+     "case field rendering_npi": 0.0,
+     "case field rendering_name": 0.0,
+     "case field ordering_npi": 0.0,
+     "case field ordering_name": 0.0,
+     "case field contact_phone": 0.0,
+     "case field contact_name": 0.0,
+     "case field practice_name": 0.0,
+     "case field member_id": 0.0,
+     "case field date_of_birth": 0.0,
+     "case field patient_name": 0.0
+    }
+   },
+   "acts_on__p10-cancel": {
+    "type": "noul",
+    "noul": 0.0
+   },
+   "acts_on__p10-next": {
+    "type": "noul",
+    "noul": 0.01
+   },
+   "fixed__p10-type": {
+    "type": "choice",
+    "choice": "none named",
+    "confidence": 0.86,
+    "probabilities": {
+     "none named": 0.89,
+     "Other": 0.0,
+     "Progress note": 0.0,
+     "Evaluation and plan of care": 0.07,
+     "Referral or order": 0.04
+    }
+   },
+   "source__p10-type": {
+    "type": "choice",
+    "choice": "worked out from the plan_of_care",
+    "confidence": 0.43,
+    "probabilities": {
+     "the line does not say": 0.18,
+     "a fixed choice the line itself names": 0.05,
+     "worked out from the progress_note": 0.0,
+     "worked out from the plan_of_care": 0.47,
+     "worked out from the referral": 0.3,
+     "case field rendering_npi": 0.0,
+     "case field rendering_name": 0.0,
+     "case field ordering_npi": 0.0,
+     "case field ordering_name": 0.0,
+     "case field contact_phone": 0.0,
+     "case field contact_name": 0.0,
+     "case field practice_name": 0.0,
+     "case field member_id": 0.0,
+     "case field date_of_birth": 0.0,
+     "case field patient_name": 0.0
+    }
+   },
+   "acts_on__p10-type": {
+    "type": "noul",
+    "noul": 0.04
+   },
+   "acts_on__p10-file": {
+    "type": "noul",
+    "noul": 0.74
+   }
+  },
+  "input_tokens": 1270
+ }
+}

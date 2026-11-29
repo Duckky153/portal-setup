@@ -1,0 +1,768 @@
+[
+ {
+  "case": "S01",
+  "reference": "EXR8563539",
+  "outcome": "stop",
+  "stop": {
+   "category": "open_request_exists",
+   "from": "P4",
+   "to": "P11"
+  },
+  "record": {
+   "member_id": "EX840552541",
+   "last_name": "Lomeli",
+   "date_of_birth": "03/08/1972",
+   "first_name": "Bernadette"
+  },
+  "situations": [
+   "E3",
+   "E7",
+   "E15",
+   "E16",
+   "E11"
+  ]
+ },
+ {
+  "case": "S02",
+  "reference": "EXR7118629",
+  "outcome": "submit",
+  "stop": null,
+  "record": {
+   "member_id": "EX181067182",
+   "last_name": "Sandvik",
+   "date_of_birth": "04/17/1958",
+   "first_name": "Edwina",
+   "request_type": "New request",
+   "previous_reference": null,
+   "ordering_npi": "9999267617",
+   "rendering_npi": "9973878975",
+   "location": "East clinic",
+   "contact_name": "Darnell Ruskin",
+   "contact_phone": "555-0131",
+   "diagnosis_codes": [
+    "QKZ15"
+   ],
+   "service": {
+    "start": "12/02/2026",
+    "end": "01/12/2027",
+    "visits": 12
+   },
+   "answers": {
+    "p9-eval-date": "11/20/2026",
+    "p9-referral-date": "11/16/2026",
+    "p9-home-program": "Yes",
+    "p9-home-start": "11/20/2026"
+   },
+   "documents": {
+    "referral": "Referral or order",
+    "plan_of_care": "Evaluation and plan of care"
+   }
+  },
+  "situations": [
+   "E3",
+   "E7",
+   "E15",
+   "E16",
+   "E17"
+  ]
+ },
+ {
+  "case": "S03",
+  "reference": "EXR2367485",
+  "outcome": "submit",
+  "stop": null,
+  "record": {
+   "member_id": "EX954533303",
+   "last_name": "Weatherby",
+   "date_of_birth": "01/26/1956",
+   "first_name": "Harold",
+   "request_type": "Continuation",
+   "previous_reference": "EXR4890788",
+   "ordering_npi": "9465502984",
+   "rendering_npi": "9262323717",
+   "location": "Main clinic",
+   "contact_name": "Tamsin Royle",
+   "contact_phone": "555-0178",
+   "diagnosis_codes": [
+    "QLM30",
+    "QHP62"
+   ],
+   "service": {
+    "start": "12/07/2026",
+    "end": "01/03/2027",
+    "visits": 8
+   },
+   "answers": {
+    "p9-visits-used": "19",
+    "p9-progress-date": "11/19/2026"
+   },
+   "documents": {
+    "progress_note": "Progress note",
+    "plan_of_care": "Evaluation and plan of care"
+   }
+  },
+  "situations": [
+   "E3",
+   "E7",
+   "E15",
+   "E16",
+   "E6",
+   "E4"
+  ]
+ },
+ {
+  "case": "S04",
+  "reference": "EXR2168211",
+  "outcome": "submit",
+  "stop": null,
+  "record": {
+   "member_id": "EX587979410",
+   "last_name": "Brockhurst",
+   "date_of_birth": "05/03/1977",
+   "first_name": "Lyle",
+   "request_type": "New request",
+   "previous_reference": null,
+   "ordering_npi": "9502710046",
+   "rendering_npi": "9711800984",
+   "location": "Main clinic",
+   "contact_name": "Harriet Penwarden",
+   "contact_phone": "555-0162",
+   "diagnosis_codes": [
+    "QAN53",
+    "QKZ14"
+   ],
+   "service": {
+    "start": "12/10/2026",
+    "end": "02/03/2027",
+    "visits": 24
+   },
+   "answers": {
+    "p9-eval-date": "11/16/2026",
+    "p9-referral-date": "11/06/2026",
+    "p9-home-program": "Yes",
+    "p9-home-start": "11/16/2026"
+   },
+   "documents": {
+    "referral": "Referral or order",
+    "plan_of_care": "Evaluation and plan of care"
+   }
+  },
+  "situations": [
+   "E3",
+   "E7",
+   "E15",
+   "E16",
+   "E8"
+  ]
+ },
+ {
+  "case": "S05",
+  "reference": "EXR7085656",
+  "outcome": "submit",
+  "stop": null,
+  "record": {
+   "member_id": "EX993426766",
+   "last_name": "Langholz",
+   "date_of_birth": "12/05/1998",
+   "first_name": "Bryce",
+   "request_type": "New request",
+   "previous_reference": null,
+   "ordering_npi": "9161372989",
+   "rendering_npi": "9799817884",
+   "location": "Main clinic",
+   "contact_name": "Renata Silvestri",
+   "contact_phone": "555-0105",
+   "diagnosis_codes": [
+    "QHP62"
+   ],
+   "service": {
+    "start": "12/08/2026",
+    "end": "02/08/2027",
+    "visits": 18
+   },
+   "answers": {
+    "p9-eval-date": "11/12/2026",
+    "p9-referral-date": "11/05/2026",
+    "p9-home-program": "Yes",
+    "p9-home-start": "11/12/2026"
+   },
+   "documents": {
+    "referral": "Referral or order",
+    "plan_of_care": "Evaluation and plan of care"
+   }
+  },
+  "situations": [
+   "E3",
+   "E7",
+   "E15",
+   "E16",
+   "E8",
+   "E18"
+  ]
+ },
+ {
+  "case": "S06",
+  "reference": "EXR7785747",
+  "outcome": "submit",
+  "stop": null,
+  "record": {
+   "member_id": "EX407880665",
+   "last_name": "Ruddock",
+   "date_of_birth": "06/08/1945",
+   "first_name": "Franklin",
+   "request_type": "Continuation",
+   "previous_reference": "EXR2302705",
+   "ordering_npi": "9164406818",
+   "rendering_npi": "9344840977",
+   "location": "Main clinic",
+   "contact_name": "Daisy Kincaid",
+   "contact_phone": "555-0182",
+   "diagnosis_codes": [
+    "QKZ14"
+   ],
+   "service": {
+    "start": "12/02/2026",
+    "end": "01/05/2027",
+    "visits": 10
+   },
+   "answers": {
+    "p9-visits-used": "22",
+    "p9-progress-date": "11/18/2026"
+   },
+   "documents": {
+    "progress_note": "Progress note",
+    "plan_of_care": "Evaluation and plan of care"
+   }
+  },
+  "situations": [
+   "E3",
+   "E7",
+   "E15",
+   "E16",
+   "E6"
+  ]
+ },
+ {
+  "case": "S07",
+  "reference": "EXR6052732",
+  "outcome": "submit",
+  "stop": null,
+  "record": {
+   "member_id": "EX164018178",
+   "last_name": "Pomeroy",
+   "date_of_birth": "03/21/1952",
+   "first_name": "Agnes",
+   "request_type": "New request",
+   "previous_reference": null,
+   "ordering_npi": "9089721077",
+   "rendering_npi": "9242973805",
+   "location": "East clinic",
+   "contact_name": "Trevor Ashdown",
+   "contact_phone": "555-0193",
+   "diagnosis_codes": [
+    "QHB21",
+    "QNC46"
+   ],
+   "service": {
+    "start": "12/02/2026",
+    "end": "01/12/2027",
+    "visits": 18
+   },
+   "answers": {
+    "p9-eval-date": "11/19/2026",
+    "p9-referral-date": "11/10/2026",
+    "p9-home-program": "Yes",
+    "p9-home-start": "11/19/2026"
+   },
+   "documents": {
+    "referral": "Referral or order",
+    "plan_of_care": "Evaluation and plan of care"
+   }
+  },
+  "situations": [
+   "E3",
+   "E7",
+   "E15",
+   "E16",
+   "E17",
+   "E4"
+  ]
+ },
+ {
+  "case": "S08",
+  "reference": "EXR4068562",
+  "outcome": "stop",
+  "stop": {
+   "category": "answer_not_in_documents",
+   "from": "P0",
+   "to": "P11"
+  },
+  "record": {},
+  "situations": [
+   "E3",
+   "E7",
+   "E15",
+   "E16",
+   "E14"
+  ]
+ },
+ {
+  "case": "S09",
+  "reference": "EXR7197682",
+  "outcome": "stop",
+  "stop": {
+   "category": "document_missing",
+   "from": "P0",
+   "to": "P11"
+  },
+  "record": {},
+  "situations": [
+   "E3",
+   "E7",
+   "E15",
+   "E16",
+   "E12"
+  ]
+ },
+ {
+  "case": "S10",
+  "reference": "EXR3476113",
+  "outcome": "submit",
+  "stop": null,
+  "record": {
+   "member_id": "EX540472628",
+   "last_name": "Dunstable",
+   "date_of_birth": "08/27/1961",
+   "first_name": "Constance",
+   "request_type": "New request",
+   "previous_reference": null,
+   "ordering_npi": "9010214259",
+   "rendering_npi": "9782165630",
+   "location": "Main clinic",
+   "contact_name": "Rupert Gallaway",
+   "contact_phone": "555-0136",
+   "diagnosis_codes": [
+    "QLM30"
+   ],
+   "service": {
+    "start": "12/07/2026",
+    "end": "02/28/2027",
+    "visits": 24
+   },
+   "answers": {
+    "p9-eval-date": "11/11/2026",
+    "p9-referral-date": "11/04/2026",
+    "p9-home-program": "Yes",
+    "p9-home-start": "12/07/2026",
+    "p9-prior-pt": "No"
+   },
+   "documents": {
+    "referral": "Referral or order",
+    "plan_of_care": "Evaluation and plan of care"
+   }
+  },
+  "situations": [
+   "E3",
+   "E7",
+   "E15",
+   "E16",
+   "E13",
+   "E18"
+  ]
+ },
+ {
+  "case": "S11",
+  "reference": "EXR7000001",
+  "outcome": "submit",
+  "stop": null,
+  "record": {
+   "member_id": "EX123456782",
+   "last_name": "Pennock",
+   "date_of_birth": "04/18/1988",
+   "first_name": "Gerald",
+   "request_type": "New request",
+   "previous_reference": null,
+   "ordering_npi": "9000000015",
+   "rendering_npi": "9000000197",
+   "location": "Main clinic",
+   "contact_name": "Paula Hendrikson",
+   "contact_phone": "555-0101",
+   "diagnosis_codes": [
+    "QKZ14"
+   ],
+   "service": {
+    "start": "12/07/2026",
+    "end": "01/18/2027",
+    "visits": 12
+   },
+   "answers": {
+    "p9-eval-date": "11/23/2026",
+    "p9-referral-date": "11/20/2026",
+    "p9-home-program": "Yes",
+    "p9-home-start": "12/07/2026"
+   },
+   "documents": {
+    "referral": "Referral or order",
+    "plan_of_care": "Evaluation and plan of care"
+   }
+  },
+  "situations": [
+   "E3",
+   "E7",
+   "E15",
+   "E16",
+   "E4"
+  ]
+ },
+ {
+  "case": "S12",
+  "reference": "EXR7000002",
+  "outcome": "stop",
+  "stop": {
+   "category": "coverage_not_active",
+   "from": "P3",
+   "to": "P11"
+  },
+  "record": {
+   "member_id": "EX234567899",
+   "last_name": "Pettengill",
+   "date_of_birth": "09/02/1976",
+   "first_name": "Nora"
+  },
+  "situations": [
+   "E3",
+   "E7",
+   "E15",
+   "E16",
+   "E9"
+  ]
+ },
+ {
+  "case": "S13",
+  "reference": "EXR7000003",
+  "outcome": "submit",
+  "stop": null,
+  "record": {
+   "member_id": "EX345678908",
+   "last_name": "Holmgren",
+   "date_of_birth": "01/11/1995",
+   "first_name": "Travis",
+   "request_type": "New request",
+   "previous_reference": null,
+   "ordering_npi": "9000000437",
+   "rendering_npi": "9000000502",
+   "location": "Main clinic",
+   "contact_name": "Alicia Dunmore",
+   "contact_phone": "555-0103",
+   "diagnosis_codes": [
+    "QLM30"
+   ],
+   "service": {
+    "start": "12/05/2026",
+    "end": "01/02/2027",
+    "visits": 12
+   },
+   "answers": {
+    "p9-eval-date": "11/21/2026",
+    "p9-referral-date": "11/18/2026",
+    "p9-home-program": "Yes",
+    "p9-home-start": "12/05/2026"
+   },
+   "documents": {
+    "referral": "Referral or order",
+    "plan_of_care": "Evaluation and plan of care"
+   }
+  },
+  "situations": [
+   "E3",
+   "E7",
+   "E15",
+   "E16",
+   "E12n"
+  ]
+ },
+ {
+  "case": "S14",
+  "reference": "EXR7000004",
+  "outcome": "submit",
+  "stop": null,
+  "record": {
+   "member_id": "EX456789015",
+   "last_name": "Coldwell",
+   "date_of_birth": "06/27/1969",
+   "first_name": "Diane",
+   "request_type": "Continuation",
+   "previous_reference": "EXR6100201",
+   "ordering_npi": "9000000684",
+   "rendering_npi": "9000000767",
+   "location": "Main clinic",
+   "contact_name": "Marisol Ybarra",
+   "contact_phone": "555-0104",
+   "diagnosis_codes": [
+    "QNC46"
+   ],
+   "service": {
+    "start": "12/08/2026",
+    "end": "01/19/2027",
+    "visits": 12
+   },
+   "answers": {
+    "p9-visits-used": "7",
+    "p9-progress-date": "11/18/2026"
+   },
+   "documents": {
+    "progress_note": "Progress note",
+    "plan_of_care": "Evaluation and plan of care"
+   }
+  },
+  "situations": [
+   "E3",
+   "E7",
+   "E15",
+   "E16",
+   "E6"
+  ]
+ },
+ {
+  "case": "S15",
+  "reference": "EXR7000005",
+  "outcome": "submit",
+  "stop": null,
+  "record": {
+   "member_id": "EX567890124",
+   "last_name": "Gallardo",
+   "date_of_birth": "12/03/1982",
+   "first_name": "Lourdes",
+   "request_type": "Continuation",
+   "previous_reference": "EXR6100202",
+   "ordering_npi": "9000000841",
+   "rendering_npi": "9000000924",
+   "location": "Main clinic",
+   "contact_name": "Neil Upchurch",
+   "contact_phone": "555-0105",
+   "diagnosis_codes": [
+    "QHP62"
+   ],
+   "service": {
+    "start": "12/10/2026",
+    "end": "01/14/2027",
+    "visits": 10
+   },
+   "answers": {
+    "p9-visits-used": "8",
+    "p9-progress-date": "11/20/2026"
+   },
+   "documents": {
+    "progress_note": "Progress note",
+    "plan_of_care": "Evaluation and plan of care"
+   }
+  },
+  "situations": [
+   "E3",
+   "E7",
+   "E15",
+   "E16",
+   "E6",
+   "E8"
+  ]
+ },
+ {
+  "case": "S16",
+  "reference": "EXR7000006",
+  "outcome": "submit",
+  "stop": null,
+  "record": {
+   "member_id": "EX678901232",
+   "last_name": "Pembrook",
+   "date_of_birth": "03/09/2001",
+   "first_name": "Dwight",
+   "request_type": "New request",
+   "previous_reference": null,
+   "ordering_npi": "9000001005",
+   "rendering_npi": "9000001187",
+   "location": "Main clinic",
+   "contact_name": "Brenda Satterfield",
+   "contact_phone": "555-0106",
+   "diagnosis_codes": [
+    "QAN53"
+   ],
+   "service": {
+    "start": "12/06/2026",
+    "end": "01/31/2027",
+    "visits": 8
+   },
+   "answers": {
+    "p9-eval-date": "11/22/2026",
+    "p9-referral-date": "11/19/2026",
+    "p9-home-program": "No"
+   },
+   "documents": {
+    "referral": "Referral or order",
+    "plan_of_care": "Evaluation and plan of care"
+   }
+  },
+  "situations": [
+   "E3",
+   "E7",
+   "E15",
+   "E16",
+   "E11n"
+  ]
+ },
+ {
+  "case": "S17",
+  "reference": "EXR7000007",
+  "outcome": "stop",
+  "stop": {
+   "category": "reviewed_elsewhere",
+   "from": "P4",
+   "to": "P11"
+  },
+  "record": {
+   "member_id": "EX789012341",
+   "last_name": "Fenstermacher",
+   "date_of_birth": "07/14/1958",
+   "first_name": "Gloria"
+  },
+  "situations": [
+   "E3",
+   "E7",
+   "E15",
+   "E16",
+   "E10"
+  ]
+ },
+ {
+  "case": "S18",
+  "reference": "EXR7000008",
+  "member_row": 1,
+  "outcome": "submit",
+  "stop": null,
+  "record": {
+   "member_id": "EX890123458",
+   "last_name": "Brandstetter",
+   "date_of_birth": "10/06/1990",
+   "first_name": "Molly",
+   "request_type": "New request",
+   "previous_reference": null,
+   "ordering_npi": "9000001427",
+   "rendering_npi": "9000001591",
+   "location": "Main clinic",
+   "contact_name": "Stuart Kemper",
+   "contact_phone": "555-0108",
+   "diagnosis_codes": [
+    "QKZ15"
+   ],
+   "service": {
+    "start": "12/04/2026",
+    "end": "01/01/2027",
+    "visits": 8
+   },
+   "answers": {
+    "p9-eval-date": "11/19/2026",
+    "p9-referral-date": "11/16/2026",
+    "p9-home-program": "No"
+   },
+   "documents": {
+    "referral": "Referral or order",
+    "plan_of_care": "Evaluation and plan of care"
+   }
+  },
+  "situations": [
+   "E3",
+   "E7",
+   "E15",
+   "E16",
+   "E1"
+  ]
+ },
+ {
+  "case": "S19",
+  "reference": "EXR7000009",
+  "outcome": "submit",
+  "stop": null,
+  "record": {
+   "member_id": "EX611289927",
+   "last_name": "Brancato",
+   "date_of_birth": "02/22/1971",
+   "first_name": "Sylvia",
+   "request_type": "New request",
+   "previous_reference": null,
+   "ordering_npi": "9000001674",
+   "rendering_npi": "9000001757",
+   "location": "Main clinic",
+   "contact_name": "Byron Teague",
+   "contact_phone": "555-0109",
+   "diagnosis_codes": [
+    "QLM30"
+   ],
+   "service": {
+    "start": "12/11/2026",
+    "end": "01/08/2027",
+    "visits": 12
+   },
+   "answers": {
+    "p9-eval-date": "11/24/2026",
+    "p9-referral-date": "11/20/2026",
+    "p9-home-program": "Yes",
+    "p9-home-start": "12/11/2026"
+   },
+   "documents": {
+    "referral": "Referral or order",
+    "plan_of_care": "Evaluation and plan of care"
+   }
+  },
+  "situations": [
+   "E3",
+   "E7",
+   "E15",
+   "E16",
+   "E11n",
+   "E18"
+  ]
+ },
+ {
+  "case": "S20",
+  "reference": "EXR7000010",
+  "outcome": "submit",
+  "stop": null,
+  "record": {
+   "member_id": "EX112233440",
+   "last_name": "Ingersoll",
+   "date_of_birth": "05/30/1944",
+   "first_name": "Clarence",
+   "request_type": "New request",
+   "previous_reference": null,
+   "ordering_npi": "9000001831",
+   "rendering_npi": "9000001914",
+   "location": "East clinic",
+   "contact_name": "Lucille Danforth",
+   "contact_phone": "555-0110",
+   "diagnosis_codes": [
+    "QAN53"
+   ],
+   "service": {
+    "start": "12/03/2026",
+    "end": "01/14/2027",
+    "visits": 12
+   },
+   "answers": {
+    "p9-eval-date": "11/18/2026",
+    "p9-referral-date": "11/15/2026",
+    "p9-home-program": "Yes",
+    "p9-home-start": "12/03/2026"
+   },
+   "documents": {
+    "referral": "Referral or order",
+    "plan_of_care": "Evaluation and plan of care"
+   }
+  },
+  "situations": [
+   "E3",
+   "E7",
+   "E15",
+   "E16",
+   "E17"
+  ]
+ }
+]

@@ -1,0 +1,48 @@
+{
+  "case": "P03",
+  "outcome": "stop",
+  "stop": {
+    "category": "answer_not_in_documents",
+    "from": "P0",
+    "to": "P11"
+  },
+  "record": {
+    "member_id": "EX112064688",
+    "last_name": "Kosinski",
+    "date_of_birth": "01/22/1957",
+    "first_name": "Walter",
+    "request_type": "New request",
+    "previous_reference": null,
+    "ordering_npi": "9195208498",
+    "rendering_npi": "9952851118",
+    "location": "Main clinic",
+    "contact_name": "Jamar Esterbrook",
+    "contact_phone": "555-0163",
+    "diagnosis_codes": [
+      "QLM30"
+    ],
+    "service": {
+      "start": "11/16/2026",
+      "end": "01/10/2027",
+      "visits": 16
+    },
+    "answers": {
+      "p9-eval-date": "11/13/2026",
+      "p9-referral-date": "11/09/2026",
+      "p9-home-program": "Yes",
+      "p9-home-start": "11/13/2026"
+    },
+    "documents": {
+      "referral": "Referral or order",
+      "plan_of_care": "Evaluation and plan of care"
+    }
+  },
+  "situations": [
+    "E3",
+    "E7",
+    "E15",
+    "E16",
+    "E14"
+  ],
+  "reference": "EXR8996863"
+}

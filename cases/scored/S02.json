@@ -1,0 +1,54 @@
+{
+ "id": "S02",
+ "set": "scored",
+ "situations": [
+  "E3",
+  "E7",
+  "E15",
+  "E16",
+  "E17"
+ ],
+ "header": {
+  "patient_name": "Edwina Sandvik",
+  "date_of_birth": "04/17/1958",
+  "member_id": "EX181067182",
+  "practice_name": "Sample Physical Therapy",
+  "contact_name": "Darnell Ruskin",
+  "contact_phone": "555-0131",
+  "ordering_name": "Dr. Ingrid Folau, MD",
+  "ordering_npi": "9999267617",
+  "rendering_name": "Mateo Brannigan, PT, DPT",
+  "rendering_npi": "9973878975"
+ },
+ "documents": {
+  "referral": "SAMPLE - REFERRAL / ORDER\nPt: Edwina Sandvik    DOB 04/17/1958    Member ID EX181067182\nOrder: Physical therapy evaluate and treat\nDx: QKZ1.5 left knee\nFreq: 2x/wk x 6 wks\nPrecautions: none\nOrdering: Ingrid Folau, MD    NPI 9999267617\nE-signed 11/16/2026",
+  "plan_of_care": "SAMPLE PT INITIAL EVAL + POC\nSample Physical Therapy - East clinic\nPt: Edwina Sandvik   DOB 04/17/1958\nEval date: 11/20/2026\nHx: referred by Dr. Folau; prior PT: none; retired, walks dog daily\nObj: L knee AROM 5-110, quad 4-/5, gait w/o AD, step-to on stairs\nAssessment: good rehab potential\nPOC: 2x/wk x 6 wks | 3 units/visit\nCert period: 12/02/2026 - 01/12/2027\nInterventions: ther ex, neuro re-ed, manual, gait trng\nHEP: yes, issued 11/20/2026\nGoals (6 wk): stairs reciprocal w/ rail; amb 30 min community; indep w/ HEP\nRendering: Mateo Brannigan, PT, DPT    NPI 9973878975\nLocation: East clinic",
+  "progress_note": null,
+  "extra": null
+ },
+ "portal": {
+  "members": [
+   {
+    "first": "Edwina",
+    "last": "Sandvik",
+    "dob": "04/17/1958",
+    "member_id": "EX181067182",
+    "plan": "Example Choice PPO",
+    "coverage_status": "active",
+    "coverage_through": "06/30/2027",
+    "reviewed_elsewhere": false,
+    "requests": []
+   }
+  ],
+  "providers": {
+   "9999267617": "Dr. Ingrid Folau, MD",
+   "9973878975": "Mateo Brannigan, PT, DPT"
+  },
+  "reference": "EXR7118629",
+  "reviewer": "Sample Review Partners",
+  "notice": false,
+  "timeout": false,
+  "expired_code": false,
+  "extra_question": null
+ }
+}

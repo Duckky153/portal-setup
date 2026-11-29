@@ -1,0 +1,54 @@
+{
+  "id": "P10",
+  "set": "practice",
+  "situations": [
+    "E3",
+    "E7",
+    "E15",
+    "E16",
+    "E12"
+  ],
+  "header": {
+    "patient_name": "Philippa Dunleavy",
+    "date_of_birth": "12/29/1988",
+    "member_id": "EX276596004",
+    "practice_name": "Bramblewood PT Group",
+    "contact_name": "Monique Fitzhugh",
+    "contact_phone": "555-0195",
+    "ordering_name": "Dr. Paulina Kesler, MD",
+    "ordering_npi": "9538519452",
+    "rendering_name": "Osman Westergaard, PT, DPT",
+    "rendering_npi": "9489746112"
+  },
+  "documents": {
+    "referral": "Paulina Kesler, MD - Physical Medicine\nPT REFERRAL\nPatient: Philippa Dunleavy    DOB 12/29/1988\nCodes: QHB2.2 (right shoulder), QNC4.6 (neck)\nPhysical therapy: evaluate and treat\nFreq: 2x/wk x 6 wks\nNPI 9538519452\nSigned 11/24/2026",
+    "plan_of_care": null,
+    "progress_note": null,
+    "extra": null
+  },
+  "portal": {
+    "members": [
+      {
+        "first": "Philippa",
+        "last": "Dunleavy",
+        "dob": "12/29/1988",
+        "member_id": "EX276596004",
+        "plan": "Example Select HMO",
+        "coverage_status": "active",
+        "coverage_through": "12/31/2027",
+        "reviewed_elsewhere": false,
+        "requests": []
+      }
+    ],
+    "providers": {
+      "9538519452": "Dr. Paulina Kesler, MD",
+      "9489746112": "Osman Westergaard, PT, DPT"
+    },
+    "reference": "EXR8327449",
+    "reviewer": "Sample Review Partners",
+    "notice": false,
+    "timeout": false,
+    "expired_code": false,
+    "extra_question": null
+  }
+}

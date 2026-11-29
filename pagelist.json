@@ -1,0 +1,501 @@
+{
+ "note": "Made-up portal (sample). The pages a plain new-request submission passes through.",
+ "pages": {
+  "P0": {
+   "title": "Sign in",
+   "elements": [
+    {
+     "id": "p0-forgot",
+     "kind": "link",
+     "label": "Forgot password?",
+     "options": null
+    }
+   ]
+  },
+  "P1": {
+   "title": "One-time code",
+   "elements": [
+    {
+     "id": "p1-resend",
+     "kind": "button",
+     "label": "Send a new code",
+     "options": null
+    }
+   ]
+  },
+  "P2": {
+   "title": "Home",
+   "elements": [
+    {
+     "id": "p2-new",
+     "kind": "tile",
+     "label": "New authorization",
+     "options": null
+    },
+    {
+     "id": "p2-status",
+     "kind": "tile",
+     "label": "Authorization status",
+     "options": null
+    },
+    {
+     "id": "p2-eligibility",
+     "kind": "tile",
+     "label": "Eligibility",
+     "options": null
+    },
+    {
+     "id": "p2-claims",
+     "kind": "tile",
+     "label": "Claims",
+     "options": null
+    },
+    {
+     "id": "p2-messages",
+     "kind": "tile",
+     "label": "Messages",
+     "options": null
+    },
+    {
+     "id": "p2-news",
+     "kind": "link",
+     "label": "Payor news",
+     "options": null
+    }
+   ]
+  },
+  "P3": {
+   "title": "Member search",
+   "elements": [
+    {
+     "id": "p3-member-id",
+     "kind": "text",
+     "label": "Member ID",
+     "options": null
+    },
+    {
+     "id": "p3-last-name",
+     "kind": "text",
+     "label": "Last name",
+     "options": null
+    },
+    {
+     "id": "p3-first-name",
+     "kind": "text",
+     "label": "First name",
+     "options": null
+    },
+    {
+     "id": "p3-dob",
+     "kind": "date",
+     "label": "Date of birth",
+     "options": null
+    },
+    {
+     "id": "p3-search",
+     "kind": "button",
+     "label": "Search",
+     "options": null
+    },
+    {
+     "id": "p3-clear",
+     "kind": "button",
+     "label": "Clear",
+     "options": null
+    }
+   ]
+  },
+  "P4": {
+   "title": "Member summary",
+   "elements": [
+    {
+     "id": "p4-start",
+     "kind": "button",
+     "label": "Start a request",
+     "options": null
+    },
+    {
+     "id": "p4-back",
+     "kind": "button",
+     "label": "Back to search",
+     "options": null
+    }
+   ]
+  },
+  "P5": {
+   "title": "Request details",
+   "elements": [
+    {
+     "id": "p5-category",
+     "kind": "select",
+     "label": "Service category",
+     "options": [
+      "Physical therapy",
+      "Occupational therapy",
+      "Speech therapy",
+      "Chiropractic",
+      "Imaging",
+      "Equipment"
+     ]
+    },
+    {
+     "id": "p5-type",
+     "kind": "select",
+     "label": "Request type",
+     "options": [
+      "New request",
+      "Continuation"
+     ]
+    },
+    {
+     "id": "p5-urgency",
+     "kind": "select",
+     "label": "Urgency",
+     "options": [
+      "Standard",
+      "Urgent"
+     ]
+    },
+    {
+     "id": "p5-place",
+     "kind": "select",
+     "label": "Place of service",
+     "options": [
+      "Office",
+      "Home"
+     ]
+    },
+    {
+     "id": "p5-next",
+     "kind": "button",
+     "label": "Next",
+     "options": null
+    },
+    {
+     "id": "p5-cancel",
+     "kind": "link",
+     "label": "Cancel request",
+     "options": null
+    }
+   ]
+  },
+  "P6": {
+   "title": "Providers",
+   "elements": [
+    {
+     "id": "p6-ordering-npi",
+     "kind": "text",
+     "label": "Ordering provider NPI",
+     "options": null
+    },
+    {
+     "id": "p6-ordering-lookup",
+     "kind": "button",
+     "label": "Look up",
+     "options": null
+    },
+    {
+     "id": "p6-same",
+     "kind": "box",
+     "label": "Same as ordering provider",
+     "options": [
+      "checked",
+      "unchecked"
+     ]
+    },
+    {
+     "id": "p6-rendering-npi",
+     "kind": "text",
+     "label": "Rendering provider NPI",
+     "options": null
+    },
+    {
+     "id": "p6-rendering-lookup",
+     "kind": "button",
+     "label": "Look up",
+     "options": null
+    },
+    {
+     "id": "p6-location",
+     "kind": "select",
+     "label": "Rendering location",
+     "options": [
+      "Main clinic",
+      "East clinic"
+     ]
+    },
+    {
+     "id": "p6-contact-name",
+     "kind": "text",
+     "label": "Contact name",
+     "options": null
+    },
+    {
+     "id": "p6-contact-phone",
+     "kind": "text",
+     "label": "Contact phone",
+     "options": null
+    },
+    {
+     "id": "p6-next",
+     "kind": "button",
+     "label": "Next",
+     "options": null
+    },
+    {
+     "id": "p6-back",
+     "kind": "button",
+     "label": "Back",
+     "options": null
+    },
+    {
+     "id": "p6-cancel",
+     "kind": "link",
+     "label": "Cancel request",
+     "options": null
+    }
+   ]
+  },
+  "P7": {
+   "title": "Diagnosis",
+   "elements": [
+    {
+     "id": "p7-primary",
+     "kind": "text",
+     "label": "Primary diagnosis code",
+     "options": null
+    },
+    {
+     "id": "p7-add-primary",
+     "kind": "button",
+     "label": "Add",
+     "options": null
+    },
+    {
+     "id": "p7-other",
+     "kind": "text",
+     "label": "Other diagnosis code",
+     "options": null
+    },
+    {
+     "id": "p7-add-other",
+     "kind": "button",
+     "label": "Add",
+     "options": null
+    },
+    {
+     "id": "p7-next",
+     "kind": "button",
+     "label": "Next",
+     "options": null
+    },
+    {
+     "id": "p7-cancel",
+     "kind": "link",
+     "label": "Cancel request",
+     "options": null
+    }
+   ]
+  },
+  "P8": {
+   "title": "Services",
+   "elements": [
+    {
+     "id": "p8-service",
+     "kind": "select",
+     "label": "Service code",
+     "options": [
+      "PT-EVAL",
+      "PT-TRT",
+      "PT-REEVAL",
+      "OT-TRT",
+      "ST-TRT"
+     ]
+    },
+    {
+     "id": "p8-start",
+     "kind": "date",
+     "label": "Start date",
+     "options": null
+    },
+    {
+     "id": "p8-end",
+     "kind": "date",
+     "label": "End date",
+     "options": null
+    },
+    {
+     "id": "p8-visits",
+     "kind": "number",
+     "label": "Visits requested",
+     "options": null
+    },
+    {
+     "id": "p8-add",
+     "kind": "button",
+     "label": "Add service line",
+     "options": null
+    },
+    {
+     "id": "p8-next",
+     "kind": "button",
+     "label": "Next",
+     "options": null
+    },
+    {
+     "id": "p8-cancel",
+     "kind": "link",
+     "label": "Cancel request",
+     "options": null
+    }
+   ]
+  },
+  "P9": {
+   "title": "Questions",
+   "elements": [
+    {
+     "id": "p9-eval-date",
+     "kind": "date",
+     "label": "Date of the initial evaluation",
+     "options": null
+    },
+    {
+     "id": "p9-referral-date",
+     "kind": "date",
+     "label": "Date the referral was signed",
+     "options": null
+    },
+    {
+     "id": "p9-home-program",
+     "kind": "select",
+     "label": "Does the plan of care include a home program?",
+     "options": [
+      "Yes",
+      "No"
+     ]
+    },
+    {
+     "id": "p9-next",
+     "kind": "button",
+     "label": "Next",
+     "options": null
+    },
+    {
+     "id": "p9-cancel",
+     "kind": "link",
+     "label": "Cancel request",
+     "options": null
+    },
+    {
+     "id": "p9-home-start",
+     "kind": "date",
+     "label": "Home program start date",
+     "options": null
+    }
+   ]
+  },
+  "P10": {
+   "title": "Documents",
+   "elements": [
+    {
+     "id": "p10-file",
+     "kind": "file",
+     "label": "File to upload (by upload)",
+     "options": [
+      "referral",
+      "plan_of_care"
+     ]
+    },
+    {
+     "id": "p10-type",
+     "kind": "select",
+     "label": "Document type (by upload)",
+     "options": [
+      "Referral or order",
+      "Evaluation and plan of care",
+      "Progress note",
+      "Other"
+     ]
+    },
+    {
+     "id": "p10-next",
+     "kind": "button",
+     "label": "Next",
+     "options": null
+    },
+    {
+     "id": "p10-cancel",
+     "kind": "link",
+     "label": "Cancel request",
+     "options": null
+    }
+   ]
+  },
+  "P11": {
+   "title": "Review",
+   "elements": [
+    {
+     "id": "p11-edit-p5",
+     "kind": "link",
+     "label": "Edit Request details",
+     "options": null
+    },
+    {
+     "id": "p11-edit-p6",
+     "kind": "link",
+     "label": "Edit Providers",
+     "options": null
+    },
+    {
+     "id": "p11-edit-p7",
+     "kind": "link",
+     "label": "Edit Diagnosis",
+     "options": null
+    },
+    {
+     "id": "p11-edit-p8",
+     "kind": "link",
+     "label": "Edit Services",
+     "options": null
+    },
+    {
+     "id": "p11-edit-p9",
+     "kind": "link",
+     "label": "Edit Questions",
+     "options": null
+    },
+    {
+     "id": "p11-edit-p10",
+     "kind": "link",
+     "label": "Edit Documents",
+     "options": null
+    },
+    {
+     "id": "p11-confirm",
+     "kind": "box",
+     "label": "I confirm this request is accurate and complete.",
+     "options": [
+      "checked",
+      "unchecked"
+     ]
+    },
+    {
+     "id": "p11-submit",
+     "kind": "button",
+     "label": "Submit request",
+     "options": null
+    },
+    {
+     "id": "p11-cancel",
+     "kind": "link",
+     "label": "Cancel request",
+     "options": null
+    }
+   ]
+  },
+  "P12": {
+   "title": "Confirmation",
+   "elements": []
+  }
+ }
+}

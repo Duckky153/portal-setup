@@ -1,0 +1,44 @@
+{
+ "case": "S13",
+ "reference": "EXR7000003",
+ "outcome": "submit",
+ "stop": null,
+ "record": {
+  "member_id": "EX345678908",
+  "last_name": "Holmgren",
+  "date_of_birth": "01/11/1995",
+  "first_name": "Travis",
+  "ordering_npi": "9000000437",
+  "rendering_npi": "9000000502",
+  "contact_name": "Alicia Dunmore",
+  "contact_phone": "555-0103",
+  "request_type": "New request",
+  "previous_reference": null,
+  "location": "Main clinic",
+  "diagnosis_codes": [
+   "QLM30"
+  ],
+  "service": {
+   "start": "12/05/2026",
+   "end": "01/02/2027",
+   "visits": 12
+  },
+  "answers": {
+   "p9-eval-date": "11/21/2026",
+   "p9-referral-date": "11/18/2026",
+   "p9-home-program": "Yes",
+   "p9-home-start": "12/05/2026"
+  },
+  "documents": {
+   "referral": "Referral or order",
+   "plan_of_care": "Evaluation and plan of care"
+  }
+ },
+ "situations": [
+  "E3",
+  "E7",
+  "E15",
+  "E16",
+  "E12n"
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "drafted": 13,
+ "keyed": 42,
+ "matched": 13,
+ "matched_ignoring_source": 13,
+ "precision": 100,
+ "recall": 31,
+ "stop_rules": {
+  "drafted": 3,
+  "keyed": 4,
+  "matched": 3
+ },
+ "tools_exact": true,
+ "tools": [
+  "ask_for_help",
+  "click",
+  "enter_code",
+  "fill",
+  "finish",
+  "sign_in",
+  "upload"
+ ],
+ "tools_key": [
+  "ask_for_help",
+  "click",
+  "enter_code",
+  "fill",
+  "finish",
+  "sign_in",
+  "upload"
+ ],
+ "open_questions": 33,
+ "key_gaps": 12,
+ "right_questions": 12
+}
+missed: [(3, 'P2', 'p2-new', 'click', None, None), (4, 'P3', 'p3-last-name', 'fill', 'case field patient_name', None), (4, 'P3', 'p3-search', 'click', None, None), (7, 'P4', 'p4-start', 'click', None, None), (7, 'P5', 'p5-category', 'fill', 'a fixed choice the line itself names', 'Physical therapy'), (7, 'P5', 'p5-type', 'fill', 'a fixed choice the line itself names', 'New request'), (8, 'P5', 'p5-place', 'fill', 'a fixed choice the line itself names', 'Office'), (8, 'P5', 'p5-urgency', 'fill', 'a fixed choice the line itself names', 'Standard'), (9, 'P6', 'p6-rendering-npi', 'fill', 'case field rendering_npi', None), (9, 'P6', 'p6-same', 'fill', 'a fixed choice the line itself names', 'unchecked'), (10, 'P6', 'p6-contact-name', 'fill', 'case field contact_name', None), (10, 'P6', 'p6-contact-phone', 'fill', 'case field contact_phone', None)]
+extra: []

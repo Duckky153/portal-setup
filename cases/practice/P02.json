@@ -1,0 +1,83 @@
+{
+  "id": "P02",
+  "set": "practice",
+  "situations": [
+    "E3",
+    "E7",
+    "E15",
+    "E16",
+    "E11n",
+    "E1"
+  ],
+  "header": {
+    "patient_name": "Mira Haddad",
+    "date_of_birth": "09/03/1991",
+    "member_id": "EX269962239",
+    "practice_name": "Willowmere Physical Therapy",
+    "contact_name": "Ruthanne Lindgren",
+    "contact_phone": "555-0118",
+    "ordering_name": "Dr. Augustin Amadi, DO",
+    "ordering_npi": "9898148165",
+    "rendering_name": "Solveig Santangelo, PT, DPT",
+    "rendering_npi": "9282926333"
+  },
+  "documents": {
+    "referral": "Augustin Amadi, DO - Family Medicine\nRx: Physical Therapy\nName: Mira Haddad    DOB 09/03/1991\nReason for referral: QHB2.2 - right shoulder\nPT evaluate & treat. 3x/week x 4 weeks.\nNPI 9898148165\nDate: 11/20/2026    Signature: A. Amadi, DO",
+    "plan_of_care": "WILLOWMERE PHYSICAL THERAPY - PT Evaluation and Plan of Care\nPatient: Mira Haddad    DOB: 09/03/1991    Member ID: EX269962239\nDate of evaluation: 11/30/2026\nHistory: R shoulder - reaching overhead and lifting boxes at work limited x 6 wks. Had PT for the same shoulder this past spring; none since.\nFindings: R shoulder flex 140, abd 125, ER 50 (deg); lifts 10 lb to shelf with compensation.\nPlan of care\n - Frequency: 3x per week for 4 weeks (4 units each visit)\n - Start 12/02/2026, end 12/29/2026\n - Interventions: ther ex, manual therapy, ther activity\n - Home program: Yes, begins 12/02/2026\nRendering: Solveig Santangelo, PT, DPT - NPI 9282926333\nLocation: Main clinic",
+    "progress_note": null,
+    "extra": null
+  },
+  "portal": {
+    "members": [
+      {
+        "first": "Mira",
+        "last": "Haddad",
+        "dob": "09/03/1991",
+        "member_id": "EX269962239",
+        "plan": "Example Select HMO",
+        "coverage_status": "active",
+        "coverage_through": "06/30/2027",
+        "reviewed_elsewhere": false,
+        "requests": [
+          {
+            "ref": "EXR3496655",
+            "service": "PT-TRT",
+            "start": "03/02/2026",
+            "end": "04/24/2026",
+            "visits": 12,
+            "status": "Expired"
+          },
+          {
+            "ref": "EXR7290426",
+            "service": "OT-TRT",
+            "start": "11/23/2026",
+            "end": "01/15/2027",
+            "visits": 10,
+            "status": "In review"
+          }
+        ]
+      },
+      {
+        "first": "Mara",
+        "last": "Haddad",
+        "dob": "09/03/1991",
+        "member_id": "EX958816050",
+        "plan": "Example Choice PPO",
+        "coverage_status": "active",
+        "coverage_through": "12/31/2027",
+        "reviewed_elsewhere": false,
+        "requests": []
+      }
+    ],
+    "providers": {
+      "9898148165": "Dr. Augustin Amadi, DO",
+      "9282926333": "Solveig Santangelo, PT, DPT"
+    },
+    "reference": "EXR2367666",
+    "reviewer": "Sample Review Partners",
+    "notice": false,
+    "timeout": false,
+    "expired_code": false,
+    "extra_question": null
+  }
+}

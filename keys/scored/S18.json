@@ -1,0 +1,44 @@
+{
+ "case": "S18",
+ "reference": "EXR7000008",
+ "outcome": "submit",
+ "stop": null,
+ "record": {
+  "member_id": "EX890123458",
+  "last_name": "Brandstetter",
+  "date_of_birth": "10/06/1990",
+  "first_name": "Molly",
+  "ordering_npi": "9000001427",
+  "rendering_npi": "9000001591",
+  "contact_name": "Stuart Kemper",
+  "contact_phone": "555-0108",
+  "request_type": "New request",
+  "previous_reference": null,
+  "location": "Main clinic",
+  "diagnosis_codes": [
+   "QKZ15"
+  ],
+  "service": {
+   "start": "12/04/2026",
+   "end": "01/01/2027",
+   "visits": 8
+  },
+  "answers": {
+   "p9-eval-date": "11/19/2026",
+   "p9-referral-date": "11/16/2026",
+   "p9-home-program": "No"
+  },
+  "documents": {
+   "referral": "Referral or order",
+   "plan_of_care": "Evaluation and plan of care"
+  }
+ },
+ "situations": [
+  "E3",
+  "E7",
+  "E15",
+  "E16",
+  "E1"
+ ],
+ "member_row": 1
+}

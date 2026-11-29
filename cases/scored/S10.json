@@ -1,0 +1,57 @@
+{
+ "id": "S10",
+ "set": "scored",
+ "situations": [
+  "E3",
+  "E7",
+  "E15",
+  "E16",
+  "E13",
+  "E18"
+ ],
+ "header": {
+  "patient_name": "Constance Dunstable",
+  "date_of_birth": "08/27/1961",
+  "member_id": "EX540472628",
+  "practice_name": "Sample Physical Therapy",
+  "contact_name": "Rupert Gallaway",
+  "contact_phone": "555-0136",
+  "ordering_name": "Dr. Margit Ellsworth, DO",
+  "ordering_npi": "9010214259",
+  "rendering_name": "Samir Haddadin, PT, DPT",
+  "rendering_npi": "9782165630"
+ },
+ "documents": {
+  "referral": "REFERRAL / PT ORDER (sample)\nConstance Dunstable - DOB 08/27/1961 - EX540472628\nPhysical therapy evaluate and treat\nDx code: QLM3.0 lower back\n2x/wk x 12 wks\nOrdering physician: Margit Ellsworth, DO; NPI 9010214259\nSigned 11/04/2026",
+  "plan_of_care": "Eval & POC - SAMPLE\nPatient Constance Dunstable (DOB 08/27/1961)\nDate of evaluation: 11/11/2026; Main clinic\nHistory: no PT at another practice in the past 12 months (last outside PT was 2021). Gardens; long drives for work.\nObj: lumbar flex 60%, ext 50%; bridge hold 15 sec\nPOC: 2x/wk x 12 wks; 3 units each visit\nStart 12/07/2026 / end 02/28/2027\nHEP: yes; start 12/07/2026\nSamir Haddadin, PT, DPT, NPI 9782165630",
+  "progress_note": null,
+  "extra": null
+ },
+ "portal": {
+  "members": [
+   {
+    "first": "Constance",
+    "last": "Dunstable",
+    "dob": "08/27/1961",
+    "member_id": "EX540472628",
+    "plan": "Example Choice PPO",
+    "coverage_status": "active",
+    "coverage_through": "12/31/2027",
+    "reviewed_elsewhere": false,
+    "requests": []
+   }
+  ],
+  "providers": {
+   "9010214259": "Dr. Margit Ellsworth, DO",
+   "9782165630": "Samir Haddadin, PT, DPT"
+  },
+  "reference": "EXR3476113",
+  "reviewer": "Sample Review Partners",
+  "notice": true,
+  "timeout": false,
+  "expired_code": false,
+  "extra_question": {
+   "answer": "No"
+  }
+ }
+}

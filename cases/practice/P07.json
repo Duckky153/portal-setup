@@ -1,0 +1,54 @@
+{
+  "id": "P07",
+  "set": "practice",
+  "situations": [
+    "E3",
+    "E7",
+    "E15",
+    "E16",
+    "E9"
+  ],
+  "header": {
+    "patient_name": "Gilberto Albright",
+    "date_of_birth": "06/05/1971",
+    "member_id": "EX336535190",
+    "practice_name": "Sedgecombe Physical Therapy",
+    "contact_name": "Joy Halloran",
+    "contact_phone": "555-0156",
+    "ordering_name": "Dr. Kofi Lindell, MD",
+    "ordering_npi": "9801247948",
+    "rendering_name": "Nanette Kowalski, PT, DPT",
+    "rendering_npi": "9255729656"
+  },
+  "documents": {
+    "referral": "Kofi Lindell, MD\nInternal Medicine\nReferral - PT\nPt: Gilberto Albright    DOB 06/05/1971\nDx: QHB2.1 / left shoulder\nPhysical therapy: eval & tx, 3x/wk for 5 wks\nNPI 9801247948\ne-signed 11/16/2026",
+    "plan_of_care": "Sedgecombe Physical Therapy\nPT INITIAL EVAL + POC\nGilberto Albright - DOB 06/05/1971\nEval date: 11/24/2026\nHx: L shoulder - reaching overhead and behind back limited x 3 mo; works as an electrician. No prior PT.\nObj: L shoulder flex 120 deg; IR reach to L5 (R side to T8).\nPlan: 3x/wk x 5 wks - 3 units per visit. Ther ex, manual therapy, functional reaching.\nStart of care 01/05/2027 (pt schedule), through 02/08/2027\nHEP: yes; start 11/24/2026\nPT: Nanette Kowalski, PT, DPT - NPI 9255729656\nMain clinic",
+    "progress_note": null,
+    "extra": null
+  },
+  "portal": {
+    "members": [
+      {
+        "first": "Gilberto",
+        "last": "Albright",
+        "dob": "06/05/1971",
+        "member_id": "EX336535190",
+        "plan": "Example Choice PPO",
+        "coverage_status": "active",
+        "coverage_through": "12/31/2026",
+        "reviewed_elsewhere": false,
+        "requests": []
+      }
+    ],
+    "providers": {
+      "9801247948": "Dr. Kofi Lindell, MD",
+      "9255729656": "Nanette Kowalski, PT, DPT"
+    },
+    "reference": "EXR7154585",
+    "reviewer": "Sample Review Partners",
+    "notice": false,
+    "timeout": false,
+    "expired_code": false,
+    "extra_question": null
+  }
+}

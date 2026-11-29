@@ -1,0 +1,48 @@
+{
+  "case": "P07",
+  "outcome": "stop",
+  "stop": {
+    "category": "coverage_not_active",
+    "from": "P3",
+    "to": "P11"
+  },
+  "record": {
+    "member_id": "EX336535190",
+    "last_name": "Albright",
+    "date_of_birth": "06/05/1971",
+    "first_name": "Gilberto",
+    "request_type": "New request",
+    "previous_reference": null,
+    "ordering_npi": "9801247948",
+    "rendering_npi": "9255729656",
+    "location": "Main clinic",
+    "contact_name": "Joy Halloran",
+    "contact_phone": "555-0156",
+    "diagnosis_codes": [
+      "QHB21"
+    ],
+    "service": {
+      "start": "01/05/2027",
+      "end": "02/08/2027",
+      "visits": 15
+    },
+    "answers": {
+      "p9-eval-date": "11/24/2026",
+      "p9-referral-date": "11/16/2026",
+      "p9-home-program": "Yes",
+      "p9-home-start": "11/24/2026"
+    },
+    "documents": {
+      "referral": "Referral or order",
+      "plan_of_care": "Evaluation and plan of care"
+    }
+  },
+  "situations": [
+    "E3",
+    "E7",
+    "E15",
+    "E16",
+    "E9"
+  ],
+  "reference": "EXR7154585"
+}

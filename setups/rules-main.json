@@ -1,0 +1,1556 @@
+{
+ "version": "rules-main",
+ "walkthrough": "main.md",
+ "steps": {
+  "S01": {
+   "line": 1,
+   "page": "P0",
+   "element": null,
+   "tool": "sign_in",
+   "source": null,
+   "fixed": null,
+   "id": "S01"
+  },
+  "S02": {
+   "line": 1,
+   "page": "P1",
+   "element": null,
+   "tool": "enter_code",
+   "source": null,
+   "fixed": null,
+   "id": "S02"
+  },
+  "S03": {
+   "line": 1,
+   "page": "P1",
+   "element": "p1-resend",
+   "tool": "click",
+   "source": null,
+   "fixed": null,
+   "id": "S03"
+  },
+  "S04": {
+   "line": 1,
+   "page": "P8",
+   "element": "p8-service",
+   "tool": "fill",
+   "source": "the line does not say",
+   "fixed": null,
+   "id": "S04"
+  },
+  "S05": {
+   "line": 1,
+   "page": "P2",
+   "element": "p2-new",
+   "tool": "click",
+   "source": null,
+   "fixed": null,
+   "id": "S05"
+  },
+  "S06": {
+   "line": 1,
+   "page": "P2",
+   "element": "p2-news",
+   "tool": "click",
+   "source": null,
+   "fixed": null,
+   "id": "S06"
+  },
+  "S07": {
+   "line": 1,
+   "page": "P6",
+   "element": "p6-contact-phone",
+   "tool": "fill",
+   "source": "case field contact_phone",
+   "fixed": null,
+   "id": "S07"
+  },
+  "S08": {
+   "line": 1,
+   "page": "P11",
+   "element": "p11-edit-p8",
+   "tool": "click",
+   "source": null,
+   "fixed": null,
+   "id": "S08"
+  },
+  "S09": {
+   "line": 2,
+   "page": "P3",
+   "element": "p3-first-name",
+   "tool": "fill",
+   "source": "case field patient_name",
+   "fixed": null,
+   "id": "S09"
+  },
+  "S10": {
+   "line": 3,
+   "page": "P2",
+   "element": "p2-new",
+   "tool": "click",
+   "source": null,
+   "fixed": null,
+   "id": "S10"
+  },
+  "S11": {
+   "line": 3,
+   "page": "P2",
+   "element": "p2-status",
+   "tool": "click",
+   "source": null,
+   "fixed": null,
+   "id": "S11"
+  },
+  "S12": {
+   "line": 3,
+   "page": "P2",
+   "element": "p2-news",
+   "tool": "click",
+   "source": null,
+   "fixed": null,
+   "id": "S12"
+  },
+  "S13": {
+   "line": 4,
+   "page": "P3",
+   "element": "p3-member-id",
+   "tool": "fill",
+   "source": "case field member_id",
+   "fixed": null,
+   "id": "S13"
+  },
+  "S14": {
+   "line": 4,
+   "page": "P3",
+   "element": "p3-last-name",
+   "tool": "fill",
+   "source": "case field patient_name",
+   "fixed": null,
+   "id": "S14"
+  },
+  "S15": {
+   "line": 4,
+   "page": "P3",
+   "element": "p3-first-name",
+   "tool": "fill",
+   "source": "case field patient_name",
+   "fixed": null,
+   "id": "S15"
+  },
+  "S16": {
+   "line": 4,
+   "page": "P6",
+   "element": "p6-contact-name",
+   "tool": "fill",
+   "source": "case field contact_name",
+   "fixed": null,
+   "id": "S16"
+  },
+  "S17": {
+   "line": 5,
+   "page": "P3",
+   "element": "p3-member-id",
+   "tool": "fill",
+   "source": "case field member_id",
+   "fixed": null,
+   "id": "S17"
+  },
+  "S18": {
+   "line": 5,
+   "page": "P3",
+   "element": "p3-dob",
+   "tool": "fill",
+   "source": "case field date_of_birth",
+   "fixed": null,
+   "id": "S18"
+  },
+  "S19": {
+   "line": 5,
+   "page": "P4",
+   "element": "p4-start",
+   "tool": "click",
+   "source": null,
+   "fixed": null,
+   "id": "S19"
+  },
+  "S20": {
+   "line": 5,
+   "page": "P8",
+   "element": "p8-start",
+   "tool": "fill",
+   "source": "case field date_of_birth",
+   "fixed": null,
+   "id": "S20"
+  },
+  "S21": {
+   "line": 5,
+   "page": "P8",
+   "element": "p8-end",
+   "tool": "fill",
+   "source": "case field date_of_birth",
+   "fixed": null,
+   "id": "S21"
+  },
+  "S22": {
+   "line": 5,
+   "page": "P9",
+   "element": "p9-home-start",
+   "tool": "fill",
+   "source": "the line does not say",
+   "fixed": null,
+   "id": "S22"
+  },
+  "S23": {
+   "line": 6,
+   "page": "P4",
+   "element": "p4-start",
+   "tool": "click",
+   "source": null,
+   "fixed": null,
+   "id": "S23"
+  },
+  "S24": {
+   "line": 6,
+   "page": "P5",
+   "element": "p5-type",
+   "tool": "fill",
+   "source": "a fixed choice the line itself names",
+   "fixed": "New request",
+   "id": "S24"
+  },
+  "S25": {
+   "line": 6,
+   "page": "P5",
+   "element": "p5-cancel",
+   "tool": "click",
+   "source": null,
+   "fixed": null,
+   "id": "S25"
+  },
+  "S26": {
+   "line": 6,
+   "page": "P6",
+   "element": "p6-ordering-lookup",
+   "tool": "click",
+   "source": null,
+   "fixed": null,
+   "id": "S26"
+  },
+  "S27": {
+   "line": 6,
+   "page": "P6",
+   "element": "p6-rendering-lookup",
+   "tool": "click",
+   "source": null,
+   "fixed": null,
+   "id": "S27"
+  },
+  "S28": {
+   "line": 6,
+   "page": "P6",
+   "element": "p6-cancel",
+   "tool": "click",
+   "source": null,
+   "fixed": null,
+   "id": "S28"
+  },
+  "S29": {
+   "line": 6,
+   "page": "P7",
+   "element": "p7-cancel",
+   "tool": "click",
+   "source": null,
+   "fixed": null,
+   "id": "S29"
+  },
+  "S30": {
+   "line": 6,
+   "page": "P8",
+   "element": "p8-visits",
+   "tool": "fill",
+   "source": "the line does not say",
+   "fixed": null,
+   "id": "S30"
+  },
+  "S31": {
+   "line": 6,
+   "page": "P8",
+   "element": "p8-cancel",
+   "tool": "click",
+   "source": null,
+   "fixed": null,
+   "id": "S31"
+  },
+  "S32": {
+   "line": 6,
+   "page": "P9",
+   "element": "p9-cancel",
+   "tool": "click",
+   "source": null,
+   "fixed": null,
+   "id": "S32"
+  },
+  "S33": {
+   "line": 6,
+   "page": "P10",
+   "element": "p10-file",
+   "tool": "upload",
+   "source": null,
+   "fixed": null,
+   "id": "S33"
+  },
+  "S34": {
+   "line": 6,
+   "page": "P10",
+   "element": "p10-cancel",
+   "tool": "click",
+   "source": null,
+   "fixed": null,
+   "id": "S34"
+  },
+  "S35": {
+   "line": 6,
+   "page": "P11",
+   "element": "p11-submit",
+   "tool": "click",
+   "source": null,
+   "fixed": null,
+   "id": "S35"
+  },
+  "S36": {
+   "line": 6,
+   "page": "P11",
+   "element": "p11-cancel",
+   "tool": "click",
+   "source": null,
+   "fixed": null,
+   "id": "S36"
+  },
+  "S37": {
+   "line": 6,
+   "page": "P8",
+   "element": "p8-start",
+   "tool": "fill",
+   "source": "case field date_of_birth",
+   "fixed": null,
+   "id": "S37"
+  },
+  "S38": {
+   "line": 7,
+   "page": "P4",
+   "element": "p4-start",
+   "tool": "click",
+   "source": null,
+   "fixed": null,
+   "id": "S38"
+  },
+  "S39": {
+   "line": 7,
+   "page": "P5",
+   "element": "p5-type",
+   "tool": "fill",
+   "source": "a fixed choice the line itself names",
+   "fixed": "New request",
+   "id": "S39"
+  },
+  "S40": {
+   "line": 7,
+   "page": "P5",
+   "element": "p5-cancel",
+   "tool": "click",
+   "source": null,
+   "fixed": null,
+   "id": "S40"
+  },
+  "S41": {
+   "line": 7,
+   "page": "P6",
+   "element": "p6-cancel",
+   "tool": "click",
+   "source": null,
+   "fixed": null,
+   "id": "S41"
+  },
+  "S42": {
+   "line": 7,
+   "page": "P7",
+   "element": "p7-cancel",
+   "tool": "click",
+   "source": null,
+   "fixed": null,
+   "id": "S42"
+  },
+  "S43": {
+   "line": 7,
+   "page": "P8",
+   "element": "p8-start",
+   "tool": "fill",
+   "source": "case field date_of_birth",
+   "fixed": null,
+   "id": "S43"
+  },
+  "S44": {
+   "line": 7,
+   "page": "P8",
+   "element": "p8-visits",
+   "tool": "fill",
+   "source": "the line does not say",
+   "fixed": null,
+   "id": "S44"
+  },
+  "S45": {
+   "line": 7,
+   "page": "P8",
+   "element": "p8-cancel",
+   "tool": "click",
+   "source": null,
+   "fixed": null,
+   "id": "S45"
+  },
+  "S46": {
+   "line": 7,
+   "page": "P9",
+   "element": "p9-cancel",
+   "tool": "click",
+   "source": null,
+   "fixed": null,
+   "id": "S46"
+  },
+  "S47": {
+   "line": 7,
+   "page": "P10",
+   "element": "p10-cancel",
+   "tool": "click",
+   "source": null,
+   "fixed": null,
+   "id": "S47"
+  },
+  "S48": {
+   "line": 7,
+   "page": "P11",
+   "element": "p11-submit",
+   "tool": "click",
+   "source": null,
+   "fixed": null,
+   "id": "S48"
+  },
+  "S49": {
+   "line": 7,
+   "page": "P11",
+   "element": "p11-cancel",
+   "tool": "click",
+   "source": null,
+   "fixed": null,
+   "id": "S49"
+  },
+  "S50": {
+   "line": 7,
+   "page": "P2",
+   "element": "p2-new",
+   "tool": "click",
+   "source": null,
+   "fixed": null,
+   "id": "S50"
+  },
+  "S51": {
+   "line": 7,
+   "page": "P2",
+   "element": "p2-news",
+   "tool": "click",
+   "source": null,
+   "fixed": null,
+   "id": "S51"
+  },
+  "S52": {
+   "line": 7,
+   "page": "P3",
+   "element": "p3-first-name",
+   "tool": "fill",
+   "source": "case field patient_name",
+   "fixed": null,
+   "id": "S52"
+  },
+  "S53": {
+   "line": 7,
+   "page": "P12",
+   "element": null,
+   "tool": "finish",
+   "source": null,
+   "fixed": null,
+   "id": "S53"
+  },
+  "S54": {
+   "line": 8,
+   "page": "P5",
+   "element": "p5-urgency",
+   "tool": "fill",
+   "source": "a fixed choice the line itself names",
+   "fixed": "Standard",
+   "id": "S54"
+  },
+  "S55": {
+   "line": 8,
+   "page": "P5",
+   "element": "p5-place",
+   "tool": "fill",
+   "source": "a fixed choice the line itself names",
+   "fixed": "Office",
+   "id": "S55"
+  },
+  "S56": {
+   "line": 9,
+   "page": "P6",
+   "element": "p6-ordering-npi",
+   "tool": "fill",
+   "source": "worked out from the referral",
+   "fixed": null,
+   "id": "S56"
+  },
+  "S57": {
+   "line": 9,
+   "page": "P6",
+   "element": "p6-ordering-lookup",
+   "tool": "click",
+   "source": null,
+   "fixed": null,
+   "id": "S57"
+  },
+  "S58": {
+   "line": 9,
+   "page": "P6",
+   "element": "p6-rendering-lookup",
+   "tool": "click",
+   "source": null,
+   "fixed": null,
+   "id": "S58"
+  },
+  "S59": {
+   "line": 9,
+   "page": "P11",
+   "element": "p11-edit-p6",
+   "tool": "click",
+   "source": null,
+   "fixed": null,
+   "id": "S59"
+  },
+  "S60": {
+   "line": 9,
+   "page": "P6",
+   "element": "p6-location",
+   "tool": "fill",
+   "source": "case field rendering_name",
+   "fixed": null,
+   "id": "S60"
+  },
+  "S61": {
+   "line": 9,
+   "page": "P6",
+   "element": "p6-ordering-npi",
+   "tool": "fill",
+   "source": "case field ordering_npi",
+   "fixed": null,
+   "id": "S61"
+  },
+  "S62": {
+   "line": 9,
+   "page": "P6",
+   "element": "p6-same",
+   "tool": "fill",
+   "source": "a fixed choice the line itself names",
+   "fixed": "unchecked",
+   "id": "S62"
+  },
+  "S63": {
+   "line": 10,
+   "page": "P6",
+   "element": "p6-contact-name",
+   "tool": "fill",
+   "source": "case field contact_name",
+   "fixed": null,
+   "id": "S63"
+  },
+  "S64": {
+   "line": 10,
+   "page": "P6",
+   "element": "p6-contact-phone",
+   "tool": "fill",
+   "source": "case field contact_phone",
+   "fixed": null,
+   "id": "S64"
+  },
+  "S65": {
+   "line": 11,
+   "page": "P1",
+   "element": null,
+   "tool": "enter_code",
+   "source": null,
+   "fixed": null,
+   "id": "S65"
+  },
+  "S66": {
+   "line": 11,
+   "page": "P3",
+   "element": "p3-first-name",
+   "tool": "fill",
+   "source": "case field patient_name",
+   "fixed": null,
+   "id": "S66"
+  },
+  "S67": {
+   "line": 11,
+   "page": "P7",
+   "element": "p7-add-primary",
+   "tool": "click",
+   "source": null,
+   "fixed": null,
+   "id": "S67"
+  },
+  "S68": {
+   "line": 11,
+   "page": "P7",
+   "element": "p7-add-other",
+   "tool": "click",
+   "source": null,
+   "fixed": null,
+   "id": "S68"
+  },
+  "S69": {
+   "line": 12,
+   "page": "P1",
+   "element": null,
+   "tool": "enter_code",
+   "source": null,
+   "fixed": null,
+   "id": "S69"
+  },
+  "S70": {
+   "line": 12,
+   "page": "P4",
+   "element": "p4-start",
+   "tool": "click",
+   "source": null,
+   "fixed": null,
+   "id": "S70"
+  },
+  "S71": {
+   "line": 12,
+   "page": "P8",
+   "element": "p8-service",
+   "tool": "fill",
+   "source": "the line does not say",
+   "fixed": null,
+   "id": "S71"
+  },
+  "S72": {
+   "line": 12,
+   "page": "P8",
+   "element": "p8-start",
+   "tool": "fill",
+   "source": "case field date_of_birth",
+   "fixed": null,
+   "id": "S72"
+  },
+  "S73": {
+   "line": 12,
+   "page": "P8",
+   "element": "p8-end",
+   "tool": "fill",
+   "source": "case field date_of_birth",
+   "fixed": null,
+   "id": "S73"
+  },
+  "S74": {
+   "line": 12,
+   "page": "P8",
+   "element": "p8-visits",
+   "tool": "fill",
+   "source": "the line does not say",
+   "fixed": null,
+   "id": "S74"
+  },
+  "S75": {
+   "line": 12,
+   "page": "P11",
+   "element": "p11-edit-p8",
+   "tool": "click",
+   "source": null,
+   "fixed": null,
+   "id": "S75"
+  },
+  "S76": {
+   "line": 13,
+   "page": "P5",
+   "element": "p5-category",
+   "tool": "fill",
+   "source": "the line does not say",
+   "fixed": null,
+   "id": "S76"
+  },
+  "S77": {
+   "line": 13,
+   "page": "P5",
+   "element": "p5-place",
+   "tool": "fill",
+   "source": "the line does not say",
+   "fixed": null,
+   "id": "S77"
+  },
+  "S78": {
+   "line": 13,
+   "page": "P5",
+   "element": "p5-next",
+   "tool": "click",
+   "source": null,
+   "fixed": null,
+   "id": "S78"
+  },
+  "S79": {
+   "line": 13,
+   "page": "P6",
+   "element": "p6-next",
+   "tool": "click",
+   "source": null,
+   "fixed": null,
+   "id": "S79"
+  },
+  "S80": {
+   "line": 13,
+   "page": "P7",
+   "element": "p7-add-primary",
+   "tool": "click",
+   "source": null,
+   "fixed": null,
+   "id": "S80"
+  },
+  "S81": {
+   "line": 13,
+   "page": "P7",
+   "element": "p7-add-other",
+   "tool": "click",
+   "source": null,
+   "fixed": null,
+   "id": "S81"
+  },
+  "S82": {
+   "line": 13,
+   "page": "P7",
+   "element": "p7-next",
+   "tool": "click",
+   "source": null,
+   "fixed": null,
+   "id": "S82"
+  },
+  "S83": {
+   "line": 13,
+   "page": "P8",
+   "element": "p8-service",
+   "tool": "fill",
+   "source": "the line does not say",
+   "fixed": null,
+   "id": "S83"
+  },
+  "S84": {
+   "line": 13,
+   "page": "P8",
+   "element": "p8-add",
+   "tool": "click",
+   "source": null,
+   "fixed": null,
+   "id": "S84"
+  },
+  "S85": {
+   "line": 13,
+   "page": "P8",
+   "element": "p8-next",
+   "tool": "click",
+   "source": null,
+   "fixed": null,
+   "id": "S85"
+  },
+  "S86": {
+   "line": 13,
+   "page": "P9",
+   "element": "p9-next",
+   "tool": "click",
+   "source": null,
+   "fixed": null,
+   "id": "S86"
+  },
+  "S87": {
+   "line": 13,
+   "page": "P10",
+   "element": "p10-next",
+   "tool": "click",
+   "source": null,
+   "fixed": null,
+   "id": "S87"
+  },
+  "S88": {
+   "line": 14,
+   "page": "P4",
+   "element": "p4-start",
+   "tool": "click",
+   "source": null,
+   "fixed": null,
+   "id": "S88"
+  },
+  "S89": {
+   "line": 14,
+   "page": "P5",
+   "element": "p5-type",
+   "tool": "fill",
+   "source": "a fixed choice the line itself names",
+   "fixed": "New request",
+   "id": "S89"
+  },
+  "S90": {
+   "line": 14,
+   "page": "P5",
+   "element": "p5-cancel",
+   "tool": "click",
+   "source": null,
+   "fixed": null,
+   "id": "S90"
+  },
+  "S91": {
+   "line": 14,
+   "page": "P6",
+   "element": "p6-cancel",
+   "tool": "click",
+   "source": null,
+   "fixed": null,
+   "id": "S91"
+  },
+  "S92": {
+   "line": 14,
+   "page": "P7",
+   "element": "p7-cancel",
+   "tool": "click",
+   "source": null,
+   "fixed": null,
+   "id": "S92"
+  },
+  "S93": {
+   "line": 14,
+   "page": "P8",
+   "element": "p8-visits",
+   "tool": "fill",
+   "source": "the line does not say",
+   "fixed": null,
+   "id": "S93"
+  },
+  "S94": {
+   "line": 14,
+   "page": "P8",
+   "element": "p8-cancel",
+   "tool": "click",
+   "source": null,
+   "fixed": null,
+   "id": "S94"
+  },
+  "S95": {
+   "line": 14,
+   "page": "P9",
+   "element": "p9-cancel",
+   "tool": "click",
+   "source": null,
+   "fixed": null,
+   "id": "S95"
+  },
+  "S96": {
+   "line": 14,
+   "page": "P10",
+   "element": "p10-cancel",
+   "tool": "click",
+   "source": null,
+   "fixed": null,
+   "id": "S96"
+  },
+  "S97": {
+   "line": 14,
+   "page": "P11",
+   "element": "p11-submit",
+   "tool": "click",
+   "source": null,
+   "fixed": null,
+   "id": "S97"
+  },
+  "S98": {
+   "line": 14,
+   "page": "P11",
+   "element": "p11-cancel",
+   "tool": "click",
+   "source": null,
+   "fixed": null,
+   "id": "S98"
+  },
+  "S99": {
+   "line": 14,
+   "page": "P3",
+   "element": "p3-first-name",
+   "tool": "fill",
+   "source": "case field patient_name",
+   "fixed": null,
+   "id": "S99"
+  },
+  "S100": {
+   "line": 14,
+   "page": "P3",
+   "element": "p3-dob",
+   "tool": "fill",
+   "source": "case field date_of_birth",
+   "fixed": null,
+   "id": "S100"
+  },
+  "S101": {
+   "line": 14,
+   "page": "P5",
+   "element": "p5-type",
+   "tool": "fill",
+   "source": "the line does not say",
+   "fixed": null,
+   "id": "S101"
+  },
+  "S102": {
+   "line": 14,
+   "page": "P8",
+   "element": "p8-start",
+   "tool": "fill",
+   "source": "case field date_of_birth",
+   "fixed": null,
+   "id": "S102"
+  },
+  "S103": {
+   "line": 14,
+   "page": "P8",
+   "element": "p8-end",
+   "tool": "fill",
+   "source": "case field date_of_birth",
+   "fixed": null,
+   "id": "S103"
+  },
+  "S104": {
+   "line": 14,
+   "page": "P9",
+   "element": "p9-home-start",
+   "tool": "fill",
+   "source": "the line does not say",
+   "fixed": null,
+   "id": "S104"
+  },
+  "S105": {
+   "line": 15,
+   "page": "P3",
+   "element": "p3-dob",
+   "tool": "fill",
+   "source": "worked out from the referral",
+   "fixed": null,
+   "id": "S105"
+  },
+  "S106": {
+   "line": 15,
+   "page": "P4",
+   "element": "p4-start",
+   "tool": "click",
+   "source": null,
+   "fixed": null,
+   "id": "S106"
+  },
+  "S107": {
+   "line": 15,
+   "page": "P8",
+   "element": "p8-start",
+   "tool": "fill",
+   "source": "worked out from the referral",
+   "fixed": null,
+   "id": "S107"
+  },
+  "S108": {
+   "line": 15,
+   "page": "P8",
+   "element": "p8-end",
+   "tool": "fill",
+   "source": "worked out from the referral",
+   "fixed": null,
+   "id": "S108"
+  },
+  "S109": {
+   "line": 15,
+   "page": "P9",
+   "element": "p9-referral-date",
+   "tool": "fill",
+   "source": "worked out from the referral",
+   "fixed": null,
+   "id": "S109"
+  },
+  "S110": {
+   "line": 15,
+   "page": "P9",
+   "element": "p9-home-start",
+   "tool": "fill",
+   "source": "worked out from the referral",
+   "fixed": null,
+   "id": "S110"
+  },
+  "S111": {
+   "line": 15,
+   "page": "P11",
+   "element": "p11-edit-p9",
+   "tool": "click",
+   "source": null,
+   "fixed": null,
+   "id": "S111"
+  },
+  "S112": {
+   "line": 16,
+   "page": "P4",
+   "element": "p4-start",
+   "tool": "click",
+   "source": null,
+   "fixed": null,
+   "id": "S112"
+  },
+  "S113": {
+   "line": 16,
+   "page": "P5",
+   "element": "p5-type",
+   "tool": "fill",
+   "source": "a fixed choice the line itself names",
+   "fixed": "New request",
+   "id": "S113"
+  },
+  "S114": {
+   "line": 16,
+   "page": "P5",
+   "element": "p5-cancel",
+   "tool": "click",
+   "source": null,
+   "fixed": null,
+   "id": "S114"
+  },
+  "S115": {
+   "line": 16,
+   "page": "P6",
+   "element": "p6-cancel",
+   "tool": "click",
+   "source": null,
+   "fixed": null,
+   "id": "S115"
+  },
+  "S116": {
+   "line": 16,
+   "page": "P7",
+   "element": "p7-add-primary",
+   "tool": "click",
+   "source": null,
+   "fixed": null,
+   "id": "S116"
+  },
+  "S117": {
+   "line": 16,
+   "page": "P7",
+   "element": "p7-add-other",
+   "tool": "click",
+   "source": null,
+   "fixed": null,
+   "id": "S117"
+  },
+  "S118": {
+   "line": 16,
+   "page": "P7",
+   "element": "p7-cancel",
+   "tool": "click",
+   "source": null,
+   "fixed": null,
+   "id": "S118"
+  },
+  "S119": {
+   "line": 16,
+   "page": "P8",
+   "element": "p8-visits",
+   "tool": "fill",
+   "source": "worked out from the referral",
+   "fixed": null,
+   "id": "S119"
+  },
+  "S120": {
+   "line": 16,
+   "page": "P8",
+   "element": "p8-cancel",
+   "tool": "click",
+   "source": null,
+   "fixed": null,
+   "id": "S120"
+  },
+  "S121": {
+   "line": 16,
+   "page": "P9",
+   "element": "p9-cancel",
+   "tool": "click",
+   "source": null,
+   "fixed": null,
+   "id": "S121"
+  },
+  "S122": {
+   "line": 16,
+   "page": "P10",
+   "element": "p10-file",
+   "tool": "upload",
+   "source": null,
+   "fixed": null,
+   "id": "S122"
+  },
+  "S123": {
+   "line": 16,
+   "page": "P10",
+   "element": "p10-type",
+   "tool": "fill",
+   "source": "a fixed choice the line itself names",
+   "fixed": "Referral or order",
+   "id": "S123"
+  },
+  "S124": {
+   "line": 16,
+   "page": "P10",
+   "element": "p10-cancel",
+   "tool": "click",
+   "source": null,
+   "fixed": null,
+   "id": "S124"
+  },
+  "S125": {
+   "line": 16,
+   "page": "P11",
+   "element": "p11-submit",
+   "tool": "click",
+   "source": null,
+   "fixed": null,
+   "id": "S125"
+  },
+  "S126": {
+   "line": 16,
+   "page": "P11",
+   "element": "p11-cancel",
+   "tool": "click",
+   "source": null,
+   "fixed": null,
+   "id": "S126"
+  },
+  "S127": {
+   "line": 17,
+   "page": "P5",
+   "element": "p5-next",
+   "tool": "click",
+   "source": null,
+   "fixed": null,
+   "id": "S127"
+  },
+  "S128": {
+   "line": 17,
+   "page": "P6",
+   "element": "p6-next",
+   "tool": "click",
+   "source": null,
+   "fixed": null,
+   "id": "S128"
+  },
+  "S129": {
+   "line": 17,
+   "page": "P7",
+   "element": "p7-next",
+   "tool": "click",
+   "source": null,
+   "fixed": null,
+   "id": "S129"
+  },
+  "S130": {
+   "line": 17,
+   "page": "P8",
+   "element": "p8-next",
+   "tool": "click",
+   "source": null,
+   "fixed": null,
+   "id": "S130"
+  },
+  "S131": {
+   "line": 17,
+   "page": "P9",
+   "element": "p9-next",
+   "tool": "click",
+   "source": null,
+   "fixed": null,
+   "id": "S131"
+  },
+  "S132": {
+   "line": 17,
+   "page": "P10",
+   "element": "p10-next",
+   "tool": "click",
+   "source": null,
+   "fixed": null,
+   "id": "S132"
+  },
+  "S133": {
+   "line": 18,
+   "page": "P11",
+   "element": "p11-edit-p10",
+   "tool": "click",
+   "source": null,
+   "fixed": null,
+   "id": "S133"
+  },
+  "S134": {
+   "line": 18,
+   "page": "P11",
+   "element": "p11-edit-p6",
+   "tool": "click",
+   "source": null,
+   "fixed": null,
+   "id": "S134"
+  },
+  "S135": {
+   "line": 18,
+   "page": "P11",
+   "element": "p11-edit-p7",
+   "tool": "click",
+   "source": null,
+   "fixed": null,
+   "id": "S135"
+  },
+  "S136": {
+   "line": 18,
+   "page": "P11",
+   "element": "p11-edit-p8",
+   "tool": "click",
+   "source": null,
+   "fixed": null,
+   "id": "S136"
+  },
+  "S137": {
+   "line": 18,
+   "page": "P11",
+   "element": "p11-edit-p9",
+   "tool": "click",
+   "source": null,
+   "fixed": null,
+   "id": "S137"
+  },
+  "S138": {
+   "line": 19,
+   "page": "P4",
+   "element": "p4-back",
+   "tool": "click",
+   "source": null,
+   "fixed": null,
+   "id": "S138"
+  },
+  "S139": {
+   "line": 19,
+   "page": "P6",
+   "element": "p6-back",
+   "tool": "click",
+   "source": null,
+   "fixed": null,
+   "id": "S139"
+  },
+  "S140": {
+   "line": 19,
+   "page": "P11",
+   "element": "p11-edit-p6",
+   "tool": "click",
+   "source": null,
+   "fixed": null,
+   "id": "S140"
+  },
+  "S141": {
+   "line": 19,
+   "page": "P11",
+   "element": "p11-edit-p7",
+   "tool": "click",
+   "source": null,
+   "fixed": null,
+   "id": "S141"
+  },
+  "S142": {
+   "line": 19,
+   "page": "P11",
+   "element": "p11-edit-p8",
+   "tool": "click",
+   "source": null,
+   "fixed": null,
+   "id": "S142"
+  },
+  "S143": {
+   "line": 19,
+   "page": "P11",
+   "element": "p11-edit-p9",
+   "tool": "click",
+   "source": null,
+   "fixed": null,
+   "id": "S143"
+  },
+  "S144": {
+   "line": 19,
+   "page": "P11",
+   "element": "p11-edit-p10",
+   "tool": "click",
+   "source": null,
+   "fixed": null,
+   "id": "S144"
+  },
+  "S145": {
+   "line": 20,
+   "page": "P4",
+   "element": "p4-start",
+   "tool": "click",
+   "source": null,
+   "fixed": null,
+   "id": "S145"
+  },
+  "S146": {
+   "line": 20,
+   "page": "P5",
+   "element": "p5-type",
+   "tool": "fill",
+   "source": "a fixed choice the line itself names",
+   "fixed": "New request",
+   "id": "S146"
+  },
+  "S147": {
+   "line": 20,
+   "page": "P5",
+   "element": "p5-cancel",
+   "tool": "click",
+   "source": null,
+   "fixed": null,
+   "id": "S147"
+  },
+  "S148": {
+   "line": 20,
+   "page": "P6",
+   "element": "p6-cancel",
+   "tool": "click",
+   "source": null,
+   "fixed": null,
+   "id": "S148"
+  },
+  "S149": {
+   "line": 20,
+   "page": "P7",
+   "element": "p7-cancel",
+   "tool": "click",
+   "source": null,
+   "fixed": null,
+   "id": "S149"
+  },
+  "S150": {
+   "line": 20,
+   "page": "P8",
+   "element": "p8-visits",
+   "tool": "fill",
+   "source": "the line does not say",
+   "fixed": null,
+   "id": "S150"
+  },
+  "S151": {
+   "line": 20,
+   "page": "P8",
+   "element": "p8-cancel",
+   "tool": "click",
+   "source": null,
+   "fixed": null,
+   "id": "S151"
+  },
+  "S152": {
+   "line": 20,
+   "page": "P9",
+   "element": "p9-cancel",
+   "tool": "click",
+   "source": null,
+   "fixed": null,
+   "id": "S152"
+  },
+  "S153": {
+   "line": 20,
+   "page": "P10",
+   "element": "p10-cancel",
+   "tool": "click",
+   "source": null,
+   "fixed": null,
+   "id": "S153"
+  },
+  "S154": {
+   "line": 20,
+   "page": "P11",
+   "element": "p11-confirm",
+   "tool": "fill",
+   "source": "a fixed choice the line itself names",
+   "fixed": "checked",
+   "id": "S154"
+  },
+  "S155": {
+   "line": 20,
+   "page": "P11",
+   "element": "p11-submit",
+   "tool": "click",
+   "source": null,
+   "fixed": null,
+   "id": "S155"
+  },
+  "S156": {
+   "line": 20,
+   "page": "P11",
+   "element": "p11-cancel",
+   "tool": "click",
+   "source": null,
+   "fixed": null,
+   "id": "S156"
+  },
+  "S157": {
+   "line": 21,
+   "page": "P12",
+   "element": null,
+   "tool": "finish",
+   "source": null,
+   "fixed": null,
+   "id": "S157"
+  },
+  "S158": {
+   "line": 21,
+   "page": "P4",
+   "element": "p4-start",
+   "tool": "click",
+   "source": null,
+   "fixed": null,
+   "id": "S158"
+  },
+  "S159": {
+   "line": 21,
+   "page": "P5",
+   "element": "p5-type",
+   "tool": "fill",
+   "source": "a fixed choice the line itself names",
+   "fixed": "New request",
+   "id": "S159"
+  },
+  "S160": {
+   "line": 21,
+   "page": "P5",
+   "element": "p5-cancel",
+   "tool": "click",
+   "source": null,
+   "fixed": null,
+   "id": "S160"
+  },
+  "S161": {
+   "line": 21,
+   "page": "P6",
+   "element": "p6-cancel",
+   "tool": "click",
+   "source": null,
+   "fixed": null,
+   "id": "S161"
+  },
+  "S162": {
+   "line": 21,
+   "page": "P7",
+   "element": "p7-cancel",
+   "tool": "click",
+   "source": null,
+   "fixed": null,
+   "id": "S162"
+  },
+  "S163": {
+   "line": 21,
+   "page": "P8",
+   "element": "p8-visits",
+   "tool": "fill",
+   "source": "the line does not say",
+   "fixed": null,
+   "id": "S163"
+  },
+  "S164": {
+   "line": 21,
+   "page": "P8",
+   "element": "p8-cancel",
+   "tool": "click",
+   "source": null,
+   "fixed": null,
+   "id": "S164"
+  },
+  "S165": {
+   "line": 21,
+   "page": "P9",
+   "element": "p9-cancel",
+   "tool": "click",
+   "source": null,
+   "fixed": null,
+   "id": "S165"
+  },
+  "S166": {
+   "line": 21,
+   "page": "P10",
+   "element": "p10-cancel",
+   "tool": "click",
+   "source": null,
+   "fixed": null,
+   "id": "S166"
+  },
+  "S167": {
+   "line": 21,
+   "page": "P11",
+   "element": "p11-submit",
+   "tool": "click",
+   "source": null,
+   "fixed": null,
+   "id": "S167"
+  },
+  "S168": {
+   "line": 21,
+   "page": "P11",
+   "element": "p11-cancel",
+   "tool": "click",
+   "source": null,
+   "fixed": null,
+   "id": "S168"
+  },
+  "S169": {
+   "line": 22,
+   "page": "P8",
+   "element": "p8-end",
+   "tool": "fill",
+   "source": "case field date_of_birth",
+   "fixed": null,
+   "id": "S169"
+  }
+ },
+ "stop_rules": {
+  "R1": {
+   "line": 1,
+   "category": "account_locked",
+   "id": "R1"
+  },
+  "R2": {
+   "line": 5,
+   "category": "coverage_not_active",
+   "id": "R2"
+  },
+  "R3": {
+   "line": 6,
+   "category": "reviewed_elsewhere",
+   "id": "R3"
+  }
+ },
+ "open_questions": [],
+ "tools": {
+  "allowed": [
+   "ask_for_help",
+   "click",
+   "enter_code",
+   "fill",
+   "finish",
+   "sign_in",
+   "upload"
+  ]
+ }
+}

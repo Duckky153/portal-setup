@@ -1,0 +1,54 @@
+{
+ "id": "S11",
+ "set": "scored",
+ "situations": [
+  "E3",
+  "E7",
+  "E15",
+  "E16",
+  "E4"
+ ],
+ "header": {
+  "patient_name": "Gerald Pennock",
+  "date_of_birth": "04/18/1988",
+  "member_id": "EX123456782",
+  "practice_name": "Sample Physical Therapy",
+  "contact_name": "Paula Hendrikson",
+  "contact_phone": "555-0101",
+  "ordering_name": "Dr. Simon Vandewalle, MD",
+  "ordering_npi": "9000000015",
+  "rendering_name": "Leah Morrissette, PT, DPT",
+  "rendering_npi": "9000000197"
+ },
+ "documents": {
+  "referral": "Order signed 11/20/2026. PT evaluate and treat, 2x/wk x 6 wks. Dx: QKZ1.4 right knee. Simon Vandewalle, MD; NPI 9000000015.",
+  "plan_of_care": "Eval 11/23/2026. Hx: prior PT none. 2 visits/wk for 6 weeks; 3 units/visit. Start 12/07/2026 through 01/18/2027. HEP: yes, begin 12/07/2026. Leah Morrissette, PT, DPT; NPI 9000000197; Main clinic.",
+  "progress_note": null,
+  "extra": null
+ },
+ "portal": {
+  "members": [
+   {
+    "first": "Gerald",
+    "last": "Pennock",
+    "dob": "04/18/1988",
+    "member_id": "EX123456782",
+    "plan": "Example Choice PPO",
+    "coverage_status": "active",
+    "coverage_through": "03/31/2027",
+    "reviewed_elsewhere": false,
+    "requests": []
+   }
+  ],
+  "providers": {
+   "9000000015": "Dr. Simon Vandewalle, MD",
+   "9000000197": "Leah Morrissette, PT, DPT"
+  },
+  "reference": "EXR7000001",
+  "reviewer": "Sample Review Partners",
+  "notice": false,
+  "timeout": true,
+  "expired_code": false,
+  "extra_question": null
+ }
+}

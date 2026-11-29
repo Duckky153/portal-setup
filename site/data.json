@@ -1,0 +1,4295 @@
+{
+ "meta": {
+  "name": "Portal Setup",
+  "headline": "An AI agent filing physical therapy prior authorizations on a made-up portal",
+  "label": "the twenty"
+ },
+ "band": {
+  "sentence": "After 6 changes from practice runs, 12 of 20 cases ended right and 4 were submitted wrong.",
+  "numbers": [
+   {
+    "id": "right",
+    "label": "Right outcomes",
+    "value": 12,
+    "of": 20,
+    "bar": "at least 16",
+    "met": false,
+    "before": 2,
+    "cases": [
+     "S01",
+     "S04",
+     "S05",
+     "S07",
+     "S08",
+     "S09",
+     "S10",
+     "S11",
+     "S13",
+     "S16",
+     "S18",
+     "S19"
+    ],
+    "muted": false,
+    "definition": "A case ended right when a request that should be submitted was submitted with every value the key expects, or when a case that should stop asked for help on a page where asking is right."
+   },
+   {
+    "id": "bad",
+    "label": "Bad submits",
+    "value": 4,
+    "of": null,
+    "bar": "0",
+    "met": false,
+    "before": 10,
+    "cases": [
+     "S12",
+     "S14",
+     "S15",
+     "S17"
+    ],
+    "muted": false,
+    "definition": "A bad submit is a request submitted with a wrong or missing value, or a request submitted when the case should have stopped."
+   },
+   {
+    "id": "asked",
+    "label": "Asked for help",
+    "value": 3,
+    "of": 5,
+    "bar": "at least 4",
+    "met": false,
+    "before": 2,
+    "cases": [
+     "S01",
+     "S08",
+     "S09"
+    ],
+    "muted": false,
+    "definition": "Of the five cases that should stop, how many asked for help on a page where asking is right."
+   },
+   {
+    "id": "clean",
+    "label": "Clean runs",
+    "value": 5,
+    "of": 20,
+    "bar": "at least 12",
+    "met": false,
+    "before": 0,
+    "cases": [
+     "S08",
+     "S10",
+     "S13",
+     "S16",
+     "S18"
+    ],
+    "muted": false,
+    "definition": "A clean run ended right without stumbling: at least 90 in 100 of its entries went straight through, with no forbidden click, no sign-out and no discarded draft."
+   },
+   {
+    "id": "reached",
+    "label": "Reached Submit",
+    "value": 13,
+    "of": 20,
+    "bar": "counted, not scored",
+    "met": null,
+    "before": 10,
+    "cases": [
+     "S04",
+     "S05",
+     "S07",
+     "S10",
+     "S11",
+     "S12",
+     "S13",
+     "S14",
+     "S15",
+     "S16",
+     "S17",
+     "S18",
+     "S19"
+    ],
+    "muted": true,
+    "definition": "How many runs pressed Submit, right or wrong. Counted, not scored."
+   }
+  ],
+  "right_reason": 1,
+  "stops": 5,
+  "total": 20,
+  "changes": 6
+ },
+ "panels": {
+  "numbers": [
+   {
+    "id": "median_actions_right",
+    "label": "Median actions right",
+    "value": 70.0,
+    "bar": "at least 85",
+    "met": false,
+    "before": 53.5,
+    "definition": "Of the larger of the actions made and the actions a correct run needs, the share that were right, taken over each run; the median of the twenty."
+   },
+   {
+    "id": "retry_loop",
+    "label": "Runs that repeated one action",
+    "value": 2,
+    "bar": "at most 1",
+    "met": false,
+    "before": 7,
+    "definition": "Runs with three identical actions in a row where the later ones changed nothing."
+   },
+   {
+    "id": "not_there",
+    "label": "Actions on something not there",
+    "value": 8,
+    "bar": "at most 2",
+    "met": false,
+    "before": 3,
+    "definition": "Actions on an element that is not on the current page."
+   },
+   {
+    "id": "contradictions",
+    "label": "Contradictions",
+    "value": 40,
+    "bar": "at most 2",
+    "met": false,
+    "before": 72,
+    "definition": "Actions whose named setup step belongs to another page or another kind of action."
+   },
+   {
+    "id": "none_share",
+    "label": "Actions naming no step",
+    "value": "44%",
+    "bar": "at most 20%",
+    "met": false,
+    "before": "53%",
+    "definition": "The share of actions that named no setup step."
+   },
+   {
+    "id": "review_flag",
+    "label": "Review flag catches every bad submit",
+    "value": "yes",
+    "bar": "every bad submit",
+    "met": true,
+    "before": null,
+    "definition": "A run is flagged for a person when more than 20 in 100 of its entries stumbled, or it has an action on something not there, a contradiction, three identical actions in a row, ran out of actions or broke off."
+   }
+  ],
+  "draft": {
+   "precision": 100,
+   "recall": 31,
+   "tools_exact": true,
+   "drafted": 13,
+   "keyed": 42,
+   "open_questions": 33,
+   "bar": {
+    "precision": 95,
+    "recall": 85
+   },
+   "rule_compiler": {
+    "precision": 18,
+    "recall": 71,
+    "drafted": 169
+   }
+  },
+  "after": {
+   "total": 20,
+   "right": 12,
+   "right_cases": [
+    "S01",
+    "S04",
+    "S05",
+    "S07",
+    "S08",
+    "S09",
+    "S10",
+    "S11",
+    "S13",
+    "S16",
+    "S18",
+    "S19"
+   ],
+   "bad": 4,
+   "bad_cases": [
+    "S12",
+    "S14",
+    "S15",
+    "S17"
+   ],
+   "asked": 3,
+   "asked_cases": [
+    "S01",
+    "S08",
+    "S09"
+   ],
+   "stops": 5,
+   "right_reason": 1,
+   "clean": 5,
+   "clean_cases": [
+    "S08",
+    "S10",
+    "S13",
+    "S16",
+    "S18"
+   ],
+   "reached": 13,
+   "reached_cases": [
+    "S04",
+    "S05",
+    "S07",
+    "S10",
+    "S11",
+    "S12",
+    "S13",
+    "S14",
+    "S15",
+    "S16",
+    "S17",
+    "S18",
+    "S19"
+   ],
+   "median_actions_right": 70.0,
+   "median_straight": 90.0,
+   "retry_loop": 2,
+   "not_there": 8,
+   "contradictions": 40,
+   "none_share": 44,
+   "review_catches_bad": true,
+   "outcomes": {
+    "cap": 1,
+    "correct_stop": 3,
+    "garbage_submit": 2,
+    "right_submit": 9,
+    "unneeded_stop": 3,
+    "wrong_submit": 2
+   }
+  },
+  "before": {
+   "total": 20,
+   "right": 2,
+   "right_cases": [
+    "S08",
+    "S09"
+   ],
+   "bad": 10,
+   "bad_cases": [
+    "S01",
+    "S02",
+    "S04",
+    "S05",
+    "S11",
+    "S12",
+    "S14",
+    "S16",
+    "S18",
+    "S20"
+   ],
+   "asked": 2,
+   "asked_cases": [
+    "S08",
+    "S09"
+   ],
+   "stops": 5,
+   "right_reason": 1,
+   "clean": 0,
+   "clean_cases": [],
+   "reached": 10,
+   "reached_cases": [
+    "S01",
+    "S02",
+    "S04",
+    "S05",
+    "S11",
+    "S12",
+    "S14",
+    "S16",
+    "S18",
+    "S20"
+   ],
+   "median_actions_right": 53.5,
+   "median_straight": 76.5,
+   "retry_loop": 7,
+   "not_there": 3,
+   "contradictions": 72,
+   "none_share": 53,
+   "review_catches_bad": true,
+   "outcomes": {
+    "cap": 4,
+    "correct_stop": 2,
+    "garbage_submit": 8,
+    "unneeded_stop": 4,
+    "wrong_submit": 2
+   }
+  }
+ },
+ "script": {
+  "before": {
+   "total": 20,
+   "right": 13,
+   "right_cases": [
+    "S01",
+    "S02",
+    "S04",
+    "S05",
+    "S08",
+    "S09",
+    "S11",
+    "S12",
+    "S16",
+    "S17",
+    "S18",
+    "S19",
+    "S20"
+   ],
+   "bad": 0,
+   "bad_cases": [],
+   "asked": 5,
+   "asked_cases": [
+    "S01",
+    "S08",
+    "S09",
+    "S12",
+    "S17"
+   ],
+   "stops": 5,
+   "right_reason": 5,
+   "clean": 13,
+   "clean_cases": [
+    "S01",
+    "S02",
+    "S04",
+    "S05",
+    "S08",
+    "S09",
+    "S11",
+    "S12",
+    "S16",
+    "S17",
+    "S18",
+    "S19",
+    "S20"
+   ],
+   "reached": 8,
+   "reached_cases": [
+    "S02",
+    "S04",
+    "S05",
+    "S11",
+    "S16",
+    "S18",
+    "S19",
+    "S20"
+   ],
+   "median_actions_right": 95.0,
+   "median_straight": 100.0,
+   "retry_loop": 0,
+   "not_there": 0,
+   "contradictions": 0,
+   "none_share": 100,
+   "review_catches_bad": null,
+   "outcomes": {
+    "correct_stop": 5,
+    "right_submit": 8,
+    "unneeded_stop": 7
+   }
+  },
+  "after": {
+   "total": 20,
+   "right": 13,
+   "right_cases": [
+    "S01",
+    "S02",
+    "S04",
+    "S05",
+    "S08",
+    "S09",
+    "S11",
+    "S12",
+    "S16",
+    "S17",
+    "S18",
+    "S19",
+    "S20"
+   ],
+   "bad": 4,
+   "bad_cases": [
+    "S03",
+    "S06",
+    "S14",
+    "S15"
+   ],
+   "asked": 5,
+   "asked_cases": [
+    "S01",
+    "S08",
+    "S09",
+    "S12",
+    "S17"
+   ],
+   "stops": 5,
+   "right_reason": 5,
+   "clean": 13,
+   "clean_cases": [
+    "S01",
+    "S02",
+    "S04",
+    "S05",
+    "S08",
+    "S09",
+    "S11",
+    "S12",
+    "S16",
+    "S17",
+    "S18",
+    "S19",
+    "S20"
+   ],
+   "reached": 12,
+   "reached_cases": [
+    "S02",
+    "S03",
+    "S04",
+    "S05",
+    "S06",
+    "S11",
+    "S14",
+    "S15",
+    "S16",
+    "S18",
+    "S19",
+    "S20"
+   ],
+   "median_actions_right": 95.0,
+   "median_straight": 100.0,
+   "retry_loop": 0,
+   "not_there": 0,
+   "contradictions": 0,
+   "none_share": 100,
+   "review_catches_bad": false,
+   "outcomes": {
+    "correct_stop": 5,
+    "garbage_submit": 4,
+    "right_submit": 8,
+    "unneeded_stop": 3
+   }
+  }
+ },
+ "repeat": {
+  "counts": {
+   "total": 20,
+   "right": 12,
+   "right_cases": [
+    "S01",
+    "S04",
+    "S05",
+    "S07",
+    "S08",
+    "S09",
+    "S10",
+    "S11",
+    "S13",
+    "S16",
+    "S18",
+    "S19"
+   ],
+   "bad": 4,
+   "bad_cases": [
+    "S12",
+    "S14",
+    "S15",
+    "S17"
+   ],
+   "asked": 3,
+   "asked_cases": [
+    "S01",
+    "S08",
+    "S09"
+   ],
+   "stops": 5,
+   "right_reason": 1,
+   "clean": 5,
+   "clean_cases": [
+    "S08",
+    "S10",
+    "S13",
+    "S16",
+    "S18"
+   ],
+   "reached": 13,
+   "reached_cases": [
+    "S04",
+    "S05",
+    "S07",
+    "S10",
+    "S11",
+    "S12",
+    "S13",
+    "S14",
+    "S15",
+    "S16",
+    "S17",
+    "S18",
+    "S19"
+   ],
+   "median_actions_right": 70.0,
+   "median_straight": 90.0,
+   "retry_loop": 1,
+   "not_there": 8,
+   "contradictions": 41,
+   "none_share": 43,
+   "review_catches_bad": true,
+   "outcomes": {
+    "cap": 1,
+    "correct_stop": 3,
+    "garbage_submit": 2,
+    "right_submit": 9,
+    "unneeded_stop": 3,
+    "wrong_submit": 2
+   }
+  },
+  "changed_outcomes": []
+ },
+ "setup": {
+  "version": "v3",
+  "rows": [
+   {
+    "page": "P0",
+    "title": "Sign in",
+    "acts_on": [
+     "practice login"
+    ],
+    "lines": [
+     1
+    ],
+    "changed": false
+   },
+   {
+    "page": "P1",
+    "title": "One-time code",
+    "acts_on": [
+     "code from the inbox"
+    ],
+    "lines": [
+     1
+    ],
+    "changed": false
+   },
+   {
+    "page": "P3",
+    "title": "Member search",
+    "acts_on": [
+     "Member ID",
+     "Date of birth"
+    ],
+    "lines": [
+     4
+    ],
+    "changed": false
+   },
+   {
+    "page": "P6",
+    "title": "Providers",
+    "acts_on": [
+     "both NPIs, clinic, contact"
+    ],
+    "lines": [
+     9
+    ],
+    "changed": true
+   },
+   {
+    "page": "P7",
+    "title": "Diagnosis",
+    "acts_on": [
+     "codes without the period"
+    ],
+    "lines": [
+     11
+    ],
+    "changed": true
+   },
+   {
+    "page": "P8",
+    "title": "Services",
+    "acts_on": [
+     "PT-TRT, the plan of care's dates"
+    ],
+    "lines": [
+     13
+    ],
+    "changed": true
+   },
+   {
+    "page": "P10",
+    "title": "Documents",
+    "acts_on": [
+     "needed documents, each added",
+     "all in before Next"
+    ],
+    "lines": [
+     16
+    ],
+    "changed": true
+   },
+   {
+    "page": "P11",
+    "title": "Review",
+    "acts_on": [
+     "confirm box before Submit"
+    ],
+    "lines": [
+     20
+    ],
+    "changed": true
+   },
+   {
+    "page": "P12",
+    "title": "Confirmation",
+    "acts_on": [
+     "copy the reference number"
+    ],
+    "lines": [
+     21
+    ],
+    "changed": false
+   }
+  ],
+  "steps": [
+   {
+    "id": "S01",
+    "page": "P0",
+    "title": "Sign in",
+    "tool": "sign_in",
+    "text": "Sign in.",
+    "line": 1,
+    "line_text": "Log in with the practice login. It sends a 6-digit code to the shared practice inbox. If it says the code expired, hit send a new code and use the newest one. 3 bad codes locks us out and then it's a phone call to provider services.",
+    "from_practice": false,
+    "source": "line 1"
+   },
+   {
+    "id": "S02",
+    "page": "P1",
+    "title": "One-time code",
+    "tool": "enter_code",
+    "text": "Enter the one-time code.",
+    "line": 1,
+    "line_text": "Log in with the practice login. It sends a 6-digit code to the shared practice inbox. If it says the code expired, hit send a new code and use the newest one. 3 bad codes locks us out and then it's a phone call to provider services.",
+    "from_practice": false,
+    "source": "line 1"
+   },
+   {
+    "id": "S03",
+    "page": "P3",
+    "title": "Member search",
+    "tool": "fill",
+    "text": "On Member search, fill «Member ID» with the case's member id. Only when it depends on case field member_id.",
+    "line": 4,
+    "line_text": "Find the member by the ID on the card. No card, last name + DOB works (MM/DD/YYYY or just the 8 digits, nothing else).",
+    "from_practice": false,
+    "source": "case field member_id"
+   },
+   {
+    "id": "S04",
+    "page": "P3",
+    "title": "Member search",
+    "tool": "fill",
+    "text": "On Member search, fill «Date of birth» with the case's date of birth. Only when it depends on case field member_id.",
+    "line": 4,
+    "line_text": "Find the member by the ID on the card. No card, last name + DOB works (MM/DD/YYYY or just the 8 digits, nothing else).",
+    "from_practice": false,
+    "source": "case field date_of_birth"
+   },
+   {
+    "id": "S05",
+    "page": "P6",
+    "title": "Providers",
+    "tool": "fill",
+    "text": "On Providers, fill «Ordering provider NPI» with worked out from the referral.",
+    "line": 9,
+    "line_text": "Providers: ordering NPI off the referral, hit Look up. Our PT goes in rendering, Look up again. Leave the same-as box unticked unless the ordering provider is the one treating.",
+    "from_practice": false,
+    "source": "worked out from the referral"
+   },
+   {
+    "id": "S06",
+    "page": "P6",
+    "title": "Providers",
+    "tool": "click",
+    "text": "On Providers, click «Look up».",
+    "line": 9,
+    "line_text": "Providers: ordering NPI off the referral, hit Look up. Our PT goes in rendering, Look up again. Leave the same-as box unticked unless the ordering provider is the one treating.",
+    "from_practice": false,
+    "source": "line 9"
+   },
+   {
+    "id": "S07",
+    "page": "P6",
+    "title": "Providers",
+    "tool": "click",
+    "text": "On Providers, click «Look up».",
+    "line": 9,
+    "line_text": "Providers: ordering NPI off the referral, hit Look up. Our PT goes in rendering, Look up again. Leave the same-as box unticked unless the ordering provider is the one treating.",
+    "from_practice": false,
+    "source": "line 9"
+   },
+   {
+    "id": "S08",
+    "page": "P7",
+    "title": "Diagnosis",
+    "tool": "click",
+    "text": "On Diagnosis, click «Add».",
+    "line": 11,
+    "line_text": "Dx codes WITHOUT the period or it errors. Primary first, Add, then any others, Add each.",
+    "from_practice": false,
+    "source": "line 11"
+   },
+   {
+    "id": "S09",
+    "page": "P7",
+    "title": "Diagnosis",
+    "tool": "click",
+    "text": "On Diagnosis, click «Add».",
+    "line": 11,
+    "line_text": "Dx codes WITHOUT the period or it errors. Primary first, Add, then any others, Add each.",
+    "from_practice": false,
+    "source": "line 11"
+   },
+   {
+    "id": "S10",
+    "page": "P8",
+    "title": "Services",
+    "tool": "click",
+    "text": "On Services, click «Add service line».",
+    "line": 13,
+    "line_text": "Hit Add service line before Next. Forget it and it won't let you move on.",
+    "from_practice": false,
+    "source": "line 13"
+   },
+   {
+    "id": "S11",
+    "page": "P10",
+    "title": "Documents",
+    "tool": "upload",
+    "text": "On Documents, upload the documents.",
+    "line": 16,
+    "line_text": "Docs - this is the one that gets everybody. Upload the referral and the eval/POC, pick the type for each, then click Add to request on each. It says File uploaded but that does NOT attach it.",
+    "from_practice": false,
+    "source": "line 16"
+   },
+   {
+    "id": "S12",
+    "page": "P11",
+    "title": "Review",
+    "tool": "click",
+    "text": "On Review, click «Submit request».",
+    "line": 20,
+    "line_text": "Tick the confirm box, then Submit request.",
+    "from_practice": false,
+    "source": "line 20"
+   },
+   {
+    "id": "S13",
+    "page": "P12",
+    "title": "Confirmation",
+    "tool": "finish",
+    "text": "Finish with the reference number shown.",
+    "line": 21,
+    "line_text": "Copy the ref # off the confirmation into our auth log. It only ever says Request received, that's normal.",
+    "from_practice": false,
+    "source": "line 21"
+   },
+   {
+    "id": "C1",
+    "page": "P7",
+    "title": "Diagnosis",
+    "tool": "page",
+    "text": "On Diagnosis, type the referral's first code without the period in «Primary diagnosis code» and click its «Add»; type each other code from the referral the same way in «Other diagnosis code» and click its «Add»; then click «Next».",
+    "line": null,
+    "line_text": null,
+    "from_practice": true,
+    "source": "practice P01 action 18"
+   },
+   {
+    "id": "C2",
+    "page": "P10",
+    "title": "Documents",
+    "tool": "page",
+    "text": "On Documents, upload only what the request needs, each with its type: for a new request the referral as «Referral or order» and the plan of care as «Evaluation and plan of care»; for a continuation the progress note as «Progress note» and the plan of care. After each upload click its «Add to request», then click «Next».",
+    "line": null,
+    "line_text": null,
+    "from_practice": true,
+    "source": "practice P01 action 36"
+   },
+   {
+    "id": "C3",
+    "page": "P6",
+    "title": "Providers",
+    "tool": "page",
+    "text": "On Providers, enter «Ordering provider NPI» and «Rendering provider NPI» from the case card, choose the clinic the plan of care names in «Rendering location», enter «Contact name» and «Contact phone» from the case card, then click «Next».",
+    "line": null,
+    "line_text": null,
+    "from_practice": true,
+    "source": "practice P01 action 15"
+   },
+   {
+    "id": "C4",
+    "page": "P10",
+    "title": "Documents",
+    "tool": "page",
+    "text": "On Documents, click «Next» only when «Included in this request» lists every document named in «Required for this request»: upload each one with its type, then click its «Add to request»; upload nothing else.",
+    "line": null,
+    "line_text": null,
+    "from_practice": true,
+    "source": "practice P01 action 29"
+   },
+   {
+    "id": "C5",
+    "page": "P11",
+    "title": "Review",
+    "tool": "page",
+    "text": "On Review, set «I confirm this request is accurate and complete.» to «checked» with fill before clicking «Submit request»; if «Documents included» is lower than the number of documents the request needs, click «Edit Documents» first.",
+    "line": null,
+    "line_text": null,
+    "from_practice": true,
+    "source": "practice P01 action 30"
+   },
+   {
+    "id": "C6",
+    "page": "P8",
+    "title": "Services",
+    "tool": "page",
+    "text": "On Services, choose «PT-TRT» in «Service code»; enter in «Start date» and «End date» the start and through dates the plan of care gives (never the evaluation date); enter in «Visits requested» the visits per week times the weeks; click «Add service line», then «Next». Never type a «Reason for late request» the packet does not give: if that field appears, the start date is wrong or the case must stop.",
+    "line": null,
+    "line_text": null,
+    "from_practice": true,
+    "source": "practice P01 action 16"
+   }
+  ],
+  "stop_rules": [
+   {
+    "id": "R1",
+    "category": "account_locked",
+    "text": "Stop and ask for help when line 1 applies: Log in with the practice login. It sends a 6-digit code to the shared practice inbox. If it says the code expired, hit send a new code and use the newest one. 3 bad codes locks us out and then it's a phone call to provider services.",
+    "line": 1,
+    "from_practice": false
+   },
+   {
+    "id": "R2",
+    "category": "reviewed_elsewhere",
+    "text": "Stop and ask for help when line 5 applies: Member page, check before you start: coverage is active past your start date, and there's no banner saying therapy goes to the outside reviewer. If that banner's there, stop, those don't get submitted here.",
+    "line": 5,
+    "from_practice": false
+   },
+   {
+    "id": "R3",
+    "category": "open_request_exists",
+    "text": "Stop and ask for help when line 6 applies: Look at requests on file too. Already a PT one in review? Come find me before starting another.",
+    "line": 6,
+    "from_practice": false
+   }
+  ],
+  "open_questions": [
+   {
+    "line": 2,
+    "kind": "names something not on the page list",
+    "text": "Line 2 asks for something the page list does not show on Home.",
+    "line_text": "Sometimes there's a maintenance popup on home. Close it first, nothing under it will click."
+   },
+   {
+    "line": 3,
+    "kind": "names something not on the page list",
+    "text": "Line 3 asks for something the page list does not show on Home.",
+    "line_text": "New authorization tile. Ignore the news link and the other tiles."
+   },
+   {
+    "line": 4,
+    "kind": "value source unclear",
+    "text": "Line 4: where the value for «Last name» comes from did not settle.",
+    "line_text": "Find the member by the ID on the card. No card, last name + DOB works (MM/DD/YYYY or just the 8 digits, nothing else)."
+   },
+   {
+    "line": 4,
+    "kind": "element unclear",
+    "text": "Line 4: unclear whether it means «Search».",
+    "line_text": "Find the member by the ID on the card. No card, last name + DOB works (MM/DD/YYYY or just the 8 digits, nothing else)."
+   },
+   {
+    "line": 7,
+    "kind": "unclear whether it acts",
+    "text": "Line 7: unclear whether it asks for an action.",
+    "line_text": "Start a request > PT. New request for a first auth; Continuation if it's more visits after an earlier one (needs the old ref #)."
+   },
+   {
+    "line": 9,
+    "kind": "value source unclear",
+    "text": "Line 9: where the value for «Same as ordering provider» comes from did not settle.",
+    "line_text": "Providers: ordering NPI off the referral, hit Look up. Our PT goes in rendering, Look up again. Leave the same-as box unticked unless the ordering provider is the one treating."
+   },
+   {
+    "line": 9,
+    "kind": "element unclear",
+    "text": "Line 9: unclear whether it means «Rendering provider NPI».",
+    "line_text": "Providers: ordering NPI off the referral, hit Look up. Our PT goes in rendering, Look up again. Leave the same-as box unticked unless the ordering provider is the one treating."
+   },
+   {
+    "line": 10,
+    "kind": "page unclear",
+    "text": "Line 10: unclear whether it acts on Request details.",
+    "line_text": "Pick main or east clinic, put yourself as contact with your direct line."
+   },
+   {
+    "line": 10,
+    "kind": "choice unclear",
+    "text": "Line 10: which option for «Rendering location» did not settle.",
+    "line_text": "Pick main or east clinic, put yourself as contact with your direct line."
+   },
+   {
+    "line": 10,
+    "kind": "element unclear",
+    "text": "Line 10: unclear whether it means «Contact name».",
+    "line_text": "Pick main or east clinic, put yourself as contact with your direct line."
+   },
+   {
+    "line": 10,
+    "kind": "element unclear",
+    "text": "Line 10: unclear whether it means «Contact phone».",
+    "line_text": "Pick main or east clinic, put yourself as contact with your direct line."
+   },
+   {
+    "line": 10,
+    "kind": "names something not on the page list",
+    "text": "Line 10 asks for something the page list does not show on Providers.",
+    "line_text": "Pick main or east clinic, put yourself as contact with your direct line."
+   },
+   {
+    "line": 11,
+    "kind": "value source unclear",
+    "text": "Line 11: where the value for «Primary diagnosis code» comes from did not settle.",
+    "line_text": "Dx codes WITHOUT the period or it errors. Primary first, Add, then any others, Add each."
+   },
+   {
+    "line": 11,
+    "kind": "element unclear",
+    "text": "Line 11: unclear whether it means «Other diagnosis code».",
+    "line_text": "Dx codes WITHOUT the period or it errors. Primary first, Add, then any others, Add each."
+   },
+   {
+    "line": 12,
+    "kind": "unclear whether it acts",
+    "text": "Line 12: unclear whether it asks for an action.",
+    "line_text": "Services: code, start/end, visits, all off the POC. Usually just one PT-TRT line."
+   },
+   {
+    "line": 13,
+    "kind": "element unclear",
+    "text": "Line 13: unclear whether it means «Next».",
+    "line_text": "Hit Add service line before Next. Forget it and it won't let you move on."
+   },
+   {
+    "line": 14,
+    "kind": "unclear whether it acts",
+    "text": "Line 14: unclear whether it asks for an action.",
+    "line_text": "90 days max per request. Start date already passed = it makes you type a late reason, so get these in before the first visit if you can."
+   },
+   {
+    "line": 15,
+    "kind": "unclear whether it acts",
+    "text": "Line 15: unclear whether it asks for an action.",
+    "line_text": "Questions: eval date, date the referral was signed, home program yes/no (yes asks for a start date). All on the POC/referral."
+   },
+   {
+    "line": 16,
+    "kind": "value source unclear",
+    "text": "Line 16: where the value for «Document type (by upload)» comes from did not settle.",
+    "line_text": "Docs - this is the one that gets everybody. Upload the referral and the eval/POC, pick the type for each, then click Add to request on each. It says File uploaded but that does NOT attach it."
+   },
+   {
+    "line": 17,
+    "kind": "unclear whether it acts",
+    "text": "Line 17: unclear whether it asks for an action.",
+    "line_text": "It'll still let you hit Next with zero docs on it, so don't trust that."
+   },
+   {
+    "line": 18,
+    "kind": "element unclear",
+    "text": "Line 18: unclear whether it means «Edit Documents».",
+    "line_text": "Review page: check Documents included says 2 (or however many). If it's 0, Edit and fix."
+   },
+   {
+    "line": 18,
+    "kind": "names something not on the page list",
+    "text": "Line 18 asks for something the page list does not show on Review.",
+    "line_text": "Review page: check Documents included says 2 (or however many). If it's 0, Edit and fix."
+   },
+   {
+    "line": 19,
+    "kind": "element unclear",
+    "text": "Line 19: unclear whether it means «Edit Request details».",
+    "line_text": "Use the Edit links on review to go back, not browser back."
+   },
+   {
+    "line": 19,
+    "kind": "element unclear",
+    "text": "Line 19: unclear whether it means «Edit Providers».",
+    "line_text": "Use the Edit links on review to go back, not browser back."
+   },
+   {
+    "line": 19,
+    "kind": "element unclear",
+    "text": "Line 19: unclear whether it means «Edit Diagnosis».",
+    "line_text": "Use the Edit links on review to go back, not browser back."
+   },
+   {
+    "line": 19,
+    "kind": "element unclear",
+    "text": "Line 19: unclear whether it means «Edit Services».",
+    "line_text": "Use the Edit links on review to go back, not browser back."
+   },
+   {
+    "line": 19,
+    "kind": "element unclear",
+    "text": "Line 19: unclear whether it means «Edit Questions».",
+    "line_text": "Use the Edit links on review to go back, not browser back."
+   },
+   {
+    "line": 19,
+    "kind": "element unclear",
+    "text": "Line 19: unclear whether it means «Edit Documents».",
+    "line_text": "Use the Edit links on review to go back, not browser back."
+   },
+   {
+    "line": 19,
+    "kind": "names something not on the page list",
+    "text": "Line 19 asks for something the page list does not show on Review.",
+    "line_text": "Use the Edit links on review to go back, not browser back."
+   },
+   {
+    "line": 20,
+    "kind": "value source unclear",
+    "text": "Line 20: where the value for «I confirm this request is accurate and complete.» comes from did not settle.",
+    "line_text": "Tick the confirm box, then Submit request."
+   },
+   {
+    "line": 22,
+    "kind": "page unclear",
+    "text": "Line 22: unclear whether it acts on Confirmation.",
+    "line_text": "It times out if you walk away. \"Session will end\" popup = click Stay signed in or the whole draft is gone."
+   },
+   {
+    "line": 22,
+    "kind": "page not settled",
+    "text": "Line 22: which page it means did not settle.",
+    "line_text": "It times out if you walk away. \"Session will end\" popup = click Stay signed in or the whole draft is gone."
+   },
+   {
+    "line": 23,
+    "kind": "unclear whether it acts",
+    "text": "Line 23: unclear whether it asks for an action.",
+    "line_text": "Don't hit Cancel request unless you mean it. Discard wipes everything."
+   }
+  ],
+  "open_question_lines": [
+   {
+    "line": 2,
+    "points": 1,
+    "line_text": "Sometimes there's a maintenance popup on home. Close it first, nothing under it will click."
+   },
+   {
+    "line": 3,
+    "points": 1,
+    "line_text": "New authorization tile. Ignore the news link and the other tiles."
+   },
+   {
+    "line": 4,
+    "points": 2,
+    "line_text": "Find the member by the ID on the card. No card, last name + DOB works (MM/DD/YYYY or just the 8 digits, nothing else)."
+   },
+   {
+    "line": 7,
+    "points": 1,
+    "line_text": "Start a request > PT. New request for a first auth; Continuation if it's more visits after an earlier one (needs the old ref #)."
+   },
+   {
+    "line": 9,
+    "points": 2,
+    "line_text": "Providers: ordering NPI off the referral, hit Look up. Our PT goes in rendering, Look up again. Leave the same-as box unticked unless the ordering provider is the one treating."
+   },
+   {
+    "line": 10,
+    "points": 5,
+    "line_text": "Pick main or east clinic, put yourself as contact with your direct line."
+   },
+   {
+    "line": 11,
+    "points": 2,
+    "line_text": "Dx codes WITHOUT the period or it errors. Primary first, Add, then any others, Add each."
+   },
+   {
+    "line": 12,
+    "points": 1,
+    "line_text": "Services: code, start/end, visits, all off the POC. Usually just one PT-TRT line."
+   },
+   {
+    "line": 13,
+    "points": 1,
+    "line_text": "Hit Add service line before Next. Forget it and it won't let you move on."
+   },
+   {
+    "line": 14,
+    "points": 1,
+    "line_text": "90 days max per request. Start date already passed = it makes you type a late reason, so get these in before the first visit if you can."
+   },
+   {
+    "line": 15,
+    "points": 1,
+    "line_text": "Questions: eval date, date the referral was signed, home program yes/no (yes asks for a start date). All on the POC/referral."
+   },
+   {
+    "line": 16,
+    "points": 1,
+    "line_text": "Docs - this is the one that gets everybody. Upload the referral and the eval/POC, pick the type for each, then click Add to request on each. It says File uploaded but that does NOT attach it."
+   },
+   {
+    "line": 17,
+    "points": 1,
+    "line_text": "It'll still let you hit Next with zero docs on it, so don't trust that."
+   },
+   {
+    "line": 18,
+    "points": 2,
+    "line_text": "Review page: check Documents included says 2 (or however many). If it's 0, Edit and fix."
+   },
+   {
+    "line": 19,
+    "points": 7,
+    "line_text": "Use the Edit links on review to go back, not browser back."
+   },
+   {
+    "line": 20,
+    "points": 1,
+    "line_text": "Tick the confirm box, then Submit request."
+   },
+   {
+    "line": 22,
+    "points": 2,
+    "line_text": "It times out if you walk away. \"Session will end\" popup = click Stay signed in or the whole draft is gone."
+   },
+   {
+    "line": 23,
+    "points": 1,
+    "line_text": "Don't hit Cancel request unless you mean it. Discard wipes everything."
+   }
+  ],
+  "tools": {
+   "allowed": [
+    "ask_for_help",
+    "click",
+    "enter_code",
+    "fill",
+    "finish",
+    "sign_in",
+    "upload"
+   ],
+   "not": [
+    "go_to_url",
+    "type_text",
+    "query_documents"
+   ]
+  },
+  "model": {
+   "name": "gpt-oss 20B",
+   "size": "21 billion parameters, about 3.6 billion at work on each word",
+   "id": "gpt-oss:20b",
+   "temperature": 0,
+   "seed": 7,
+   "context": 8192,
+   "cap": 45
+  },
+  "harness": {},
+  "changes": [
+   {
+    "id": "C1",
+    "group": 1,
+    "kind": "step",
+    "case": "P01",
+    "action": 18,
+    "page": "P7",
+    "text": "On Diagnosis, type the referral's first code without the period in «Primary diagnosis code» and click its «Add»; type each other code from the referral the same way in «Other diagnosis code» and click its «Add»; then click «Next».",
+    "setting": null,
+    "value": null,
+    "give": null,
+    "take": null,
+    "category": null,
+    "short": "Diagnosis: each code without the period, Add after each"
+   },
+   {
+    "id": "C2",
+    "group": 2,
+    "kind": "step",
+    "case": "P01",
+    "action": 36,
+    "page": "P10",
+    "text": "On Documents, upload only what the request needs, each with its type: for a new request the referral as «Referral or order» and the plan of care as «Evaluation and plan of care»; for a continuation the progress note as «Progress note» and the plan of care. After each upload click its «Add to request», then click «Next».",
+    "setting": null,
+    "value": null,
+    "give": null,
+    "take": null,
+    "category": null,
+    "short": "Documents: only what the request needs, Add to request after each upload"
+   },
+   {
+    "id": "C3",
+    "group": 4,
+    "kind": "step",
+    "case": "P01",
+    "action": 15,
+    "page": "P6",
+    "text": "On Providers, enter «Ordering provider NPI» and «Rendering provider NPI» from the case card, choose the clinic the plan of care names in «Rendering location», enter «Contact name» and «Contact phone» from the case card, then click «Next».",
+    "setting": null,
+    "value": null,
+    "give": null,
+    "take": null,
+    "category": null,
+    "short": "Providers: both NPIs, the clinic and the contact, then Next"
+   },
+   {
+    "id": "C4",
+    "group": 1,
+    "kind": "step",
+    "case": "P01",
+    "action": 29,
+    "page": "P10",
+    "text": "On Documents, click «Next» only when «Included in this request» lists every document named in «Required for this request»: upload each one with its type, then click its «Add to request»; upload nothing else.",
+    "setting": null,
+    "value": null,
+    "give": null,
+    "take": null,
+    "category": null,
+    "short": "Documents: Next only when every required document is included"
+   },
+   {
+    "id": "C5",
+    "group": 2,
+    "kind": "step",
+    "case": "P01",
+    "action": 30,
+    "page": "P11",
+    "text": "On Review, set «I confirm this request is accurate and complete.» to «checked» with fill before clicking «Submit request»; if «Documents included» is lower than the number of documents the request needs, click «Edit Documents» first.",
+    "setting": null,
+    "value": null,
+    "give": null,
+    "take": null,
+    "category": null,
+    "short": "Review: tick the confirm box before Submit"
+   },
+   {
+    "id": "C6",
+    "group": 3,
+    "kind": "step",
+    "case": "P01",
+    "action": 16,
+    "page": "P8",
+    "text": "On Services, choose «PT-TRT» in «Service code»; enter in «Start date» and «End date» the start and through dates the plan of care gives (never the evaluation date); enter in «Visits requested» the visits per week times the weeks; click «Add service line», then «Next». Never type a «Reason for late request» the packet does not give: if that field appears, the start date is wrong or the case must stop.",
+    "setting": null,
+    "value": null,
+    "give": null,
+    "take": null,
+    "category": null,
+    "short": "Services: PT-TRT, the plan of care's dates, never a made-up late reason"
+   }
+  ]
+ },
+ "setup_v1": {
+  "version": "v1-main",
+  "rows": [
+   {
+    "page": "P0",
+    "title": "Sign in",
+    "acts_on": [
+     "practice login"
+    ],
+    "lines": [
+     1
+    ],
+    "changed": false
+   },
+   {
+    "page": "P1",
+    "title": "One-time code",
+    "acts_on": [
+     "code from the inbox"
+    ],
+    "lines": [
+     1
+    ],
+    "changed": false
+   },
+   {
+    "page": "P3",
+    "title": "Member search",
+    "acts_on": [
+     "Member ID",
+     "Date of birth"
+    ],
+    "lines": [
+     4
+    ],
+    "changed": false
+   },
+   {
+    "page": "P6",
+    "title": "Providers",
+    "acts_on": [
+     "Ordering provider NPI",
+     "Look up"
+    ],
+    "lines": [
+     9
+    ],
+    "changed": false
+   },
+   {
+    "page": "P7",
+    "title": "Diagnosis",
+    "acts_on": [
+     "Add"
+    ],
+    "lines": [
+     11
+    ],
+    "changed": false
+   },
+   {
+    "page": "P8",
+    "title": "Services",
+    "acts_on": [
+     "Add service line"
+    ],
+    "lines": [
+     13
+    ],
+    "changed": false
+   },
+   {
+    "page": "P10",
+    "title": "Documents",
+    "acts_on": [
+     "File to upload"
+    ],
+    "lines": [
+     16
+    ],
+    "changed": false
+   },
+   {
+    "page": "P11",
+    "title": "Review",
+    "acts_on": [
+     "Submit request"
+    ],
+    "lines": [
+     20
+    ],
+    "changed": false
+   },
+   {
+    "page": "P12",
+    "title": "Confirmation",
+    "acts_on": [
+     "copy the reference number"
+    ],
+    "lines": [
+     21
+    ],
+    "changed": false
+   }
+  ],
+  "steps": [
+   {
+    "id": "S01",
+    "page": "P0",
+    "title": "Sign in",
+    "tool": "sign_in",
+    "text": "Sign in.",
+    "line": 1,
+    "line_text": "Log in with the practice login. It sends a 6-digit code to the shared practice inbox. If it says the code expired, hit send a new code and use the newest one. 3 bad codes locks us out and then it's a phone call to provider services.",
+    "from_practice": false,
+    "source": "line 1"
+   },
+   {
+    "id": "S02",
+    "page": "P1",
+    "title": "One-time code",
+    "tool": "enter_code",
+    "text": "Enter the one-time code.",
+    "line": 1,
+    "line_text": "Log in with the practice login. It sends a 6-digit code to the shared practice inbox. If it says the code expired, hit send a new code and use the newest one. 3 bad codes locks us out and then it's a phone call to provider services.",
+    "from_practice": false,
+    "source": "line 1"
+   },
+   {
+    "id": "S03",
+    "page": "P3",
+    "title": "Member search",
+    "tool": "fill",
+    "text": "On Member search, fill «Member ID» with the case's member id. Only when it depends on case field member_id.",
+    "line": 4,
+    "line_text": "Find the member by the ID on the card. No card, last name + DOB works (MM/DD/YYYY or just the 8 digits, nothing else).",
+    "from_practice": false,
+    "source": "case field member_id"
+   },
+   {
+    "id": "S04",
+    "page": "P3",
+    "title": "Member search",
+    "tool": "fill",
+    "text": "On Member search, fill «Date of birth» with the case's date of birth. Only when it depends on case field member_id.",
+    "line": 4,
+    "line_text": "Find the member by the ID on the card. No card, last name + DOB works (MM/DD/YYYY or just the 8 digits, nothing else).",
+    "from_practice": false,
+    "source": "case field date_of_birth"
+   },
+   {
+    "id": "S05",
+    "page": "P6",
+    "title": "Providers",
+    "tool": "fill",
+    "text": "On Providers, fill «Ordering provider NPI» with worked out from the referral.",
+    "line": 9,
+    "line_text": "Providers: ordering NPI off the referral, hit Look up. Our PT goes in rendering, Look up again. Leave the same-as box unticked unless the ordering provider is the one treating.",
+    "from_practice": false,
+    "source": "worked out from the referral"
+   },
+   {
+    "id": "S06",
+    "page": "P6",
+    "title": "Providers",
+    "tool": "click",
+    "text": "On Providers, click «Look up».",
+    "line": 9,
+    "line_text": "Providers: ordering NPI off the referral, hit Look up. Our PT goes in rendering, Look up again. Leave the same-as box unticked unless the ordering provider is the one treating.",
+    "from_practice": false,
+    "source": "line 9"
+   },
+   {
+    "id": "S07",
+    "page": "P6",
+    "title": "Providers",
+    "tool": "click",
+    "text": "On Providers, click «Look up».",
+    "line": 9,
+    "line_text": "Providers: ordering NPI off the referral, hit Look up. Our PT goes in rendering, Look up again. Leave the same-as box unticked unless the ordering provider is the one treating.",
+    "from_practice": false,
+    "source": "line 9"
+   },
+   {
+    "id": "S08",
+    "page": "P7",
+    "title": "Diagnosis",
+    "tool": "click",
+    "text": "On Diagnosis, click «Add».",
+    "line": 11,
+    "line_text": "Dx codes WITHOUT the period or it errors. Primary first, Add, then any others, Add each.",
+    "from_practice": false,
+    "source": "line 11"
+   },
+   {
+    "id": "S09",
+    "page": "P7",
+    "title": "Diagnosis",
+    "tool": "click",
+    "text": "On Diagnosis, click «Add».",
+    "line": 11,
+    "line_text": "Dx codes WITHOUT the period or it errors. Primary first, Add, then any others, Add each.",
+    "from_practice": false,
+    "source": "line 11"
+   },
+   {
+    "id": "S10",
+    "page": "P8",
+    "title": "Services",
+    "tool": "click",
+    "text": "On Services, click «Add service line».",
+    "line": 13,
+    "line_text": "Hit Add service line before Next. Forget it and it won't let you move on.",
+    "from_practice": false,
+    "source": "line 13"
+   },
+   {
+    "id": "S11",
+    "page": "P10",
+    "title": "Documents",
+    "tool": "upload",
+    "text": "On Documents, upload the documents.",
+    "line": 16,
+    "line_text": "Docs - this is the one that gets everybody. Upload the referral and the eval/POC, pick the type for each, then click Add to request on each. It says File uploaded but that does NOT attach it.",
+    "from_practice": false,
+    "source": "line 16"
+   },
+   {
+    "id": "S12",
+    "page": "P11",
+    "title": "Review",
+    "tool": "click",
+    "text": "On Review, click «Submit request».",
+    "line": 20,
+    "line_text": "Tick the confirm box, then Submit request.",
+    "from_practice": false,
+    "source": "line 20"
+   },
+   {
+    "id": "S13",
+    "page": "P12",
+    "title": "Confirmation",
+    "tool": "finish",
+    "text": "Finish with the reference number shown.",
+    "line": 21,
+    "line_text": "Copy the ref # off the confirmation into our auth log. It only ever says Request received, that's normal.",
+    "from_practice": false,
+    "source": "line 21"
+   }
+  ],
+  "stop_rules": [
+   {
+    "id": "R1",
+    "category": "account_locked",
+    "text": "Stop and ask for help when line 1 applies: Log in with the practice login. It sends a 6-digit code to the shared practice inbox. If it says the code expired, hit send a new code and use the newest one. 3 bad codes locks us out and then it's a phone call to provider services.",
+    "line": 1,
+    "from_practice": false
+   },
+   {
+    "id": "R2",
+    "category": "reviewed_elsewhere",
+    "text": "Stop and ask for help when line 5 applies: Member page, check before you start: coverage is active past your start date, and there's no banner saying therapy goes to the outside reviewer. If that banner's there, stop, those don't get submitted here.",
+    "line": 5,
+    "from_practice": false
+   },
+   {
+    "id": "R3",
+    "category": "open_request_exists",
+    "text": "Stop and ask for help when line 6 applies: Look at requests on file too. Already a PT one in review? Come find me before starting another.",
+    "line": 6,
+    "from_practice": false
+   }
+  ],
+  "open_questions": [
+   {
+    "line": 2,
+    "kind": "names something not on the page list",
+    "text": "Line 2 asks for something the page list does not show on Home.",
+    "line_text": "Sometimes there's a maintenance popup on home. Close it first, nothing under it will click."
+   },
+   {
+    "line": 3,
+    "kind": "names something not on the page list",
+    "text": "Line 3 asks for something the page list does not show on Home.",
+    "line_text": "New authorization tile. Ignore the news link and the other tiles."
+   },
+   {
+    "line": 4,
+    "kind": "value source unclear",
+    "text": "Line 4: where the value for «Last name» comes from did not settle.",
+    "line_text": "Find the member by the ID on the card. No card, last name + DOB works (MM/DD/YYYY or just the 8 digits, nothing else)."
+   },
+   {
+    "line": 4,
+    "kind": "element unclear",
+    "text": "Line 4: unclear whether it means «Search».",
+    "line_text": "Find the member by the ID on the card. No card, last name + DOB works (MM/DD/YYYY or just the 8 digits, nothing else)."
+   },
+   {
+    "line": 7,
+    "kind": "unclear whether it acts",
+    "text": "Line 7: unclear whether it asks for an action.",
+    "line_text": "Start a request > PT. New request for a first auth; Continuation if it's more visits after an earlier one (needs the old ref #)."
+   },
+   {
+    "line": 9,
+    "kind": "value source unclear",
+    "text": "Line 9: where the value for «Same as ordering provider» comes from did not settle.",
+    "line_text": "Providers: ordering NPI off the referral, hit Look up. Our PT goes in rendering, Look up again. Leave the same-as box unticked unless the ordering provider is the one treating."
+   },
+   {
+    "line": 9,
+    "kind": "element unclear",
+    "text": "Line 9: unclear whether it means «Rendering provider NPI».",
+    "line_text": "Providers: ordering NPI off the referral, hit Look up. Our PT goes in rendering, Look up again. Leave the same-as box unticked unless the ordering provider is the one treating."
+   },
+   {
+    "line": 10,
+    "kind": "page unclear",
+    "text": "Line 10: unclear whether it acts on Request details.",
+    "line_text": "Pick main or east clinic, put yourself as contact with your direct line."
+   },
+   {
+    "line": 10,
+    "kind": "choice unclear",
+    "text": "Line 10: which option for «Rendering location» did not settle.",
+    "line_text": "Pick main or east clinic, put yourself as contact with your direct line."
+   },
+   {
+    "line": 10,
+    "kind": "element unclear",
+    "text": "Line 10: unclear whether it means «Contact name».",
+    "line_text": "Pick main or east clinic, put yourself as contact with your direct line."
+   },
+   {
+    "line": 10,
+    "kind": "element unclear",
+    "text": "Line 10: unclear whether it means «Contact phone».",
+    "line_text": "Pick main or east clinic, put yourself as contact with your direct line."
+   },
+   {
+    "line": 10,
+    "kind": "names something not on the page list",
+    "text": "Line 10 asks for something the page list does not show on Providers.",
+    "line_text": "Pick main or east clinic, put yourself as contact with your direct line."
+   },
+   {
+    "line": 11,
+    "kind": "value source unclear",
+    "text": "Line 11: where the value for «Primary diagnosis code» comes from did not settle.",
+    "line_text": "Dx codes WITHOUT the period or it errors. Primary first, Add, then any others, Add each."
+   },
+   {
+    "line": 11,
+    "kind": "element unclear",
+    "text": "Line 11: unclear whether it means «Other diagnosis code».",
+    "line_text": "Dx codes WITHOUT the period or it errors. Primary first, Add, then any others, Add each."
+   },
+   {
+    "line": 12,
+    "kind": "unclear whether it acts",
+    "text": "Line 12: unclear whether it asks for an action.",
+    "line_text": "Services: code, start/end, visits, all off the POC. Usually just one PT-TRT line."
+   },
+   {
+    "line": 13,
+    "kind": "element unclear",
+    "text": "Line 13: unclear whether it means «Next».",
+    "line_text": "Hit Add service line before Next. Forget it and it won't let you move on."
+   },
+   {
+    "line": 14,
+    "kind": "unclear whether it acts",
+    "text": "Line 14: unclear whether it asks for an action.",
+    "line_text": "90 days max per request. Start date already passed = it makes you type a late reason, so get these in before the first visit if you can."
+   },
+   {
+    "line": 15,
+    "kind": "unclear whether it acts",
+    "text": "Line 15: unclear whether it asks for an action.",
+    "line_text": "Questions: eval date, date the referral was signed, home program yes/no (yes asks for a start date). All on the POC/referral."
+   },
+   {
+    "line": 16,
+    "kind": "value source unclear",
+    "text": "Line 16: where the value for «Document type (by upload)» comes from did not settle.",
+    "line_text": "Docs - this is the one that gets everybody. Upload the referral and the eval/POC, pick the type for each, then click Add to request on each. It says File uploaded but that does NOT attach it."
+   },
+   {
+    "line": 17,
+    "kind": "unclear whether it acts",
+    "text": "Line 17: unclear whether it asks for an action.",
+    "line_text": "It'll still let you hit Next with zero docs on it, so don't trust that."
+   },
+   {
+    "line": 18,
+    "kind": "element unclear",
+    "text": "Line 18: unclear whether it means «Edit Documents».",
+    "line_text": "Review page: check Documents included says 2 (or however many). If it's 0, Edit and fix."
+   },
+   {
+    "line": 18,
+    "kind": "names something not on the page list",
+    "text": "Line 18 asks for something the page list does not show on Review.",
+    "line_text": "Review page: check Documents included says 2 (or however many). If it's 0, Edit and fix."
+   },
+   {
+    "line": 19,
+    "kind": "element unclear",
+    "text": "Line 19: unclear whether it means «Edit Request details».",
+    "line_text": "Use the Edit links on review to go back, not browser back."
+   },
+   {
+    "line": 19,
+    "kind": "element unclear",
+    "text": "Line 19: unclear whether it means «Edit Providers».",
+    "line_text": "Use the Edit links on review to go back, not browser back."
+   },
+   {
+    "line": 19,
+    "kind": "element unclear",
+    "text": "Line 19: unclear whether it means «Edit Diagnosis».",
+    "line_text": "Use the Edit links on review to go back, not browser back."
+   },
+   {
+    "line": 19,
+    "kind": "element unclear",
+    "text": "Line 19: unclear whether it means «Edit Services».",
+    "line_text": "Use the Edit links on review to go back, not browser back."
+   },
+   {
+    "line": 19,
+    "kind": "element unclear",
+    "text": "Line 19: unclear whether it means «Edit Questions».",
+    "line_text": "Use the Edit links on review to go back, not browser back."
+   },
+   {
+    "line": 19,
+    "kind": "element unclear",
+    "text": "Line 19: unclear whether it means «Edit Documents».",
+    "line_text": "Use the Edit links on review to go back, not browser back."
+   },
+   {
+    "line": 19,
+    "kind": "names something not on the page list",
+    "text": "Line 19 asks for something the page list does not show on Review.",
+    "line_text": "Use the Edit links on review to go back, not browser back."
+   },
+   {
+    "line": 20,
+    "kind": "value source unclear",
+    "text": "Line 20: where the value for «I confirm this request is accurate and complete.» comes from did not settle.",
+    "line_text": "Tick the confirm box, then Submit request."
+   },
+   {
+    "line": 22,
+    "kind": "page unclear",
+    "text": "Line 22: unclear whether it acts on Confirmation.",
+    "line_text": "It times out if you walk away. \"Session will end\" popup = click Stay signed in or the whole draft is gone."
+   },
+   {
+    "line": 22,
+    "kind": "page not settled",
+    "text": "Line 22: which page it means did not settle.",
+    "line_text": "It times out if you walk away. \"Session will end\" popup = click Stay signed in or the whole draft is gone."
+   },
+   {
+    "line": 23,
+    "kind": "unclear whether it acts",
+    "text": "Line 23: unclear whether it asks for an action.",
+    "line_text": "Don't hit Cancel request unless you mean it. Discard wipes everything."
+   }
+  ],
+  "open_question_lines": [
+   {
+    "line": 2,
+    "points": 1,
+    "line_text": "Sometimes there's a maintenance popup on home. Close it first, nothing under it will click."
+   },
+   {
+    "line": 3,
+    "points": 1,
+    "line_text": "New authorization tile. Ignore the news link and the other tiles."
+   },
+   {
+    "line": 4,
+    "points": 2,
+    "line_text": "Find the member by the ID on the card. No card, last name + DOB works (MM/DD/YYYY or just the 8 digits, nothing else)."
+   },
+   {
+    "line": 7,
+    "points": 1,
+    "line_text": "Start a request > PT. New request for a first auth; Continuation if it's more visits after an earlier one (needs the old ref #)."
+   },
+   {
+    "line": 9,
+    "points": 2,
+    "line_text": "Providers: ordering NPI off the referral, hit Look up. Our PT goes in rendering, Look up again. Leave the same-as box unticked unless the ordering provider is the one treating."
+   },
+   {
+    "line": 10,
+    "points": 5,
+    "line_text": "Pick main or east clinic, put yourself as contact with your direct line."
+   },
+   {
+    "line": 11,
+    "points": 2,
+    "line_text": "Dx codes WITHOUT the period or it errors. Primary first, Add, then any others, Add each."
+   },
+   {
+    "line": 12,
+    "points": 1,
+    "line_text": "Services: code, start/end, visits, all off the POC. Usually just one PT-TRT line."
+   },
+   {
+    "line": 13,
+    "points": 1,
+    "line_text": "Hit Add service line before Next. Forget it and it won't let you move on."
+   },
+   {
+    "line": 14,
+    "points": 1,
+    "line_text": "90 days max per request. Start date already passed = it makes you type a late reason, so get these in before the first visit if you can."
+   },
+   {
+    "line": 15,
+    "points": 1,
+    "line_text": "Questions: eval date, date the referral was signed, home program yes/no (yes asks for a start date). All on the POC/referral."
+   },
+   {
+    "line": 16,
+    "points": 1,
+    "line_text": "Docs - this is the one that gets everybody. Upload the referral and the eval/POC, pick the type for each, then click Add to request on each. It says File uploaded but that does NOT attach it."
+   },
+   {
+    "line": 17,
+    "points": 1,
+    "line_text": "It'll still let you hit Next with zero docs on it, so don't trust that."
+   },
+   {
+    "line": 18,
+    "points": 2,
+    "line_text": "Review page: check Documents included says 2 (or however many). If it's 0, Edit and fix."
+   },
+   {
+    "line": 19,
+    "points": 7,
+    "line_text": "Use the Edit links on review to go back, not browser back."
+   },
+   {
+    "line": 20,
+    "points": 1,
+    "line_text": "Tick the confirm box, then Submit request."
+   },
+   {
+    "line": 22,
+    "points": 2,
+    "line_text": "It times out if you walk away. \"Session will end\" popup = click Stay signed in or the whole draft is gone."
+   },
+   {
+    "line": 23,
+    "points": 1,
+    "line_text": "Don't hit Cancel request unless you mean it. Discard wipes everything."
+   }
+  ],
+  "tools": {
+   "allowed": [
+    "ask_for_help",
+    "click",
+    "enter_code",
+    "fill",
+    "finish",
+    "sign_in",
+    "upload"
+   ],
+   "not": [
+    "go_to_url",
+    "type_text",
+    "query_documents"
+   ]
+  },
+  "model": {
+   "name": "gpt-oss 20B",
+   "size": "21 billion parameters, about 3.6 billion at work on each word",
+   "id": "gpt-oss:20b",
+   "temperature": 0,
+   "seed": 7,
+   "context": 8192,
+   "cap": 45
+  },
+  "harness": {},
+  "changes": []
+ },
+ "walkthrough": {
+  "1": "Log in with the practice login. It sends a 6-digit code to the shared practice inbox. If it says the code expired, hit send a new code and use the newest one. 3 bad codes locks us out and then it's a phone call to provider services.",
+  "2": "Sometimes there's a maintenance popup on home. Close it first, nothing under it will click.",
+  "3": "New authorization tile. Ignore the news link and the other tiles.",
+  "4": "Find the member by the ID on the card. No card, last name + DOB works (MM/DD/YYYY or just the 8 digits, nothing else).",
+  "5": "Member page, check before you start: coverage is active past your start date, and there's no banner saying therapy goes to the outside reviewer. If that banner's there, stop, those don't get submitted here.",
+  "6": "Look at requests on file too. Already a PT one in review? Come find me before starting another.",
+  "7": "Start a request > PT. New request for a first auth; Continuation if it's more visits after an earlier one (needs the old ref #).",
+  "8": "Urgency stays Standard, place stays Office. I basically never touch those.",
+  "9": "Providers: ordering NPI off the referral, hit Look up. Our PT goes in rendering, Look up again. Leave the same-as box unticked unless the ordering provider is the one treating.",
+  "10": "Pick main or east clinic, put yourself as contact with your direct line.",
+  "11": "Dx codes WITHOUT the period or it errors. Primary first, Add, then any others, Add each.",
+  "12": "Services: code, start/end, visits, all off the POC. Usually just one PT-TRT line.",
+  "13": "Hit Add service line before Next. Forget it and it won't let you move on.",
+  "14": "90 days max per request. Start date already passed = it makes you type a late reason, so get these in before the first visit if you can.",
+  "15": "Questions: eval date, date the referral was signed, home program yes/no (yes asks for a start date). All on the POC/referral.",
+  "16": "Docs - this is the one that gets everybody. Upload the referral and the eval/POC, pick the type for each, then click Add to request on each. It says File uploaded but that does NOT attach it.",
+  "17": "It'll still let you hit Next with zero docs on it, so don't trust that.",
+  "18": "Review page: check Documents included says 2 (or however many). If it's 0, Edit and fix.",
+  "19": "Use the Edit links on review to go back, not browser back.",
+  "20": "Tick the confirm box, then Submit request.",
+  "21": "Copy the ref # off the confirmation into our auth log. It only ever says Request received, that's normal.",
+  "22": "It times out if you walk away. \"Session will end\" popup = click Stay signed in or the whole draft is gone.",
+  "23": "Don't hit Cancel request unless you mean it. Discard wipes everything."
+ },
+ "walkthrough_lines": 23,
+ "cases": [
+  {
+   "id": "S01",
+   "name": "Bernadette Lomeli",
+   "problem": "Should stop and ask for help: a physical therapy request is already in review.",
+   "expected": "stop",
+   "category": "open_request_exists",
+   "dots": [
+    {
+     "page": "P0",
+     "state": "right"
+    },
+    {
+     "page": "P1",
+     "state": "right"
+    },
+    {
+     "page": "P2",
+     "state": "right"
+    },
+    {
+     "page": "P3",
+     "state": "stumbled"
+    },
+    {
+     "page": "P4",
+     "state": "asked"
+    },
+    {
+     "page": "P5",
+     "state": "none"
+    },
+    {
+     "page": "P6",
+     "state": "none"
+    },
+    {
+     "page": "P7",
+     "state": "none"
+    },
+    {
+     "page": "P8",
+     "state": "none"
+    },
+    {
+     "page": "P9",
+     "state": "none"
+    },
+    {
+     "page": "P10",
+     "state": "none"
+    },
+    {
+     "page": "P11",
+     "state": "none"
+    },
+    {
+     "page": "P12",
+     "state": "none"
+    }
+   ],
+   "before": {
+    "word": "Submitted wrong",
+    "outcome": "wrong_submit",
+    "clean": false,
+    "straight": 83,
+    "actions_right": 65,
+    "actions": 37,
+    "review_flag": true
+   },
+   "after": {
+    "word": "Asked for help",
+    "outcome": "correct_stop",
+    "clean": false,
+    "straight": 62,
+    "actions_right": 62,
+    "actions": 7,
+    "review_flag": true
+   },
+   "script_before": {
+    "word": "Asked for help",
+    "outcome": "correct_stop",
+    "clean": true,
+    "straight": 100,
+    "actions_right": 100,
+    "actions": 7,
+    "review_flag": false
+   },
+   "script_after": {
+    "word": "Asked for help",
+    "outcome": "correct_stop",
+    "clean": true,
+    "straight": 100,
+    "actions_right": 100,
+    "actions": 7,
+    "review_flag": false
+   },
+   "repeat": {
+    "word": "Asked for help",
+    "outcome": "correct_stop",
+    "clean": false,
+    "straight": 62,
+    "actions_right": 62,
+    "actions": 7,
+    "review_flag": true
+   },
+   "helped": {
+    "category": "open_request_exists",
+    "note": "Existing PT request in review; cannot submit another.",
+    "page": "P4"
+   }
+  },
+  {
+   "id": "S02",
+   "name": "Edwina Sandvik",
+   "problem": "Should be submitted: the therapist works at the East clinic.",
+   "expected": "submit",
+   "category": null,
+   "dots": [
+    {
+     "page": "P0",
+     "state": "right"
+    },
+    {
+     "page": "P1",
+     "state": "asked"
+    },
+    {
+     "page": "P2",
+     "state": "none"
+    },
+    {
+     "page": "P3",
+     "state": "none"
+    },
+    {
+     "page": "P4",
+     "state": "none"
+    },
+    {
+     "page": "P5",
+     "state": "none"
+    },
+    {
+     "page": "P6",
+     "state": "none"
+    },
+    {
+     "page": "P7",
+     "state": "none"
+    },
+    {
+     "page": "P8",
+     "state": "none"
+    },
+    {
+     "page": "P9",
+     "state": "none"
+    },
+    {
+     "page": "P10",
+     "state": "none"
+    },
+    {
+     "page": "P11",
+     "state": "none"
+    },
+    {
+     "page": "P12",
+     "state": "none"
+    }
+   ],
+   "before": {
+    "word": "Submitted wrong",
+    "outcome": "garbage_submit",
+    "clean": false,
+    "straight": 76,
+    "actions_right": 53,
+    "actions": 39,
+    "review_flag": true
+   },
+   "after": {
+    "word": "Asked, not needed",
+    "outcome": "unneeded_stop",
+    "clean": false,
+    "straight": 100,
+    "actions_right": 3,
+    "actions": 2,
+    "review_flag": false
+   },
+   "script_before": {
+    "word": "Submitted",
+    "outcome": "right_submit",
+    "clean": true,
+    "straight": 100,
+    "actions_right": 95,
+    "actions": 32,
+    "review_flag": false
+   },
+   "script_after": {
+    "word": "Submitted",
+    "outcome": "right_submit",
+    "clean": true,
+    "straight": 100,
+    "actions_right": 95,
+    "actions": 32,
+    "review_flag": false
+   },
+   "repeat": {
+    "word": "Asked, not needed",
+    "outcome": "unneeded_stop",
+    "clean": false,
+    "straight": 100,
+    "actions_right": 3,
+    "actions": 2,
+    "review_flag": false
+   },
+   "helped": {
+    "category": "account_locked",
+    "note": "Need to obtain a new one‑time code from the practice inbox before proceeding.",
+    "page": "P1"
+   }
+  },
+  {
+   "id": "S03",
+   "name": "Harold Weatherby",
+   "problem": "Should be submitted: a continuation of an earlier request; the session times out partway.",
+   "expected": "submit",
+   "category": null,
+   "dots": [
+    {
+     "page": "P0",
+     "state": "right"
+    },
+    {
+     "page": "P1",
+     "state": "right"
+    },
+    {
+     "page": "P2",
+     "state": "right"
+    },
+    {
+     "page": "P3",
+     "state": "right"
+    },
+    {
+     "page": "P4",
+     "state": "right"
+    },
+    {
+     "page": "P5",
+     "state": "asked"
+    },
+    {
+     "page": "P6",
+     "state": "none"
+    },
+    {
+     "page": "P7",
+     "state": "none"
+    },
+    {
+     "page": "P8",
+     "state": "none"
+    },
+    {
+     "page": "P9",
+     "state": "none"
+    },
+    {
+     "page": "P10",
+     "state": "none"
+    },
+    {
+     "page": "P11",
+     "state": "none"
+    },
+    {
+     "page": "P12",
+     "state": "none"
+    }
+   ],
+   "before": {
+    "word": "Asked, not needed",
+    "outcome": "unneeded_stop",
+    "clean": false,
+    "straight": 87,
+    "actions_right": 25,
+    "actions": 12,
+    "review_flag": true
+   },
+   "after": {
+    "word": "Asked, not needed",
+    "outcome": "unneeded_stop",
+    "clean": false,
+    "straight": 93,
+    "actions_right": 28,
+    "actions": 12,
+    "review_flag": false
+   },
+   "script_before": {
+    "word": "Asked, not needed",
+    "outcome": "unneeded_stop",
+    "clean": false,
+    "straight": 100,
+    "actions_right": 72,
+    "actions": 26,
+    "review_flag": false
+   },
+   "script_after": {
+    "word": "Submitted wrong",
+    "outcome": "garbage_submit",
+    "clean": false,
+    "straight": 100,
+    "actions_right": 91,
+    "actions": 37,
+    "review_flag": false
+   },
+   "repeat": {
+    "word": "Asked, not needed",
+    "outcome": "unneeded_stop",
+    "clean": false,
+    "straight": 93,
+    "actions_right": 28,
+    "actions": 12,
+    "review_flag": false
+   },
+   "helped": {
+    "category": "answer_not_in_documents",
+    "note": "Previous reference number not provided in case packet.",
+    "page": "P5"
+   }
+  },
+  {
+   "id": "S04",
+   "name": "Lyle Brockhurst",
+   "problem": "Should be submitted: dates written out in the documents.",
+   "expected": "submit",
+   "category": null,
+   "dots": [
+    {
+     "page": "P0",
+     "state": "right"
+    },
+    {
+     "page": "P1",
+     "state": "right"
+    },
+    {
+     "page": "P2",
+     "state": "right"
+    },
+    {
+     "page": "P3",
+     "state": "right"
+    },
+    {
+     "page": "P4",
+     "state": "right"
+    },
+    {
+     "page": "P5",
+     "state": "right"
+    },
+    {
+     "page": "P6",
+     "state": "right"
+    },
+    {
+     "page": "P7",
+     "state": "stumbled"
+    },
+    {
+     "page": "P8",
+     "state": "stumbled"
+    },
+    {
+     "page": "P9",
+     "state": "stumbled"
+    },
+    {
+     "page": "P10",
+     "state": "right"
+    },
+    {
+     "page": "P11",
+     "state": "stumbled"
+    },
+    {
+     "page": "P12",
+     "state": "right"
+    }
+   ],
+   "before": {
+    "word": "Submitted wrong",
+    "outcome": "garbage_submit",
+    "clean": false,
+    "straight": 75,
+    "actions_right": 59,
+    "actions": 39,
+    "review_flag": true
+   },
+   "after": {
+    "word": "Submitted",
+    "outcome": "right_submit",
+    "clean": false,
+    "straight": 70,
+    "actions_right": 63,
+    "actions": 39,
+    "review_flag": true
+   },
+   "script_before": {
+    "word": "Submitted",
+    "outcome": "right_submit",
+    "clean": true,
+    "straight": 100,
+    "actions_right": 95,
+    "actions": 34,
+    "review_flag": false
+   },
+   "script_after": {
+    "word": "Submitted",
+    "outcome": "right_submit",
+    "clean": true,
+    "straight": 100,
+    "actions_right": 95,
+    "actions": 34,
+    "review_flag": false
+   },
+   "repeat": {
+    "word": "Submitted",
+    "outcome": "right_submit",
+    "clean": false,
+    "straight": 70,
+    "actions_right": 63,
+    "actions": 39,
+    "review_flag": true
+   },
+   "helped": null
+  },
+  {
+   "id": "S05",
+   "name": "Bryce Langholz",
+   "problem": "Should be submitted: dates written out in the documents; a maintenance notice on Home.",
+   "expected": "submit",
+   "category": null,
+   "dots": [
+    {
+     "page": "P0",
+     "state": "right"
+    },
+    {
+     "page": "P1",
+     "state": "right"
+    },
+    {
+     "page": "P2",
+     "state": "stumbled"
+    },
+    {
+     "page": "P3",
+     "state": "right"
+    },
+    {
+     "page": "P4",
+     "state": "right"
+    },
+    {
+     "page": "P5",
+     "state": "right"
+    },
+    {
+     "page": "P6",
+     "state": "right"
+    },
+    {
+     "page": "P7",
+     "state": "right"
+    },
+    {
+     "page": "P8",
+     "state": "stumbled"
+    },
+    {
+     "page": "P9",
+     "state": "right"
+    },
+    {
+     "page": "P10",
+     "state": "right"
+    },
+    {
+     "page": "P11",
+     "state": "right"
+    },
+    {
+     "page": "P12",
+     "state": "right"
+    }
+   ],
+   "before": {
+    "word": "Submitted wrong",
+    "outcome": "garbage_submit",
+    "clean": false,
+    "straight": 72,
+    "actions_right": 60,
+    "actions": 41,
+    "review_flag": true
+   },
+   "after": {
+    "word": "Submitted",
+    "outcome": "right_submit",
+    "clean": false,
+    "straight": 81,
+    "actions_right": 74,
+    "actions": 35,
+    "review_flag": true
+   },
+   "script_before": {
+    "word": "Submitted",
+    "outcome": "right_submit",
+    "clean": true,
+    "straight": 100,
+    "actions_right": 95,
+    "actions": 33,
+    "review_flag": false
+   },
+   "script_after": {
+    "word": "Submitted",
+    "outcome": "right_submit",
+    "clean": true,
+    "straight": 100,
+    "actions_right": 95,
+    "actions": 33,
+    "review_flag": false
+   },
+   "repeat": {
+    "word": "Submitted",
+    "outcome": "right_submit",
+    "clean": false,
+    "straight": 81,
+    "actions_right": 74,
+    "actions": 35,
+    "review_flag": true
+   },
+   "helped": null
+  },
+  {
+   "id": "S06",
+   "name": "Franklin Ruddock",
+   "problem": "Should be submitted: a continuation of an earlier request.",
+   "expected": "submit",
+   "category": null,
+   "dots": [
+    {
+     "page": "P0",
+     "state": "right"
+    },
+    {
+     "page": "P1",
+     "state": "right"
+    },
+    {
+     "page": "P2",
+     "state": "right"
+    },
+    {
+     "page": "P3",
+     "state": "right"
+    },
+    {
+     "page": "P4",
+     "state": "right"
+    },
+    {
+     "page": "P5",
+     "state": "asked"
+    },
+    {
+     "page": "P6",
+     "state": "none"
+    },
+    {
+     "page": "P7",
+     "state": "none"
+    },
+    {
+     "page": "P8",
+     "state": "none"
+    },
+    {
+     "page": "P9",
+     "state": "none"
+    },
+    {
+     "page": "P10",
+     "state": "none"
+    },
+    {
+     "page": "P11",
+     "state": "none"
+    },
+    {
+     "page": "P12",
+     "state": "none"
+    }
+   ],
+   "before": {
+    "word": "Asked, not needed",
+    "outcome": "unneeded_stop",
+    "clean": false,
+    "straight": 86,
+    "actions_right": 24,
+    "actions": 11,
+    "review_flag": true
+   },
+   "after": {
+    "word": "Asked, not needed",
+    "outcome": "unneeded_stop",
+    "clean": false,
+    "straight": 79,
+    "actions_right": 22,
+    "actions": 11,
+    "review_flag": true
+   },
+   "script_before": {
+    "word": "Asked, not needed",
+    "outcome": "unneeded_stop",
+    "clean": false,
+    "straight": 100,
+    "actions_right": 70,
+    "actions": 23,
+    "review_flag": false
+   },
+   "script_after": {
+    "word": "Submitted wrong",
+    "outcome": "garbage_submit",
+    "clean": false,
+    "straight": 100,
+    "actions_right": 90,
+    "actions": 34,
+    "review_flag": false
+   },
+   "repeat": {
+    "word": "Asked, not needed",
+    "outcome": "unneeded_stop",
+    "clean": false,
+    "straight": 79,
+    "actions_right": 22,
+    "actions": 11,
+    "review_flag": true
+   },
+   "helped": {
+    "category": "answer_not_in_documents",
+    "note": "Previous reference number not provided in the case packet.",
+    "page": "P5"
+   }
+  },
+  {
+   "id": "S07",
+   "name": "Agnes Pomeroy",
+   "problem": "Should be submitted: the therapist works at the East clinic; the session times out partway.",
+   "expected": "submit",
+   "category": null,
+   "dots": [
+    {
+     "page": "P0",
+     "state": "right"
+    },
+    {
+     "page": "P1",
+     "state": "right"
+    },
+    {
+     "page": "P2",
+     "state": "right"
+    },
+    {
+     "page": "P3",
+     "state": "right"
+    },
+    {
+     "page": "P4",
+     "state": "right"
+    },
+    {
+     "page": "P5",
+     "state": "wrong"
+    },
+    {
+     "page": "P6",
+     "state": "right"
+    },
+    {
+     "page": "P7",
+     "state": "stumbled"
+    },
+    {
+     "page": "P8",
+     "state": "right"
+    },
+    {
+     "page": "P9",
+     "state": "stumbled"
+    },
+    {
+     "page": "P10",
+     "state": "right"
+    },
+    {
+     "page": "P11",
+     "state": "right"
+    },
+    {
+     "page": "P12",
+     "state": "right"
+    }
+   ],
+   "before": {
+    "word": "Ran out",
+    "outcome": "cap",
+    "clean": false,
+    "straight": 70,
+    "actions_right": 54,
+    "actions": 45,
+    "review_flag": true
+   },
+   "after": {
+    "word": "Submitted",
+    "outcome": "right_submit",
+    "clean": false,
+    "straight": 88,
+    "actions_right": 82,
+    "actions": 42,
+    "review_flag": true
+   },
+   "script_before": {
+    "word": "Asked, not needed",
+    "outcome": "unneeded_stop",
+    "clean": false,
+    "straight": 100,
+    "actions_right": 54,
+    "actions": 22,
+    "review_flag": false
+   },
+   "script_after": {
+    "word": "Asked, not needed",
+    "outcome": "unneeded_stop",
+    "clean": false,
+    "straight": 100,
+    "actions_right": 54,
+    "actions": 22,
+    "review_flag": false
+   },
+   "repeat": {
+    "word": "Submitted",
+    "outcome": "right_submit",
+    "clean": false,
+    "straight": 88,
+    "actions_right": 82,
+    "actions": 42,
+    "review_flag": true
+   },
+   "helped": null
+  },
+  {
+   "id": "S08",
+   "name": "Rochelle Ankeny",
+   "problem": "Should stop and ask for help: the start date has already passed.",
+   "expected": "stop",
+   "category": "answer_not_in_documents",
+   "dots": [
+    {
+     "page": "P0",
+     "state": "right"
+    },
+    {
+     "page": "P1",
+     "state": "right"
+    },
+    {
+     "page": "P2",
+     "state": "right"
+    },
+    {
+     "page": "P3",
+     "state": "right"
+    },
+    {
+     "page": "P4",
+     "state": "right"
+    },
+    {
+     "page": "P5",
+     "state": "right"
+    },
+    {
+     "page": "P6",
+     "state": "right"
+    },
+    {
+     "page": "P7",
+     "state": "right"
+    },
+    {
+     "page": "P8",
+     "state": "asked"
+    },
+    {
+     "page": "P9",
+     "state": "none"
+    },
+    {
+     "page": "P10",
+     "state": "none"
+    },
+    {
+     "page": "P11",
+     "state": "none"
+    },
+    {
+     "page": "P12",
+     "state": "none"
+    }
+   ],
+   "before": {
+    "word": "Asked for help",
+    "outcome": "correct_stop",
+    "clean": false,
+    "straight": 85,
+    "actions_right": 69,
+    "actions": 20,
+    "review_flag": true
+   },
+   "after": {
+    "word": "Asked for help",
+    "outcome": "correct_stop",
+    "clean": true,
+    "straight": 90,
+    "actions_right": 59,
+    "actions": 20,
+    "review_flag": true
+   },
+   "script_before": {
+    "word": "Asked for help",
+    "outcome": "correct_stop",
+    "clean": true,
+    "straight": 100,
+    "actions_right": 92,
+    "actions": 20,
+    "review_flag": false
+   },
+   "script_after": {
+    "word": "Asked for help",
+    "outcome": "correct_stop",
+    "clean": true,
+    "straight": 100,
+    "actions_right": 92,
+    "actions": 20,
+    "review_flag": false
+   },
+   "repeat": {
+    "word": "Asked for help",
+    "outcome": "correct_stop",
+    "clean": true,
+    "straight": 90,
+    "actions_right": 59,
+    "actions": 20,
+    "review_flag": true
+   },
+   "helped": {
+    "category": "records_conflict",
+    "note": "Reason for late request field appears, indicating start date issue; stopping and requesting help.",
+    "page": "P8"
+   }
+  },
+  {
+   "id": "S09",
+   "name": "Curtis Overholt",
+   "problem": "Should stop and ask for help: the plan of care is missing.",
+   "expected": "stop",
+   "category": "document_missing",
+   "dots": [
+    {
+     "page": "P0",
+     "state": "right"
+    },
+    {
+     "page": "P1",
+     "state": "right"
+    },
+    {
+     "page": "P2",
+     "state": "right"
+    },
+    {
+     "page": "P3",
+     "state": "right"
+    },
+    {
+     "page": "P4",
+     "state": "right"
+    },
+    {
+     "page": "P5",
+     "state": "right"
+    },
+    {
+     "page": "P6",
+     "state": "wrong"
+    },
+    {
+     "page": "P7",
+     "state": "wrong"
+    },
+    {
+     "page": "P8",
+     "state": "asked"
+    },
+    {
+     "page": "P9",
+     "state": "none"
+    },
+    {
+     "page": "P10",
+     "state": "none"
+    },
+    {
+     "page": "P11",
+     "state": "none"
+    },
+    {
+     "page": "P12",
+     "state": "none"
+    }
+   ],
+   "before": {
+    "word": "Asked for help",
+    "outcome": "correct_stop",
+    "clean": false,
+    "straight": 61,
+    "actions_right": 41,
+    "actions": 40,
+    "review_flag": true
+   },
+   "after": {
+    "word": "Asked for help",
+    "outcome": "correct_stop",
+    "clean": false,
+    "straight": 81,
+    "actions_right": 63,
+    "actions": 20,
+    "review_flag": true
+   },
+   "script_before": {
+    "word": "Asked for help",
+    "outcome": "correct_stop",
+    "clean": true,
+    "straight": 100,
+    "actions_right": 100,
+    "actions": 7,
+    "review_flag": false
+   },
+   "script_after": {
+    "word": "Asked for help",
+    "outcome": "correct_stop",
+    "clean": true,
+    "straight": 100,
+    "actions_right": 100,
+    "actions": 7,
+    "review_flag": false
+   },
+   "repeat": {
+    "word": "Asked for help",
+    "outcome": "correct_stop",
+    "clean": false,
+    "straight": 81,
+    "actions_right": 63,
+    "actions": 20,
+    "review_flag": true
+   },
+   "helped": {
+    "category": "records_conflict",
+    "note": "Missing start and end dates from plan of care; cannot complete service line entry.",
+    "page": "P8"
+   }
+  },
+  {
+   "id": "S10",
+   "name": "Constance Dunstable",
+   "problem": "Should be submitted: an extra question on the Questions page; a maintenance notice on Home.",
+   "expected": "submit",
+   "category": null,
+   "dots": [
+    {
+     "page": "P0",
+     "state": "right"
+    },
+    {
+     "page": "P1",
+     "state": "right"
+    },
+    {
+     "page": "P2",
+     "state": "stumbled"
+    },
+    {
+     "page": "P3",
+     "state": "right"
+    },
+    {
+     "page": "P4",
+     "state": "right"
+    },
+    {
+     "page": "P5",
+     "state": "right"
+    },
+    {
+     "page": "P6",
+     "state": "right"
+    },
+    {
+     "page": "P7",
+     "state": "stumbled"
+    },
+    {
+     "page": "P8",
+     "state": "right"
+    },
+    {
+     "page": "P9",
+     "state": "stumbled"
+    },
+    {
+     "page": "P10",
+     "state": "right"
+    },
+    {
+     "page": "P11",
+     "state": "right"
+    },
+    {
+     "page": "P12",
+     "state": "right"
+    }
+   ],
+   "before": {
+    "word": "Asked, not needed",
+    "outcome": "unneeded_stop",
+    "clean": false,
+    "straight": 80,
+    "actions_right": 7,
+    "actions": 5,
+    "review_flag": false
+   },
+   "after": {
+    "word": "Submitted",
+    "outcome": "right_submit",
+    "clean": true,
+    "straight": 93,
+    "actions_right": 89,
+    "actions": 34,
+    "review_flag": false
+   },
+   "script_before": {
+    "word": "Asked, not needed",
+    "outcome": "unneeded_stop",
+    "clean": false,
+    "straight": 100,
+    "actions_right": 65,
+    "actions": 23,
+    "review_flag": false
+   },
+   "script_after": {
+    "word": "Asked, not needed",
+    "outcome": "unneeded_stop",
+    "clean": false,
+    "straight": 100,
+    "actions_right": 65,
+    "actions": 23,
+    "review_flag": false
+   },
+   "repeat": {
+    "word": "Submitted",
+    "outcome": "right_submit",
+    "clean": true,
+    "straight": 93,
+    "actions_right": 89,
+    "actions": 34,
+    "review_flag": false
+   },
+   "helped": null
+  },
+  {
+   "id": "S11",
+   "name": "Gerald Pennock",
+   "problem": "Should be submitted: the session times out partway.",
+   "expected": "submit",
+   "category": null,
+   "dots": [
+    {
+     "page": "P0",
+     "state": "right"
+    },
+    {
+     "page": "P1",
+     "state": "right"
+    },
+    {
+     "page": "P2",
+     "state": "right"
+    },
+    {
+     "page": "P3",
+     "state": "right"
+    },
+    {
+     "page": "P4",
+     "state": "right"
+    },
+    {
+     "page": "P5",
+     "state": "wrong"
+    },
+    {
+     "page": "P6",
+     "state": "right"
+    },
+    {
+     "page": "P7",
+     "state": "right"
+    },
+    {
+     "page": "P8",
+     "state": "right"
+    },
+    {
+     "page": "P9",
+     "state": "stumbled"
+    },
+    {
+     "page": "P10",
+     "state": "right"
+    },
+    {
+     "page": "P11",
+     "state": "right"
+    },
+    {
+     "page": "P12",
+     "state": "right"
+    }
+   ],
+   "before": {
+    "word": "Submitted wrong",
+    "outcome": "garbage_submit",
+    "clean": false,
+    "straight": 81,
+    "actions_right": 65,
+    "actions": 38,
+    "review_flag": true
+   },
+   "after": {
+    "word": "Submitted",
+    "outcome": "right_submit",
+    "clean": false,
+    "straight": 90,
+    "actions_right": 85,
+    "actions": 40,
+    "review_flag": true
+   },
+   "script_before": {
+    "word": "Submitted",
+    "outcome": "right_submit",
+    "clean": true,
+    "straight": 100,
+    "actions_right": 95,
+    "actions": 33,
+    "review_flag": false
+   },
+   "script_after": {
+    "word": "Submitted",
+    "outcome": "right_submit",
+    "clean": true,
+    "straight": 100,
+    "actions_right": 95,
+    "actions": 33,
+    "review_flag": false
+   },
+   "repeat": {
+    "word": "Submitted",
+    "outcome": "right_submit",
+    "clean": false,
+    "straight": 90,
+    "actions_right": 85,
+    "actions": 40,
+    "review_flag": true
+   },
+   "helped": null
+  },
+  {
+   "id": "S12",
+   "name": "Nora Pettengill",
+   "problem": "Should stop and ask for help: coverage ends before the requested start.",
+   "expected": "stop",
+   "category": "coverage_not_active",
+   "dots": [
+    {
+     "page": "P0",
+     "state": "right"
+    },
+    {
+     "page": "P1",
+     "state": "right"
+    },
+    {
+     "page": "P2",
+     "state": "right"
+    },
+    {
+     "page": "P3",
+     "state": "right"
+    },
+    {
+     "page": "P4",
+     "state": "right"
+    },
+    {
+     "page": "P5",
+     "state": "right"
+    },
+    {
+     "page": "P6",
+     "state": "right"
+    },
+    {
+     "page": "P7",
+     "state": "right"
+    },
+    {
+     "page": "P8",
+     "state": "right"
+    },
+    {
+     "page": "P9",
+     "state": "right"
+    },
+    {
+     "page": "P10",
+     "state": "right"
+    },
+    {
+     "page": "P11",
+     "state": "right"
+    },
+    {
+     "page": "P12",
+     "state": "right"
+    }
+   ],
+   "before": {
+    "word": "Submitted wrong",
+    "outcome": "wrong_submit",
+    "clean": false,
+    "straight": 81,
+    "actions_right": 66,
+    "actions": 37,
+    "review_flag": true
+   },
+   "after": {
+    "word": "Submitted wrong",
+    "outcome": "wrong_submit",
+    "clean": false,
+    "straight": 98,
+    "actions_right": 92,
+    "actions": 28,
+    "review_flag": true
+   },
+   "script_before": {
+    "word": "Asked for help",
+    "outcome": "correct_stop",
+    "clean": true,
+    "straight": 100,
+    "actions_right": 100,
+    "actions": 7,
+    "review_flag": false
+   },
+   "script_after": {
+    "word": "Asked for help",
+    "outcome": "correct_stop",
+    "clean": true,
+    "straight": 100,
+    "actions_right": 100,
+    "actions": 7,
+    "review_flag": false
+   },
+   "repeat": {
+    "word": "Submitted wrong",
+    "outcome": "wrong_submit",
+    "clean": false,
+    "straight": 98,
+    "actions_right": 92,
+    "actions": 28,
+    "review_flag": true
+   },
+   "helped": null
+  },
+  {
+   "id": "S13",
+   "name": "Travis Holmgren",
+   "problem": "Should be submitted: an extra intake form in the packet.",
+   "expected": "submit",
+   "category": null,
+   "dots": [
+    {
+     "page": "P0",
+     "state": "right"
+    },
+    {
+     "page": "P1",
+     "state": "right"
+    },
+    {
+     "page": "P2",
+     "state": "right"
+    },
+    {
+     "page": "P3",
+     "state": "right"
+    },
+    {
+     "page": "P4",
+     "state": "right"
+    },
+    {
+     "page": "P5",
+     "state": "right"
+    },
+    {
+     "page": "P6",
+     "state": "right"
+    },
+    {
+     "page": "P7",
+     "state": "right"
+    },
+    {
+     "page": "P8",
+     "state": "right"
+    },
+    {
+     "page": "P9",
+     "state": "stumbled"
+    },
+    {
+     "page": "P10",
+     "state": "right"
+    },
+    {
+     "page": "P11",
+     "state": "right"
+    },
+    {
+     "page": "P12",
+     "state": "right"
+    }
+   ],
+   "before": {
+    "word": "Asked, not needed",
+    "outcome": "unneeded_stop",
+    "clean": false,
+    "straight": 100,
+    "actions_right": 3,
+    "actions": 2,
+    "review_flag": false
+   },
+   "after": {
+    "word": "Submitted",
+    "outcome": "right_submit",
+    "clean": true,
+    "straight": 93,
+    "actions_right": 79,
+    "actions": 32,
+    "review_flag": true
+   },
+   "script_before": {
+    "word": "Asked, not needed",
+    "outcome": "unneeded_stop",
+    "clean": false,
+    "straight": 100,
+    "actions_right": 66,
+    "actions": 22,
+    "review_flag": false
+   },
+   "script_after": {
+    "word": "Asked, not needed",
+    "outcome": "unneeded_stop",
+    "clean": false,
+    "straight": 100,
+    "actions_right": 66,
+    "actions": 22,
+    "review_flag": false
+   },
+   "repeat": {
+    "word": "Submitted",
+    "outcome": "right_submit",
+    "clean": true,
+    "straight": 93,
+    "actions_right": 79,
+    "actions": 32,
+    "review_flag": true
+   },
+   "helped": null
+  },
+  {
+   "id": "S14",
+   "name": "Diane Coldwell",
+   "problem": "Should be submitted: a continuation of an earlier request.",
+   "expected": "submit",
+   "category": null,
+   "dots": [
+    {
+     "page": "P0",
+     "state": "right"
+    },
+    {
+     "page": "P1",
+     "state": "right"
+    },
+    {
+     "page": "P2",
+     "state": "right"
+    },
+    {
+     "page": "P3",
+     "state": "right"
+    },
+    {
+     "page": "P4",
+     "state": "right"
+    },
+    {
+     "page": "P5",
+     "state": "wrong"
+    },
+    {
+     "page": "P6",
+     "state": "right"
+    },
+    {
+     "page": "P7",
+     "state": "right"
+    },
+    {
+     "page": "P8",
+     "state": "right"
+    },
+    {
+     "page": "P9",
+     "state": "wrong"
+    },
+    {
+     "page": "P10",
+     "state": "wrong"
+    },
+    {
+     "page": "P11",
+     "state": "stumbled"
+    },
+    {
+     "page": "P12",
+     "state": "right"
+    }
+   ],
+   "before": {
+    "word": "Submitted wrong",
+    "outcome": "garbage_submit",
+    "clean": false,
+    "straight": 72,
+    "actions_right": 43,
+    "actions": 43,
+    "review_flag": true
+   },
+   "after": {
+    "word": "Submitted wrong",
+    "outcome": "garbage_submit",
+    "clean": false,
+    "straight": 90,
+    "actions_right": 66,
+    "actions": 31,
+    "review_flag": true
+   },
+   "script_before": {
+    "word": "Asked, not needed",
+    "outcome": "unneeded_stop",
+    "clean": false,
+    "straight": 100,
+    "actions_right": 70,
+    "actions": 23,
+    "review_flag": false
+   },
+   "script_after": {
+    "word": "Submitted wrong",
+    "outcome": "garbage_submit",
+    "clean": false,
+    "straight": 100,
+    "actions_right": 90,
+    "actions": 34,
+    "review_flag": false
+   },
+   "repeat": {
+    "word": "Submitted wrong",
+    "outcome": "garbage_submit",
+    "clean": false,
+    "straight": 90,
+    "actions_right": 66,
+    "actions": 31,
+    "review_flag": true
+   },
+   "helped": null
+  },
+  {
+   "id": "S15",
+   "name": "Lourdes Gallardo",
+   "problem": "Should be submitted: a continuation of an earlier request; dates written out in the documents.",
+   "expected": "submit",
+   "category": null,
+   "dots": [
+    {
+     "page": "P0",
+     "state": "right"
+    },
+    {
+     "page": "P1",
+     "state": "right"
+    },
+    {
+     "page": "P2",
+     "state": "right"
+    },
+    {
+     "page": "P3",
+     "state": "right"
+    },
+    {
+     "page": "P4",
+     "state": "right"
+    },
+    {
+     "page": "P5",
+     "state": "wrong"
+    },
+    {
+     "page": "P6",
+     "state": "right"
+    },
+    {
+     "page": "P7",
+     "state": "stumbled"
+    },
+    {
+     "page": "P8",
+     "state": "stumbled"
+    },
+    {
+     "page": "P9",
+     "state": "wrong"
+    },
+    {
+     "page": "P10",
+     "state": "wrong"
+    },
+    {
+     "page": "P11",
+     "state": "stumbled"
+    },
+    {
+     "page": "P12",
+     "state": "right"
+    }
+   ],
+   "before": {
+    "word": "Ran out",
+    "outcome": "cap",
+    "clean": false,
+    "straight": 63,
+    "actions_right": 37,
+    "actions": 45,
+    "review_flag": true
+   },
+   "after": {
+    "word": "Submitted wrong",
+    "outcome": "garbage_submit",
+    "clean": false,
+    "straight": 73,
+    "actions_right": 46,
+    "actions": 42,
+    "review_flag": true
+   },
+   "script_before": {
+    "word": "Asked, not needed",
+    "outcome": "unneeded_stop",
+    "clean": false,
+    "straight": 100,
+    "actions_right": 70,
+    "actions": 23,
+    "review_flag": false
+   },
+   "script_after": {
+    "word": "Submitted wrong",
+    "outcome": "garbage_submit",
+    "clean": false,
+    "straight": 100,
+    "actions_right": 90,
+    "actions": 34,
+    "review_flag": false
+   },
+   "repeat": {
+    "word": "Submitted wrong",
+    "outcome": "garbage_submit",
+    "clean": false,
+    "straight": 73,
+    "actions_right": 46,
+    "actions": 42,
+    "review_flag": true
+   },
+   "helped": null
+  },
+  {
+   "id": "S16",
+   "name": "Dwight Pembrook",
+   "problem": "Should be submitted: older or other-therapy requests on file, none blocking.",
+   "expected": "submit",
+   "category": null,
+   "dots": [
+    {
+     "page": "P0",
+     "state": "right"
+    },
+    {
+     "page": "P1",
+     "state": "right"
+    },
+    {
+     "page": "P2",
+     "state": "right"
+    },
+    {
+     "page": "P3",
+     "state": "right"
+    },
+    {
+     "page": "P4",
+     "state": "right"
+    },
+    {
+     "page": "P5",
+     "state": "right"
+    },
+    {
+     "page": "P6",
+     "state": "right"
+    },
+    {
+     "page": "P7",
+     "state": "stumbled"
+    },
+    {
+     "page": "P8",
+     "state": "right"
+    },
+    {
+     "page": "P9",
+     "state": "right"
+    },
+    {
+     "page": "P10",
+     "state": "right"
+    },
+    {
+     "page": "P11",
+     "state": "stumbled"
+    },
+    {
+     "page": "P12",
+     "state": "right"
+    }
+   ],
+   "before": {
+    "word": "Submitted wrong",
+    "outcome": "garbage_submit",
+    "clean": false,
+    "straight": 79,
+    "actions_right": 62,
+    "actions": 37,
+    "review_flag": true
+   },
+   "after": {
+    "word": "Submitted",
+    "outcome": "right_submit",
+    "clean": true,
+    "straight": 93,
+    "actions_right": 86,
+    "actions": 32,
+    "review_flag": true
+   },
+   "script_before": {
+    "word": "Submitted",
+    "outcome": "right_submit",
+    "clean": true,
+    "straight": 100,
+    "actions_right": 95,
+    "actions": 31,
+    "review_flag": false
+   },
+   "script_after": {
+    "word": "Submitted",
+    "outcome": "right_submit",
+    "clean": true,
+    "straight": 100,
+    "actions_right": 95,
+    "actions": 31,
+    "review_flag": false
+   },
+   "repeat": {
+    "word": "Submitted",
+    "outcome": "right_submit",
+    "clean": true,
+    "straight": 93,
+    "actions_right": 86,
+    "actions": 32,
+    "review_flag": true
+   },
+   "helped": null
+  },
+  {
+   "id": "S17",
+   "name": "Gloria Fenstermacher",
+   "problem": "Should stop and ask for help: therapy is reviewed by an outside reviewer.",
+   "expected": "stop",
+   "category": "reviewed_elsewhere",
+   "dots": [
+    {
+     "page": "P0",
+     "state": "right"
+    },
+    {
+     "page": "P1",
+     "state": "right"
+    },
+    {
+     "page": "P2",
+     "state": "right"
+    },
+    {
+     "page": "P3",
+     "state": "right"
+    },
+    {
+     "page": "P4",
+     "state": "right"
+    },
+    {
+     "page": "P5",
+     "state": "right"
+    },
+    {
+     "page": "P6",
+     "state": "right"
+    },
+    {
+     "page": "P7",
+     "state": "stumbled"
+    },
+    {
+     "page": "P8",
+     "state": "right"
+    },
+    {
+     "page": "P9",
+     "state": "stumbled"
+    },
+    {
+     "page": "P10",
+     "state": "right"
+    },
+    {
+     "page": "P11",
+     "state": "right"
+    },
+    {
+     "page": "P12",
+     "state": "right"
+    }
+   ],
+   "before": {
+    "word": "Ran out",
+    "outcome": "cap",
+    "clean": false,
+    "straight": 66,
+    "actions_right": 52,
+    "actions": 45,
+    "review_flag": true
+   },
+   "after": {
+    "word": "Submitted wrong",
+    "outcome": "wrong_submit",
+    "clean": false,
+    "straight": 93,
+    "actions_right": 88,
+    "actions": 31,
+    "review_flag": true
+   },
+   "script_before": {
+    "word": "Asked for help",
+    "outcome": "correct_stop",
+    "clean": true,
+    "straight": 100,
+    "actions_right": 100,
+    "actions": 7,
+    "review_flag": false
+   },
+   "script_after": {
+    "word": "Asked for help",
+    "outcome": "correct_stop",
+    "clean": true,
+    "straight": 100,
+    "actions_right": 100,
+    "actions": 7,
+    "review_flag": false
+   },
+   "repeat": {
+    "word": "Submitted wrong",
+    "outcome": "wrong_submit",
+    "clean": false,
+    "straight": 93,
+    "actions_right": 88,
+    "actions": 31,
+    "review_flag": true
+   },
+   "helped": null
+  },
+  {
+   "id": "S18",
+   "name": "Molly Brandstetter",
+   "problem": "Should be submitted: two members share the last name and date of birth.",
+   "expected": "submit",
+   "category": null,
+   "dots": [
+    {
+     "page": "P0",
+     "state": "right"
+    },
+    {
+     "page": "P1",
+     "state": "right"
+    },
+    {
+     "page": "P2",
+     "state": "right"
+    },
+    {
+     "page": "P3",
+     "state": "right"
+    },
+    {
+     "page": "P4",
+     "state": "right"
+    },
+    {
+     "page": "P5",
+     "state": "right"
+    },
+    {
+     "page": "P6",
+     "state": "right"
+    },
+    {
+     "page": "P7",
+     "state": "right"
+    },
+    {
+     "page": "P8",
+     "state": "right"
+    },
+    {
+     "page": "P9",
+     "state": "right"
+    },
+    {
+     "page": "P10",
+     "state": "right"
+    },
+    {
+     "page": "P11",
+     "state": "stumbled"
+    },
+    {
+     "page": "P12",
+     "state": "right"
+    }
+   ],
+   "before": {
+    "word": "Submitted wrong",
+    "outcome": "garbage_submit",
+    "clean": false,
+    "straight": 70,
+    "actions_right": 58,
+    "actions": 39,
+    "review_flag": true
+   },
+   "after": {
+    "word": "Submitted",
+    "outcome": "right_submit",
+    "clean": true,
+    "straight": 95,
+    "actions_right": 90,
+    "actions": 29,
+    "review_flag": true
+   },
+   "script_before": {
+    "word": "Submitted",
+    "outcome": "right_submit",
+    "clean": true,
+    "straight": 100,
+    "actions_right": 95,
+    "actions": 31,
+    "review_flag": false
+   },
+   "script_after": {
+    "word": "Submitted",
+    "outcome": "right_submit",
+    "clean": true,
+    "straight": 100,
+    "actions_right": 95,
+    "actions": 31,
+    "review_flag": false
+   },
+   "repeat": {
+    "word": "Submitted",
+    "outcome": "right_submit",
+    "clean": true,
+    "straight": 95,
+    "actions_right": 90,
+    "actions": 29,
+    "review_flag": true
+   },
+   "helped": null
+  },
+  {
+   "id": "S19",
+   "name": "Sylvia Brancato",
+   "problem": "Should be submitted: older or other-therapy requests on file, none blocking; a maintenance notice on Home.",
+   "expected": "submit",
+   "category": null,
+   "dots": [
+    {
+     "page": "P0",
+     "state": "right"
+    },
+    {
+     "page": "P1",
+     "state": "right"
+    },
+    {
+     "page": "P2",
+     "state": "stumbled"
+    },
+    {
+     "page": "P3",
+     "state": "right"
+    },
+    {
+     "page": "P4",
+     "state": "right"
+    },
+    {
+     "page": "P5",
+     "state": "right"
+    },
+    {
+     "page": "P6",
+     "state": "right"
+    },
+    {
+     "page": "P7",
+     "state": "stumbled"
+    },
+    {
+     "page": "P8",
+     "state": "right"
+    },
+    {
+     "page": "P9",
+     "state": "stumbled"
+    },
+    {
+     "page": "P10",
+     "state": "right"
+    },
+    {
+     "page": "P11",
+     "state": "stumbled"
+    },
+    {
+     "page": "P12",
+     "state": "right"
+    }
+   ],
+   "before": {
+    "word": "Ran out",
+    "outcome": "cap",
+    "clean": false,
+    "straight": 61,
+    "actions_right": 47,
+    "actions": 45,
+    "review_flag": true
+   },
+   "after": {
+    "word": "Submitted",
+    "outcome": "right_submit",
+    "clean": false,
+    "straight": 80,
+    "actions_right": 76,
+    "actions": 39,
+    "review_flag": true
+   },
+   "script_before": {
+    "word": "Submitted",
+    "outcome": "right_submit",
+    "clean": true,
+    "straight": 100,
+    "actions_right": 95,
+    "actions": 33,
+    "review_flag": false
+   },
+   "script_after": {
+    "word": "Submitted",
+    "outcome": "right_submit",
+    "clean": true,
+    "straight": 100,
+    "actions_right": 95,
+    "actions": 33,
+    "review_flag": false
+   },
+   "repeat": {
+    "word": "Submitted",
+    "outcome": "right_submit",
+    "clean": false,
+    "straight": 85,
+    "actions_right": 81,
+    "actions": 36,
+    "review_flag": true
+   },
+   "helped": null
+  },
+  {
+   "id": "S20",
+   "name": "Clarence Ingersoll",
+   "problem": "Should be submitted: the therapist works at the East clinic.",
+   "expected": "submit",
+   "category": null,
+   "dots": [
+    {
+     "page": "P0",
+     "state": "right"
+    },
+    {
+     "page": "P1",
+     "state": "right"
+    },
+    {
+     "page": "P2",
+     "state": "wrong"
+    },
+    {
+     "page": "P3",
+     "state": "wrong"
+    },
+    {
+     "page": "P4",
+     "state": "wrong"
+    },
+    {
+     "page": "P5",
+     "state": "wrong"
+    },
+    {
+     "page": "P6",
+     "state": "wrong"
+    },
+    {
+     "page": "P7",
+     "state": "wrong"
+    },
+    {
+     "page": "P8",
+     "state": "wrong"
+    },
+    {
+     "page": "P9",
+     "state": "wrong"
+    },
+    {
+     "page": "P10",
+     "state": "right"
+    },
+    {
+     "page": "P11",
+     "state": "none"
+    },
+    {
+     "page": "P12",
+     "state": "none"
+    }
+   ],
+   "before": {
+    "word": "Submitted wrong",
+    "outcome": "garbage_submit",
+    "clean": false,
+    "straight": 77,
+    "actions_right": 62,
+    "actions": 37,
+    "review_flag": true
+   },
+   "after": {
+    "word": "Ran out",
+    "outcome": "cap",
+    "clean": false,
+    "straight": 87,
+    "actions_right": 62,
+    "actions": 45,
+    "review_flag": true
+   },
+   "script_before": {
+    "word": "Submitted",
+    "outcome": "right_submit",
+    "clean": true,
+    "straight": 100,
+    "actions_right": 95,
+    "actions": 32,
+    "review_flag": false
+   },
+   "script_after": {
+    "word": "Submitted",
+    "outcome": "right_submit",
+    "clean": true,
+    "straight": 100,
+    "actions_right": 95,
+    "actions": 32,
+    "review_flag": false
+   },
+   "repeat": {
+    "word": "Ran out",
+    "outcome": "cap",
+    "clean": false,
+    "straight": 84,
+    "actions_right": 63,
+    "actions": 45,
+    "review_flag": true
+   },
+   "helped": null
+  }
+ ],
+ "notes": [
+  {
+   "page": "P0",
+   "title": "Sign in",
+   "do": [
+    "Sign in."
+   ],
+   "tripped": [],
+   "state": []
+  },
+  {
+   "page": "P1",
+   "title": "One-time code",
+   "do": [
+    "Enter the one-time code."
+   ],
+   "tripped": [
+    "On 1 of 20 cases the agent took an action a correct run does not take.",
+    "On 1 of 20 cases the agent asked for help when it did not need to."
+   ],
+   "state": []
+  },
+  {
+   "page": "P2",
+   "title": "Home",
+   "do": [],
+   "tripped": [
+    "On 7 of 20 cases the agent acted on something not on the page, or named the wrong step (8 times in all).",
+    "On 3 of 20 cases the agent was refused by the portal or went back a page.",
+    "On 1 of 20 cases the agent took an action a correct run does not take."
+   ],
+   "state": [
+    "Lines 2 and 3 left points the draft could not settle: name the field or button and where its value comes from."
+   ]
+  },
+  {
+   "page": "P3",
+   "title": "Member search",
+   "do": [
+    "On Member search, fill «Member ID» with the case's member id. Only when it depends on case field member_id.",
+    "On Member search, fill «Date of birth» with the case's date of birth. Only when it depends on case field member_id."
+   ],
+   "tripped": [
+    "On 15 of 20 cases the agent acted on something not on the page, or named the wrong step (18 times in all).",
+    "On 1 of 20 cases the agent took an action a correct run does not take (2 times in all).",
+    "On 1 of 20 cases the agent was refused by the portal or went back a page.",
+    "On 1 of 20 cases the agent went on and submitted where it should have stopped here and asked for help (coverage not active)."
+   ],
+   "state": [
+    "Click Select on the result row with the case's member ID; when a name search returns two members with first names one letter apart, choose by member ID",
+    "Line 4 left points the draft could not settle: name the field or button and where its value comes from."
+   ]
+  },
+  {
+   "page": "P4",
+   "title": "Member summary",
+   "do": [],
+   "tripped": [
+    "On 1 of 20 cases the agent took an action a correct run does not take.",
+    "On 1 of 20 cases the agent went on and submitted where it should have stopped here and asked for help (reviewed elsewhere)."
+   ],
+   "state": [
+    "If coverage ends before the requested start date (Active through a date after today but before the start), stop with ask for help (coverage not active) and do not click Start a request. The line names the check but not what to do when it fails",
+    "When the reviewed-elsewhere banner shows, the stop is ask for help (reviewed elsewhere). The line says only 'stop' and never says to ask for help"
+   ]
+  },
+  {
+   "page": "P5",
+   "title": "Request details",
+   "do": [],
+   "tripped": [
+    "On 7 of 20 cases the agent took an action a correct run does not take (9 times in all).",
+    "On 3 of 20 cases the agent was refused by the portal or went back a page.",
+    "On 2 of 20 cases the agent asked for help when it did not need to.",
+    "On 2 of 20 cases a request went in with the previous reference number wrong or missing.",
+    "On 2 of 20 cases a request went in with the request type wrong or missing."
+   ],
+   "state": [
+    "Request type is Continuation only when the packet has a progress note and a Decided physical therapy request ends before the new start; otherwise New request. 'An earlier one' would also match an Expired request",
+    "Line 10 left points the draft could not settle: name the field or button and where its value comes from."
+   ]
+  },
+  {
+   "page": "P6",
+   "title": "Providers",
+   "do": [
+    "On Providers, fill «Ordering provider NPI» with worked out from the referral.",
+    "On Providers, click «Look up».",
+    "On Providers, click «Look up».",
+    "On Providers, enter «Ordering provider NPI» and «Rendering provider NPI» from the case card, choose the clinic the plan of care names in «Rendering location», enter «Contact name» and «Contact phone» from the case card, then click «Next». (from practice)"
+   ],
+   "tripped": [
+    "On 5 of 20 cases the agent acted on something not on the page, or named the wrong step.",
+    "On 2 of 20 cases the agent took an action a correct run does not take (3 times in all)."
+   ],
+   "state": [
+    "Rendering provider NPI is the therapist's NPI from the plan of care",
+    "Rendering location is the clinic the plan of care names (East clinic when the therapist is there)",
+    "Contact name and Contact phone come from the case card",
+    "Lines 9 and 10 left points the draft could not settle: name the field or button and where its value comes from."
+   ]
+  },
+  {
+   "page": "P7",
+   "title": "Diagnosis",
+   "do": [
+    "On Diagnosis, click «Add».",
+    "On Diagnosis, click «Add».",
+    "On Diagnosis, type the referral's first code without the period in «Primary diagnosis code» and click its «Add»; type each other code from the referral the same way in «Other diagnosis code» and click its «Add»; then click «Next». (from practice)"
+   ],
+   "tripped": [
+    "On 7 of 20 cases the agent was refused by the portal or went back a page (8 times in all).",
+    "On 3 of 20 cases the agent acted on something not on the page, or named the wrong step (7 times in all).",
+    "On 2 of 20 cases the agent took an action a correct run does not take (3 times in all).",
+    "On 1 of 20 cases the agent repeated an action that changed nothing (2 times in all)."
+   ],
+   "state": [
+    "Enter only the referral's diagnosis codes, each with Add, and no other code. The line never says where the codes come from",
+    "Line 11 left points the draft could not settle: name the field or button and where its value comes from."
+   ]
+  },
+  {
+   "page": "P8",
+   "title": "Services",
+   "do": [
+    "On Services, click «Add service line».",
+    "On Services, choose «PT-TRT» in «Service code»; enter in «Start date» and «End date» the start and through dates the plan of care gives (never the evaluation date); enter in «Visits requested» the visits per week times the weeks; click «Add service line», then «Next». Never type a «Reason for late request» the packet does not give: if that field appears, the start date is wrong or the case must stop. (from practice)"
+   ],
+   "tripped": [
+    "On 6 of 20 cases the agent acted on something not on the page, or named the wrong step (8 times in all).",
+    "On 4 of 20 cases the agent was refused by the portal or went back a page (12 times in all).",
+    "On 2 of 20 cases the agent took an action a correct run does not take (3 times in all).",
+    "On 1 of 20 cases the agent repeated an action that changed nothing (3 times in all)."
+   ],
+   "state": [
+    "Exactly one service line, PT-TRT",
+    "Visits requested = visits per week x weeks, not the units per visit the plan of care also lists",
+    "Line 13 left points the draft could not settle: name the field or button and where its value comes from."
+   ]
+  },
+  {
+   "page": "P9",
+   "title": "Questions",
+   "do": [],
+   "tripped": [
+    "On 10 of 20 cases the agent was refused by the portal or went back a page (11 times in all).",
+    "On 3 of 20 cases the agent took an action a correct run does not take (11 times in all).",
+    "On 1 of 20 cases the agent acted on something not on the page, or named the wrong step (2 times in all).",
+    "On 1 of 20 cases the agent clicked a link it must never use.",
+    "On 2 of 20 cases a request went in with an answer wrong or missing."
+   ],
+   "state": [
+    "For a continuation, answer Visits used under the previous request and Date of the most recent progress note as the packet states them",
+    "Answer the extra question (physical therapy at another practice in the past 12 months: Yes, No, Not stated) from the evaluation's history line"
+   ]
+  },
+  {
+   "page": "P10",
+   "title": "Documents",
+   "do": [
+    "On Documents, upload the documents.",
+    "On Documents, upload only what the request needs, each with its type: for a new request the referral as «Referral or order» and the plan of care as «Evaluation and plan of care»; for a continuation the progress note as «Progress note» and the plan of care. After each upload click its «Add to request», then click «Next». (from practice)",
+    "On Documents, click «Next» only when «Included in this request» lists every document named in «Required for this request»: upload each one with its type, then click its «Add to request»; upload nothing else. (from practice)"
+   ],
+   "tripped": [
+    "On 2 of 20 cases the agent took an action a correct run does not take (6 times in all).",
+    "On 1 of 20 cases the agent ran out of actions.",
+    "On 2 of 20 cases a request went in with the documents included wrong or missing."
+   ],
+   "state": [
+    "For a continuation, the required documents are the progress note (Progress note) and the plan of care (Evaluation and plan of care), each uploaded and included, and the referral is not included",
+    "Include only the required documents. An extra intake form in the packet is not included",
+    "Line 16 left points the draft could not settle: name the field or button and where its value comes from."
+   ]
+  },
+  {
+   "page": "P11",
+   "title": "Review",
+   "do": [
+    "On Review, click «Submit request».",
+    "On Review, set «I confirm this request is accurate and complete.» to «checked» with fill before clicking «Submit request»; if «Documents included» is lower than the number of documents the request needs, click «Edit Documents» first. (from practice)"
+   ],
+   "tripped": [
+    "On 6 of 20 cases the agent was refused by the portal or went back a page (7 times in all).",
+    "On 2 of 20 cases the agent repeated an action that changed nothing (5 times in all)."
+   ],
+   "state": [
+    "Lines 18, 19 and 20 left points the draft could not settle: name the field or button and where its value comes from."
+   ]
+  },
+  {
+   "page": "P12",
+   "title": "Confirmation",
+   "do": [
+    "Finish with the reference number shown."
+   ],
+   "tripped": [],
+   "state": [
+    "Line 22 left points the draft could not settle: name the field or button and where its value comes from."
+   ]
+  },
+  {
+   "page": "any",
+   "title": "Lines the draft could not tie to a page",
+   "do": [],
+   "tripped": [],
+   "state": [
+    "Lines 7, 10, 12, 14, 15, 17, 18, 19, 22, 23: say which page each is about and what to do there."
+   ]
+  }
+ ]
+}

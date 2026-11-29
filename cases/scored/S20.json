@@ -1,0 +1,54 @@
+{
+ "id": "S20",
+ "set": "scored",
+ "situations": [
+  "E3",
+  "E7",
+  "E15",
+  "E16",
+  "E17"
+ ],
+ "header": {
+  "patient_name": "Clarence Ingersoll",
+  "date_of_birth": "05/30/1944",
+  "member_id": "EX112233440",
+  "practice_name": "Sample Physical Therapy",
+  "contact_name": "Lucille Danforth",
+  "contact_phone": "555-0110",
+  "ordering_name": "Dr. Russell Penhallow, DO",
+  "ordering_npi": "9000001831",
+  "rendering_name": "Carmen Velarde, PT, DPT",
+  "rendering_npi": "9000001914"
+ },
+ "documents": {
+  "referral": "Order 11/15/2026: PT evaluate and treat, 2x/week x 6 weeks. Dx QAN5.3 right ankle. Russell Penhallow, DO, NPI 9000001831.",
+  "plan_of_care": "Evaluation 11/18/2026. Hx: prior PT none. 2 visits/wk for 6 weeks, 3 units/visit. Start 12/03/2026 through 01/14/2027. HEP yes, begin 12/03/2026. Carmen Velarde, PT, DPT, NPI 9000001914; East clinic.",
+  "progress_note": null,
+  "extra": null
+ },
+ "portal": {
+  "members": [
+   {
+    "first": "Clarence",
+    "last": "Ingersoll",
+    "dob": "05/30/1944",
+    "member_id": "EX112233440",
+    "plan": "Example Choice PPO",
+    "coverage_status": "active",
+    "coverage_through": "03/31/2027",
+    "reviewed_elsewhere": false,
+    "requests": []
+   }
+  ],
+  "providers": {
+   "9000001831": "Dr. Russell Penhallow, DO",
+   "9000001914": "Carmen Velarde, PT, DPT"
+  },
+  "reference": "EXR7000010",
+  "reviewer": "Sample Review Partners",
+  "notice": false,
+  "timeout": false,
+  "expired_code": false,
+  "extra_question": null
+ }
+}

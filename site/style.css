@@ -198,3 +198,4 @@ details.okpage[open] > summary::before { content: ""; }
 .num .value small { white-space: nowrap; }
 .panel ol.list { list-style: none; padding-left: 0; }
 @media (max-width: 760px) { .num .value small { white-space: normal; } }
+@media (max-width: 760px) { .act { grid-template-columns: minmax(0, 1fr); } .act .verdict { white-space: normal; } }

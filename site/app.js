@@ -67,7 +67,7 @@
     }).join("");
     $("legend").innerHTML = '<span><span class="dot right"></span>right</span><span><span class="dot stumbled"></span>stumbled</span>' +
       '<span><span class="dot wrong"></span>wrong</span><span><span class="dot asked"></span>asked for help</span><span><span class="dot none"></span>not reached</span>' +
-      "<span>clean: right, with no stumble</span>";
+      "<span>clean: right, 9 in 10 entries straight</span>";
   }
 
   function changes() {
@@ -89,7 +89,7 @@
     var t = a.tool;
     if (t === "sign_in") return "Signed in.";
     if (t === "enter_code") return "Entered the one-time code.";
-    if (t === "click") return "Clicked " + (a.label ? "\u201c" + a.label + "\u201d" : (a.element ? a.element : "nothing named")) + ".";
+    if (t === "click") return "Clicked " + (a.label ? "\u201c" + a.label + "\u201d" : (a.element ? a.element : "nothing named")) + (a.target ? " " + a.target : "") + ".";
     if (t === "fill") return "Entered " + (a.values || []).map(function (v) { return (v.label ? "\u201c" + v.label + "\u201d" : v.id) + ": " + v.value; }).join("; ") + ".";
     if (t === "upload") return "Uploaded the " + String(a.document || "").replace("_", " ") + " as " + (a.document_type || "no type") + ".";
     if (t === "ask_for_help") return "Asked for help: " + (CATEGORY[a.category] || a.category) + ".";
@@ -121,13 +121,14 @@
         var worst = x.checks.filter(function (c) { return BAD[c.verdict]; })[0] || x.checks[0];
         var words = [];
         x.checks.forEach(function (c) { var w = VERDICT[c.verdict] || c.verdict; if (words.indexOf(w) < 0) words.push(w); });
+        if (x.checks.some(function (c) { return BAD[c.verdict]; })) words = words.filter(function (w) { return w !== VERDICT.Right && w !== VERDICT.Neutral; });
         if (x.contradiction) words.push("cited the wrong step");
         x.checks.forEach(function (c) { if (c.expected != null) words.push("should be " + c.expected); });
         var bad = (worst && BAD[worst.verdict]) || x.contradiction;
         var shape = !worst ? "none" : (worst.verdict === "Wrong" || worst.verdict === "Forbidden" ? "wrong" : (bad ? "stumbled" : (x.act.tool === "ask_for_help" ? "asked" : "right")));
         var checks = '<span class="verdict' + (bad ? " bad" : "") + '"><span class="dot ' + shape + '"></span>' + esc(words.join(", ")) + "</span>";
         var step = x.step && x.step.text ? esc(stepName(x.step.id)) + (x.step.line ? ", line " + x.step.line : (x.step.from_practice ? ", from practice" : "")) + " · " : "";
-        var more = (x.step && x.step.text ? '<span class="quote">' + esc(stepName(x.step.id)) + ": " + esc(x.step.text) + "</span>" : "") +
+        var more = (x.step && x.step.text ? '<span class="quote">' + esc(stepName(x.step.id)) + ": " + esc(x.step.text) + (x.step.target ? " (" + esc(x.step.target) + ")" : "") + "</span>" : "") +
           (x.step && x.step.line_text ? '<span class="quote">Line ' + x.step.line + ": " + esc(x.step.line_text) + "</span>" : "") +
           (x.note ? '<span class="quote">Its own note: ' + esc(x.note) + "</span>" : "") +
           '<pre class="pagetext">' + esc(x.page_text) + "</pre>";
@@ -149,9 +150,11 @@
         '<div class="tabs" role="tablist"><button role="tab" data-tab="after" aria-selected="' + (t === "after") + '">After: ' + esc(c.after ? c.after.word : "no run") +
         '</button><button role="tab" data-tab="before" aria-selected="' + (t === "before") + '">Before: ' + esc(c.before ? c.before.word : "no run") + "</button></div>" +
         '<div class="panel runscroll">' + runView(runs[t]) + "</div>";
-      // open at the first page that went wrong, or else the first that stumbled; the problem and the tabs stay in view
+      // open at the first page that went wrong or asked for help, or else (unless the run is clean) the first that
+      // stumbled; the problem and the tabs stay in view
       var panel = document.querySelector(".runscroll");
-      var first = panel && (panel.querySelector(".node.wrong, .node.asked") || panel.querySelector(".node:not(.right)"));
+      var res = c[t];
+      var first = panel && (panel.querySelector(".node.wrong, .node.asked") || (!(res && res.clean) && panel.querySelector(".node:not(.right)")));
       if (first) panel.scrollTop = Math.max(0, first.offsetTop - 8);
       reveal();
     };
@@ -181,13 +184,14 @@
     var s = D.setup;
     current = { kind: "setup" };
     var steps = s.steps.map(function (x) {
-      return "<li><b>" + esc(stepName(x.id)) + "</b> " + esc(x.text) + (x.line ? ' <span class="sub">line ' + x.line + "</span>" : ' <span class="sub">from practice</span>') + "</li>";
+      return "<li><b>" + esc(stepName(x.id)) + "</b> " + esc(x.text) + ' <span class="sub">' + (x.target ? esc(x.target) + ", " : "") +
+        (x.line ? "line " + x.line : "from practice") + "</span></li>";
     }).join("");
     var stops = s.stop_rules.map(function (x) { return "<li>Stop and ask for help (" + esc(CATEGORY[x.category] || x.category) + ") " + (x.line ? '<span class="sub">line ' + x.line + "</span>" : '<span class="sub">from practice</span>') + "</li>"; }).join("");
     var qs = s.open_question_lines.map(function (q) { return "<li><b>Line " + q.line + "</b> (" + q.points + (q.points === 1 ? " point" : " points") + "): " + esc(q.line_text) + "</li>"; }).join("");
     var d = D.panels.draft;
     $("left").innerHTML = '<div class="head"><h2>Every step</h2><button class="link" data-close><a>Back to setup</a></button></div><div class="panel">' +
-      "<h3>Steps</h3><ol class=\"list\">" + steps + "</ol><h3>Stop rules</h3><ul class=\"list\">" + stops + "</ul>" +
+      "<h3>Steps</h3>" + (s.alike ? '<p class="sub">' + esc(s.alike) + "</p>" : "") + "<ol class=\"list\">" + steps + "</ol><h3>Stop rules</h3><ul class=\"list\">" + stops + "</ul>" +
       "<h3>Lines the draft could not settle</h3><ul class=\"list\">" + qs + "</ul>" +
       '<h3>The draft against its key</h3><dl class="kv"><dt>Steps right</dt><dd>' + d.precision + "% (bar " + d.bar.precision + "%)</dd><dt>Steps found</dt><dd>" + d.recall +
       "% (bar " + d.bar.recall + "%)</dd><dt>Plain word rules</dt><dd>" + d.rule_compiler.precision + "% right, " + d.rule_compiler.recall + "% found</dd></dl>" +

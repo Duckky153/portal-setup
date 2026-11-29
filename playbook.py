@@ -66,7 +66,13 @@ def wrong_values(runs_folder):
     return out
 
 
-def build(setup, runs_folder, total):
+# which of two same-named buttons an element is: the draft worded the steps for each pair alike, and the agent saw them that way
+TARGET = {"p6-ordering-lookup": "for the ordering provider", "p6-rendering-lookup": "for the rendering provider",
+          "p7-add-primary": "for the primary code", "p7-add-other": "for the other codes"}
+
+
+def build(setup, runs_folder, total, target=None):
+    target = TARGET if target is None else target
     gaps = json.loads((HERE / "walkthrough" / "gaps.json").read_text())["main"]["gaps"]
     # outcome groups are placed by code on the page a run ended on; a wrong value is placed on the page it was entered on
     groups = [g for g in refine.groups(runs_folder) if g["kind"] not in ("garbage_submit", "wrong_submit")] if runs_folder else []
@@ -79,7 +85,9 @@ def build(setup, runs_folder, total):
     by_title = {t.lower(): p for p, t in portal.TITLES.items()}
     out = []
     for p in portal.PAGES:
-        do = [s["text"] + (" (from practice)" if s.get("from_practice") else "") for s in steps if s["page"] == p]
+        # a step that clicks one of two same-named buttons says which (target: element id -> words)
+        do = [s["text"] + (f" ({target[s.get('element')]})" if s.get("element") in target else "")
+              + (" (from practice)" if s.get("from_practice") else "") for s in steps if s["page"] == p]
         tripped = [f"On {len(g['cases'])} of {total} cases the agent {KIND_WORDS.get(g['kind'], g['kind'])}"
                    + (f" ({g['entries']} times in all)." if g["entries"] > len(g["cases"]) else ".")
                    for g in groups if g["page"] == p]

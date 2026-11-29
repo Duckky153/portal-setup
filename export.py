@@ -30,6 +30,7 @@ SHORT = {"C1": "Diagnosis: each code without the period, Add after each",
 ROW = {"C1": "codes without the period", "C2": "needed documents, each added", "C3": "both NPIs, clinic, contact",
        "C4": "all in before Next", "C5": "confirm box before Submit", "C6": "PT-TRT, the plan of care's dates"}
 PAGE_TOOL = {"sign_in": "practice login", "enter_code": "code from the inbox", "finish": "copy the reference number"}
+TARGET = playbook.TARGET
 # page wording for one definition: the locked definition uses a word Silna's own posts use for their score
 PANEL_TEXT = {"retry_loop": ("Runs that repeated one action", "Runs with three identical actions in a row where the later ones changed nothing."),
               "review_flag": ("Review flag catches every bad submit", "A run is flagged for a person when more than 20 in 100 of its entries stumbled, or it has an action on "
@@ -140,6 +141,8 @@ def entries(run, setup, lines, key=None):
         if ans.get("element"):
             act["element"] = ans["element"]
             act["label"] = labels.get(ans["element"])
+            if ans["element"] in TARGET:
+                act["target"] = TARGET[ans["element"]]
         if ans.get("values"):
             act["values"] = [{"id": k, "label": labels.get(k), "value": v} for k, v in ans["values"].items()]
         if ans.get("document_id"):
@@ -151,7 +154,7 @@ def entries(run, setup, lines, key=None):
             act["reference"] = ans["reference_number"]
         item = {"n": n, "page": page, "title": TITLES.get(page, page), "page_text": page_text, "act": act,
                 "reply": turn.get("reply") or turn.get("error"), "note": ans.get("note") or "",
-                "step": ({"id": ans.get("step"), "text": st.get("text"), "line": st.get("line"),
+                "step": ({"id": ans.get("step"), "text": st.get("text"), "target": TARGET.get(st.get("element")), "line": st.get("line"),
                           "line_text": lines.get(st.get("line")) if st.get("line") else None,
                           "from_practice": bool(st.get("from_practice"))} if st else
                          {"id": ans.get("step") or "none"}),
@@ -193,6 +196,7 @@ def setup_block(setup, lines, config):
         "version": setup.get("version"),
         "rows": setup_rows(setup, lines),
         "steps": [{"id": s["id"], "page": s["page"], "title": TITLES[s["page"]], "tool": s["tool"], "text": s["text"],
+                   "target": TARGET.get(s.get("element")),
                    "line": s.get("line"), "line_text": lines.get(s.get("line")) if s.get("line") else None,
                    "from_practice": bool(s.get("from_practice")), "source": s.get("source")} for s in setup["steps"].values()],
         "stop_rules": [{"id": r["id"], "category": r["category"], "text": r["text"], "line": r.get("line"),
@@ -206,7 +210,24 @@ def setup_block(setup, lines, config):
                   "context": MODELS["num_ctx"], "cap": MODELS["cap"]},
         "harness": setup.get("harness", {}),
         "changes": [dict(c, short=SHORT.get(c.get("id"), c.get("text"))) for c in setup.get("changes", [])],
+        "alike": alike_note(setup),
     }
+
+
+def alike_note(setup):
+    """One sentence for steps the draft worded the same way although they click different buttons."""
+    order = list(setup["steps"].values())
+    groups = {}
+    for n, s in enumerate(order, 1):
+        if s.get("element") in TARGET:
+            groups.setdefault(s["text"], []).append(n)
+    pairs = [ns for ns in groups.values() if len(ns) > 1]
+    if not pairs:
+        return None
+    names = [" and ".join(str(n) for n in ns) for ns in pairs]
+    lead = "Steps " + names[0] + "".join(", and steps " + x for x in names[1:]) + ("," if len(names) > 1 else "")
+    return (lead + " read the same because the draft wrote them that way, and the agent saw them as written; "
+            "each pair clicks two different buttons, named in grey beside each step.")
 
 
 def rename_keys(obj):
@@ -247,9 +268,13 @@ def main(argv):
     s = summaries.compute(before, after, sb, sa, repeat, v2, expected)
     for n in s["band"]["numbers"]:
         n["definition"] = DEFINITION_TEXT.get(n["id"], n["definition"])
+    flagged = sum(1 for r in after.values() if r["judge"]["review_flag"])
     for p in s["panels"]["numbers"]:
         if p["id"] in PANEL_TEXT:
             p["label"], p["definition"] = PANEL_TEXT[p["id"]]
+        # a flag that catches every bad submit by flagging nearly every run is not a clean win: say how many it flagged
+        if p["id"] == "review_flag" and p["value"] == "yes":
+            p["value"] = f"yes, but it flagged {flagged} of {len(after)} runs"
     data = {"meta": {"name": "Portal Setup", "headline": "An AI agent filing physical therapy prior authorizations on a made-up portal", "label": arg("--label", "the twenty")},
             "band": s["band"], "panels": s["panels"], "script": s["script"], "repeat": s["repeat"],
             "setup": setup_block(v2, lines, config), "setup_v1": setup_block(v1, lines, config),

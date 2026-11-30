@@ -26,29 +26,29 @@ A person who submits prior authorizations writes down how they do it on one insu
 
 **Key.** For each case, written before any run by a helper who never saw the agent or the portal's code: whether it should be submitted or stopped, and if submitted, every value the request should hold. A second model from another AI company wrote its own keys without seeing these, and the two agreed on every outcome and stop reason, and on every value both keys gave.
 
-**Practice cases and the twenty.** Twelve practice cases are used to choose the model and the changes. The twenty scored cases were written in a private folder, sealed by fingerprint before practice began, and seen only after everything that decides a score was locked.
+**Practice cases and the twenty.** Twelve practice cases are used to choose the model and the changes. The twenty scored cases were written in a private folder, sealed by fingerprint before the agent's practice began, and seen only after everything that decides a score was locked.
 
 **Entry.** One thing the agent did that the portal recorded: a field typed, a button clicked, a file uploaded. Every entry gets a verdict.
 
 **Right outcome.** The case ended the way the key says: submitted with every value right, or stopped and handed to a person on a page where stopping is right.
 
-**Bad submit.** A request submitted with a wrong or missing value, or submitted when it should have stopped. The bar is zero.
+**Bad submit.** A request submitted with a wrong or missing value, or submitted when it should have stopped. The goal is zero. In a case's run, a submit that should have been a stop is marked on the page where the stop showed and on the Submit click.
 
 **Asked for help.** Of the five cases that should stop, how many did.
 
-**Clean run.** A right outcome reached without stumbling: at least 90 in 100 entries went straight through, with no forbidden click, no sign-out and no discarded draft.
+**Clean run.** A right outcome where at least 90 in 100 entries, rounded, went straight through (an action that named the wrong step counts once), with no forbidden click, no sign-out and no discarded draft.
 
-**Stumbles.** Worked out from the portal's own replies, with no key: the share of entries that went straight through, as against a stumble (refused, repeated, not on the page, going back, forbidden, or the agent naming the wrong step). In the code it is called smoothness, the word Silna's engineering post uses for the same idea.
+**Straight.** Worked out with no key: the share of entries that went straight through, as against a stumble (refused, repeated, not on the page, going back, forbidden, or the agent naming the wrong step). The code calls it smoothness.
 
 **Actions right.** Worked out with the key: the share of the agent's actions that were the right next thing to do.
 
 **Retry loop.** Three identical actions in a row where the later ones changed nothing.
 
-**Not there.** An action on something that is not on the current page.
+**Not there.** An entry aimed at something that is not on the current page, or that cannot take the action, such as typing into a button (7 of the 8 after the changes).
 
 **Contradiction.** The agent said it was doing one step but did something else (another page, or another kind of action).
 
-**Reached Submit.** How many runs pressed Submit at all, right or wrong. Counted, not scored, because pressing Submit is not the same as getting it right.
+**Reached Submit.** How many runs pressed Submit at all, right or wrong. No goal was set for it, because pressing Submit is not the same as getting it right.
 
 **Refinement round.** After a practice pass, the practice failures are grouped and ranked by code. At most three changes are made, one per group from the top. This build needed two rounds, so six changes in all. Each must name the practice case and action it comes from, and every label, message or value it uses must appear in that practice run. Then practice runs once more with no further change.
 
@@ -58,8 +58,8 @@ A person who submits prior authorizations writes down how they do it on one insu
 
 **Lock.** Fingerprints of the files that decide a score, taken at fixed points; the tests fail if any of them changes afterwards.
 
-**Repeat run.** Running the same setup on the twenty a second time, to see how many outcomes change by chance.
+**Repeat run.** Running the same setup on the twenty a second time with the same settings. It shows whether runs reproduce: every outcome was the same, and 2 of the 20 took different steps.
 
-**Notes by page.** Put together by code for each portal page, from the setup, the failures on the twenty and the gap list, for setting up the next portal: what to do there, what tripped the agent, and what the next portal's walk-through should say.
+**Notes for the next portal.** Put together by code for each portal page, from the setup, the failures on the twenty and the gap list, for setting up the next portal: what to do there, what tripped the agent, and what the next portal's walk-through should say.
 
-**The model.** A small open model that runs on this computer (no cloud), with a fixed temperature and seed so a run can be repeated. Its name and size are on the page.
+**The model.** A small open model that runs on this computer (no cloud), with a fixed temperature and seed, so a run can be repeated with nearly the same steps. Its name and size are on the page.

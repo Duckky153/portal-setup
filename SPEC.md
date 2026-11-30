@@ -5,7 +5,7 @@ Written 2026-11-24, before any run. Where it was changed later, before the pract
 ## 1. The sample world
 
 - **Today** for the portal and every realism rule: Tuesday 2026-12-01.
-- **Names:** the payor (`{Payor}`), the practice, the reviewing organization (`{Reviewer}`), every patient, provider and contact are made up and searched for a real match before use. The page and the README call it "Example Health" until the searched name is set.
+- **Names:** the payor (`{Payor}`), the practice, the reviewing organization (`{Reviewer}`), every patient, provider and contact are made up and searched for a real match before use (two doctors' names in the twenty were later found to match real physicians; see the README). The page and the README call it "Example Health" until the searched name is set.
 - **Formats** (every one checked by a test):
   - Diagnosis codes: `Q`, two letters, one digit, a period, one digit (`QKZ1.4`), printed in documents with the period; the portal takes them without it (`QKZ14`). This matches neither ICD-10 (its second character is a digit) nor ICD-11 (its third character is a digit). Each code has a body-area label only (`right knee`), never a condition word.
   - Service codes: `PT-EVAL`, `PT-TRT`, `PT-REEVAL`, `OT-TRT`, `ST-TRT`.
@@ -181,7 +181,7 @@ Help categories (one list): `coverage_not_active`, `reviewed_elsewhere`, `open_r
 - **The two configurations:** A `qwen3.5:9b-q4_K_M` and B `granite4.1:8b-q4_K_M` (both Apache 2.0), with the settings of section 7.
 - **The key-reading agent:** a script that follows a case's expected entries exactly (`key_agent.py`); a test of the portal, the expander and the scorer, never a rival.
 - **The join test:** the key-reading agent on every practice and scored case must reach the right outcome with actions right 100 and smoothness equal to its own key path's; run privately on the twenty, pass or fail only.
-- **The realism tests:** the rules of `01-field.md` section 6 written as tests over every case (ages, dates against today, visits against weeks and frequency, formats and check digits, coverage against dates, overlap logic).
+- **The realism tests:** the field study's realism rules written as tests over every case (ages, dates against today, visits against weeks and frequency, formats and check digits, coverage against dates, overlap logic).
 - **The repeat run:** the headline configuration with the refined setup on the twenty a second time, to count settled outcomes that change. **The first scored run is the headline;** the repeat is reported beside it and never replaces it.
 - **The playbook:** a page written by code from the refined setup, the open questions, the changes and the failure groups: for each portal page, what to do, what tripped the agent, and what the next portal's walk-through should state.
 

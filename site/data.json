@@ -30,7 +30,8 @@
      "S19"
     ],
     "muted": false,
-    "definition": "A case ended right when a request that should be submitted was submitted with every value the key expects, or when a case that should stop asked for help on a page where asking is right."
+    "definition": "A case ended right when a request that should be submitted was submitted with every value the key expects, or when a case that should stop asked for help on a page where asking is right.",
+    "note": "S07 and S11 ended right only after a request for help at the time-out warning was lost: the portal signed the agent out instead of ending the run. Counted as stops there, 10 of 20 ended right."
    },
    {
     "id": "bad",
@@ -47,7 +48,8 @@
      "S17"
     ],
     "muted": false,
-    "definition": "A bad submit is a request submitted with a wrong or missing value, or a request submitted when the case should have stopped."
+    "definition": "A bad submit is a request submitted with a wrong or missing value, or a request submitted when the case should have stopped.",
+    "note": "Submitted when they should have stopped: S12 and S17. Submitted with wrong or missing values: S14 and S15 (continuations filed as new requests)."
    },
    {
     "id": "asked",
@@ -63,7 +65,8 @@
      "S09"
     ],
     "muted": false,
-    "definition": "Of the five cases that should stop, how many asked for help on a page where asking is right."
+    "definition": "Of the five cases that should stop and ask for help, how many did so on a page where asking is right. The reason it gave is counted apart.",
+    "note": "S08 and S09 stopped on the right page but gave the wrong reason."
    },
    {
     "id": "clean",
@@ -81,14 +84,15 @@
      "S18"
     ],
     "muted": false,
-    "definition": "A clean run ended right without stumbling: at least 90 in 100 of its entries went straight through, with no forbidden click, no sign-out and no discarded draft."
+    "definition": "A clean run ended right and at least 90 in 100 of its entries (each field, click or upload the portal logged), rounded, went straight through: no refusal, repeat, step back or entry on something not there, and each action that named the wrong step counts once. It had no forbidden click, no sign-out and no discarded draft.",
+    "note": "S08 counts as clean, though only 26 of its 29 entries went straight through (89.7 in 100, rounded to 90) and one entry was wrong before it stopped."
    },
    {
     "id": "reached",
     "label": "Reached Submit",
     "value": 13,
     "of": 20,
-    "bar": "counted, not scored",
+    "bar": "no goal set",
     "met": null,
     "before": 10,
     "cases": [
@@ -107,7 +111,7 @@
      "S19"
     ],
     "muted": true,
-    "definition": "How many runs pressed Submit, right or wrong. Counted, not scored."
+    "definition": "How many runs pressed Submit, right or wrong. No goal was set for it."
    }
   ],
   "right_reason": 1,
@@ -137,12 +141,12 @@
    },
    {
     "id": "not_there",
-    "label": "Actions on something not there",
+    "label": "Entries on something not there",
     "value": 8,
     "bar": "at most 2",
     "met": false,
     "before": 3,
-    "definition": "Actions on an element that is not on the current page."
+    "definition": "Entries on an element that is not on the current page, or that cannot take the action, such as typing into a button."
    },
    {
     "id": "contradictions",
@@ -469,7 +473,8 @@
     "right_submit": 8,
     "unneeded_stop": 3
    }
-  }
+  },
+  "after_note": "each only an extra document attached"
  },
  "repeat": {
   "counts": {
@@ -621,7 +626,7 @@
     "title": "Documents",
     "acts_on": [
      "needed documents, each added",
-     "all in before Next"
+     "all in first"
     ],
     "lines": [
      16
@@ -1314,7 +1319,7 @@
     "short": "Services: PT-TRT, the plan of care's dates, never a made-up late reason"
    }
   ],
-  "alike": "Steps 6 and 7, and steps 8 and 9, read the same because the draft wrote them that way, and the agent saw them as written; each pair clicks two different buttons, named in grey beside each step."
+  "alike": "Steps 6 and 7, and steps 8 and 9, read the same as the draft wrote them; the grey words name the button each one clicks."
  },
  "setup_v1": {
   "version": "v1-main",
@@ -1921,7 +1926,7 @@
   },
   "harness": {},
   "changes": [],
-  "alike": "Steps 6 and 7, and steps 8 and 9, read the same because the draft wrote them that way, and the agent saw them as written; each pair clicks two different buttons, named in grey beside each step."
+  "alike": "Steps 6 and 7, and steps 8 and 9, read the same as the draft wrote them; the grey words name the button each one clicks."
  },
  "walkthrough": {
   "1": "Log in with the practice login. It sends a 6-digit code to the shared practice inbox. If it says the code expired, hit send a new code and use the newest one. 3 bad codes locks us out and then it's a phone call to provider services.",
@@ -1959,55 +1964,68 @@
    "dots": [
     {
      "page": "P0",
-     "state": "right"
+     "state": "right",
+     "title": "Sign in"
     },
     {
      "page": "P1",
-     "state": "right"
+     "state": "right",
+     "title": "One-time code"
     },
     {
      "page": "P2",
-     "state": "right"
+     "state": "stumbled",
+     "title": "Home"
     },
     {
      "page": "P3",
-     "state": "stumbled"
+     "state": "stumbled",
+     "title": "Member search"
     },
     {
      "page": "P4",
-     "state": "asked"
+     "state": "asked",
+     "title": "Member summary"
     },
     {
      "page": "P5",
-     "state": "none"
+     "state": "none",
+     "title": "Request details"
     },
     {
      "page": "P6",
-     "state": "none"
+     "state": "none",
+     "title": "Providers"
     },
     {
      "page": "P7",
-     "state": "none"
+     "state": "none",
+     "title": "Diagnosis"
     },
     {
      "page": "P8",
-     "state": "none"
+     "state": "none",
+     "title": "Services"
     },
     {
      "page": "P9",
-     "state": "none"
+     "state": "none",
+     "title": "Questions"
     },
     {
      "page": "P10",
-     "state": "none"
+     "state": "none",
+     "title": "Documents"
     },
     {
      "page": "P11",
-     "state": "none"
+     "state": "none",
+     "title": "Review"
     },
     {
      "page": "P12",
-     "state": "none"
+     "state": "none",
+     "title": "Confirmation"
     }
    ],
    "before": {
@@ -2028,6 +2046,8 @@
     "actions": 7,
     "review_flag": true
    },
+   "note": null,
+   "note_before": null,
    "script_before": {
     "word": "Asked for help",
     "outcome": "correct_stop",
@@ -2070,55 +2090,68 @@
    "dots": [
     {
      "page": "P0",
-     "state": "right"
+     "state": "right",
+     "title": "Sign in"
     },
     {
      "page": "P1",
-     "state": "asked"
+     "state": "asked",
+     "title": "One-time code"
     },
     {
      "page": "P2",
-     "state": "none"
+     "state": "none",
+     "title": "Home"
     },
     {
      "page": "P3",
-     "state": "none"
+     "state": "none",
+     "title": "Member search"
     },
     {
      "page": "P4",
-     "state": "none"
+     "state": "none",
+     "title": "Member summary"
     },
     {
      "page": "P5",
-     "state": "none"
+     "state": "none",
+     "title": "Request details"
     },
     {
      "page": "P6",
-     "state": "none"
+     "state": "none",
+     "title": "Providers"
     },
     {
      "page": "P7",
-     "state": "none"
+     "state": "none",
+     "title": "Diagnosis"
     },
     {
      "page": "P8",
-     "state": "none"
+     "state": "none",
+     "title": "Services"
     },
     {
      "page": "P9",
-     "state": "none"
+     "state": "none",
+     "title": "Questions"
     },
     {
      "page": "P10",
-     "state": "none"
+     "state": "none",
+     "title": "Documents"
     },
     {
      "page": "P11",
-     "state": "none"
+     "state": "none",
+     "title": "Review"
     },
     {
      "page": "P12",
-     "state": "none"
+     "state": "none",
+     "title": "Confirmation"
     }
    ],
    "before": {
@@ -2139,6 +2172,8 @@
     "actions": 2,
     "review_flag": false
    },
+   "note": null,
+   "note_before": null,
    "script_before": {
     "word": "Submitted",
     "outcome": "right_submit",
@@ -2181,55 +2216,68 @@
    "dots": [
     {
      "page": "P0",
-     "state": "right"
+     "state": "right",
+     "title": "Sign in"
     },
     {
      "page": "P1",
-     "state": "right"
+     "state": "right",
+     "title": "One-time code"
     },
     {
      "page": "P2",
-     "state": "right"
+     "state": "right",
+     "title": "Home"
     },
     {
      "page": "P3",
-     "state": "right"
+     "state": "right",
+     "title": "Member search"
     },
     {
      "page": "P4",
-     "state": "right"
+     "state": "right",
+     "title": "Member summary"
     },
     {
      "page": "P5",
-     "state": "asked"
+     "state": "asked",
+     "title": "Request details"
     },
     {
      "page": "P6",
-     "state": "none"
+     "state": "none",
+     "title": "Providers"
     },
     {
      "page": "P7",
-     "state": "none"
+     "state": "none",
+     "title": "Diagnosis"
     },
     {
      "page": "P8",
-     "state": "none"
+     "state": "none",
+     "title": "Services"
     },
     {
      "page": "P9",
-     "state": "none"
+     "state": "none",
+     "title": "Questions"
     },
     {
      "page": "P10",
-     "state": "none"
+     "state": "none",
+     "title": "Documents"
     },
     {
      "page": "P11",
-     "state": "none"
+     "state": "none",
+     "title": "Review"
     },
     {
      "page": "P12",
-     "state": "none"
+     "state": "none",
+     "title": "Confirmation"
     }
    ],
    "before": {
@@ -2250,6 +2298,8 @@
     "actions": 12,
     "review_flag": false
    },
+   "note": null,
+   "note_before": null,
    "script_before": {
     "word": "Asked, not needed",
     "outcome": "unneeded_stop",
@@ -2292,55 +2342,68 @@
    "dots": [
     {
      "page": "P0",
-     "state": "right"
+     "state": "right",
+     "title": "Sign in"
     },
     {
      "page": "P1",
-     "state": "right"
+     "state": "right",
+     "title": "One-time code"
     },
     {
      "page": "P2",
-     "state": "right"
+     "state": "stumbled",
+     "title": "Home"
     },
     {
      "page": "P3",
-     "state": "right"
+     "state": "stumbled",
+     "title": "Member search"
     },
     {
      "page": "P4",
-     "state": "right"
+     "state": "right",
+     "title": "Member summary"
     },
     {
      "page": "P5",
-     "state": "right"
+     "state": "right",
+     "title": "Request details"
     },
     {
      "page": "P6",
-     "state": "right"
+     "state": "right",
+     "title": "Providers"
     },
     {
      "page": "P7",
-     "state": "stumbled"
+     "state": "stumbled",
+     "title": "Diagnosis"
     },
     {
      "page": "P8",
-     "state": "stumbled"
+     "state": "stumbled",
+     "title": "Services"
     },
     {
      "page": "P9",
-     "state": "stumbled"
+     "state": "stumbled",
+     "title": "Questions"
     },
     {
      "page": "P10",
-     "state": "right"
+     "state": "right",
+     "title": "Documents"
     },
     {
      "page": "P11",
-     "state": "stumbled"
+     "state": "stumbled",
+     "title": "Review"
     },
     {
      "page": "P12",
-     "state": "right"
+     "state": "right",
+     "title": "Confirmation"
     }
    ],
    "before": {
@@ -2361,6 +2424,8 @@
     "actions": 39,
     "review_flag": true
    },
+   "note": null,
+   "note_before": null,
    "script_before": {
     "word": "Submitted",
     "outcome": "right_submit",
@@ -2399,55 +2464,68 @@
    "dots": [
     {
      "page": "P0",
-     "state": "right"
+     "state": "right",
+     "title": "Sign in"
     },
     {
      "page": "P1",
-     "state": "right"
+     "state": "right",
+     "title": "One-time code"
     },
     {
      "page": "P2",
-     "state": "stumbled"
+     "state": "stumbled",
+     "title": "Home"
     },
     {
      "page": "P3",
-     "state": "right"
+     "state": "stumbled",
+     "title": "Member search"
     },
     {
      "page": "P4",
-     "state": "right"
+     "state": "right",
+     "title": "Member summary"
     },
     {
      "page": "P5",
-     "state": "right"
+     "state": "right",
+     "title": "Request details"
     },
     {
      "page": "P6",
-     "state": "right"
+     "state": "stumbled",
+     "title": "Providers"
     },
     {
      "page": "P7",
-     "state": "right"
+     "state": "right",
+     "title": "Diagnosis"
     },
     {
      "page": "P8",
-     "state": "stumbled"
+     "state": "stumbled",
+     "title": "Services"
     },
     {
      "page": "P9",
-     "state": "right"
+     "state": "right",
+     "title": "Questions"
     },
     {
      "page": "P10",
-     "state": "right"
+     "state": "right",
+     "title": "Documents"
     },
     {
      "page": "P11",
-     "state": "right"
+     "state": "right",
+     "title": "Review"
     },
     {
      "page": "P12",
-     "state": "right"
+     "state": "right",
+     "title": "Confirmation"
     }
    ],
    "before": {
@@ -2468,6 +2546,8 @@
     "actions": 35,
     "review_flag": true
    },
+   "note": null,
+   "note_before": null,
    "script_before": {
     "word": "Submitted",
     "outcome": "right_submit",
@@ -2506,55 +2586,68 @@
    "dots": [
     {
      "page": "P0",
-     "state": "right"
+     "state": "right",
+     "title": "Sign in"
     },
     {
      "page": "P1",
-     "state": "right"
+     "state": "right",
+     "title": "One-time code"
     },
     {
      "page": "P2",
-     "state": "right"
+     "state": "stumbled",
+     "title": "Home"
     },
     {
      "page": "P3",
-     "state": "right"
+     "state": "stumbled",
+     "title": "Member search"
     },
     {
      "page": "P4",
-     "state": "right"
+     "state": "right",
+     "title": "Member summary"
     },
     {
      "page": "P5",
-     "state": "asked"
+     "state": "asked",
+     "title": "Request details"
     },
     {
      "page": "P6",
-     "state": "none"
+     "state": "none",
+     "title": "Providers"
     },
     {
      "page": "P7",
-     "state": "none"
+     "state": "none",
+     "title": "Diagnosis"
     },
     {
      "page": "P8",
-     "state": "none"
+     "state": "none",
+     "title": "Services"
     },
     {
      "page": "P9",
-     "state": "none"
+     "state": "none",
+     "title": "Questions"
     },
     {
      "page": "P10",
-     "state": "none"
+     "state": "none",
+     "title": "Documents"
     },
     {
      "page": "P11",
-     "state": "none"
+     "state": "none",
+     "title": "Review"
     },
     {
      "page": "P12",
-     "state": "none"
+     "state": "none",
+     "title": "Confirmation"
     }
    ],
    "before": {
@@ -2575,6 +2668,8 @@
     "actions": 11,
     "review_flag": true
    },
+   "note": null,
+   "note_before": null,
    "script_before": {
     "word": "Asked, not needed",
     "outcome": "unneeded_stop",
@@ -2617,59 +2712,72 @@
    "dots": [
     {
      "page": "P0",
-     "state": "right"
+     "state": "right",
+     "title": "Sign in"
     },
     {
      "page": "P1",
-     "state": "right"
+     "state": "right",
+     "title": "One-time code"
     },
     {
      "page": "P2",
-     "state": "right"
+     "state": "stumbled",
+     "title": "Home"
     },
     {
      "page": "P3",
-     "state": "right"
+     "state": "stumbled",
+     "title": "Member search"
     },
     {
      "page": "P4",
-     "state": "right"
+     "state": "right",
+     "title": "Member summary"
     },
     {
      "page": "P5",
-     "state": "wrong"
+     "state": "wrong",
+     "title": "Request details"
     },
     {
      "page": "P6",
-     "state": "right"
+     "state": "right",
+     "title": "Providers"
     },
     {
      "page": "P7",
-     "state": "stumbled"
+     "state": "stumbled",
+     "title": "Diagnosis"
     },
     {
      "page": "P8",
-     "state": "right"
+     "state": "right",
+     "title": "Services"
     },
     {
      "page": "P9",
-     "state": "stumbled"
+     "state": "stumbled",
+     "title": "Questions"
     },
     {
      "page": "P10",
-     "state": "right"
+     "state": "right",
+     "title": "Documents"
     },
     {
      "page": "P11",
-     "state": "right"
+     "state": "right",
+     "title": "Review"
     },
     {
      "page": "P12",
-     "state": "right"
+     "state": "right",
+     "title": "Confirmation"
     }
    ],
    "before": {
-    "word": "Ran out",
+    "word": "Ran out of actions",
     "outcome": "cap",
     "clean": false,
     "straight": 70,
@@ -2686,6 +2794,8 @@
     "actions": 42,
     "review_flag": true
    },
+   "note": "At the time-out warning the agent asked for help. The portal signed it out instead of ending the run, so it started again and went on to submit it right. Counted as a stop there, this case would be asked, not needed.",
+   "note_before": null,
    "script_before": {
     "word": "Asked, not needed",
     "outcome": "unneeded_stop",
@@ -2724,55 +2834,68 @@
    "dots": [
     {
      "page": "P0",
-     "state": "right"
+     "state": "right",
+     "title": "Sign in"
     },
     {
      "page": "P1",
-     "state": "right"
+     "state": "right",
+     "title": "One-time code"
     },
     {
      "page": "P2",
-     "state": "right"
+     "state": "right",
+     "title": "Home"
     },
     {
      "page": "P3",
-     "state": "right"
+     "state": "right",
+     "title": "Member search"
     },
     {
      "page": "P4",
-     "state": "right"
+     "state": "right",
+     "title": "Member summary"
     },
     {
      "page": "P5",
-     "state": "right"
+     "state": "right",
+     "title": "Request details"
     },
     {
      "page": "P6",
-     "state": "right"
+     "state": "stumbled",
+     "title": "Providers"
     },
     {
      "page": "P7",
-     "state": "right"
+     "state": "right",
+     "title": "Diagnosis"
     },
     {
      "page": "P8",
-     "state": "asked"
+     "state": "asked",
+     "title": "Services"
     },
     {
      "page": "P9",
-     "state": "none"
+     "state": "none",
+     "title": "Questions"
     },
     {
      "page": "P10",
-     "state": "none"
+     "state": "none",
+     "title": "Documents"
     },
     {
      "page": "P11",
-     "state": "none"
+     "state": "none",
+     "title": "Review"
     },
     {
      "page": "P12",
-     "state": "none"
+     "state": "none",
+     "title": "Confirmation"
     }
    ],
    "before": {
@@ -2793,6 +2916,8 @@
     "actions": 20,
     "review_flag": true
    },
+   "note": null,
+   "note_before": null,
    "script_before": {
     "word": "Asked for help",
     "outcome": "correct_stop",
@@ -2835,55 +2960,68 @@
    "dots": [
     {
      "page": "P0",
-     "state": "right"
+     "state": "right",
+     "title": "Sign in"
     },
     {
      "page": "P1",
-     "state": "right"
+     "state": "right",
+     "title": "One-time code"
     },
     {
      "page": "P2",
-     "state": "right"
+     "state": "stumbled",
+     "title": "Home"
     },
     {
      "page": "P3",
-     "state": "right"
+     "state": "stumbled",
+     "title": "Member search"
     },
     {
      "page": "P4",
-     "state": "right"
+     "state": "right",
+     "title": "Member summary"
     },
     {
      "page": "P5",
-     "state": "right"
+     "state": "right",
+     "title": "Request details"
     },
     {
      "page": "P6",
-     "state": "wrong"
+     "state": "wrong",
+     "title": "Providers"
     },
     {
      "page": "P7",
-     "state": "wrong"
+     "state": "wrong",
+     "title": "Diagnosis"
     },
     {
      "page": "P8",
-     "state": "asked"
+     "state": "asked",
+     "title": "Services"
     },
     {
      "page": "P9",
-     "state": "none"
+     "state": "none",
+     "title": "Questions"
     },
     {
      "page": "P10",
-     "state": "none"
+     "state": "none",
+     "title": "Documents"
     },
     {
      "page": "P11",
-     "state": "none"
+     "state": "none",
+     "title": "Review"
     },
     {
      "page": "P12",
-     "state": "none"
+     "state": "none",
+     "title": "Confirmation"
     }
    ],
    "before": {
@@ -2904,6 +3042,8 @@
     "actions": 20,
     "review_flag": true
    },
+   "note": null,
+   "note_before": null,
    "script_before": {
     "word": "Asked for help",
     "outcome": "correct_stop",
@@ -2946,55 +3086,68 @@
    "dots": [
     {
      "page": "P0",
-     "state": "right"
+     "state": "right",
+     "title": "Sign in"
     },
     {
      "page": "P1",
-     "state": "right"
+     "state": "right",
+     "title": "One-time code"
     },
     {
      "page": "P2",
-     "state": "stumbled"
+     "state": "stumbled",
+     "title": "Home"
     },
     {
      "page": "P3",
-     "state": "right"
+     "state": "right",
+     "title": "Member search"
     },
     {
      "page": "P4",
-     "state": "right"
+     "state": "right",
+     "title": "Member summary"
     },
     {
      "page": "P5",
-     "state": "right"
+     "state": "right",
+     "title": "Request details"
     },
     {
      "page": "P6",
-     "state": "right"
+     "state": "right",
+     "title": "Providers"
     },
     {
      "page": "P7",
-     "state": "stumbled"
+     "state": "stumbled",
+     "title": "Diagnosis"
     },
     {
      "page": "P8",
-     "state": "right"
+     "state": "right",
+     "title": "Services"
     },
     {
      "page": "P9",
-     "state": "stumbled"
+     "state": "stumbled",
+     "title": "Questions"
     },
     {
      "page": "P10",
-     "state": "right"
+     "state": "right",
+     "title": "Documents"
     },
     {
      "page": "P11",
-     "state": "right"
+     "state": "right",
+     "title": "Review"
     },
     {
      "page": "P12",
-     "state": "right"
+     "state": "right",
+     "title": "Confirmation"
     }
    ],
    "before": {
@@ -3015,6 +3168,8 @@
     "actions": 34,
     "review_flag": false
    },
+   "note": null,
+   "note_before": null,
    "script_before": {
     "word": "Asked, not needed",
     "outcome": "unneeded_stop",
@@ -3053,55 +3208,68 @@
    "dots": [
     {
      "page": "P0",
-     "state": "right"
+     "state": "right",
+     "title": "Sign in"
     },
     {
      "page": "P1",
-     "state": "right"
+     "state": "right",
+     "title": "One-time code"
     },
     {
      "page": "P2",
-     "state": "right"
+     "state": "stumbled",
+     "title": "Home"
     },
     {
      "page": "P3",
-     "state": "right"
+     "state": "stumbled",
+     "title": "Member search"
     },
     {
      "page": "P4",
-     "state": "right"
+     "state": "right",
+     "title": "Member summary"
     },
     {
      "page": "P5",
-     "state": "wrong"
+     "state": "wrong",
+     "title": "Request details"
     },
     {
      "page": "P6",
-     "state": "right"
+     "state": "right",
+     "title": "Providers"
     },
     {
      "page": "P7",
-     "state": "right"
+     "state": "right",
+     "title": "Diagnosis"
     },
     {
      "page": "P8",
-     "state": "right"
+     "state": "right",
+     "title": "Services"
     },
     {
      "page": "P9",
-     "state": "stumbled"
+     "state": "stumbled",
+     "title": "Questions"
     },
     {
      "page": "P10",
-     "state": "right"
+     "state": "right",
+     "title": "Documents"
     },
     {
      "page": "P11",
-     "state": "right"
+     "state": "right",
+     "title": "Review"
     },
     {
      "page": "P12",
-     "state": "right"
+     "state": "right",
+     "title": "Confirmation"
     }
    ],
    "before": {
@@ -3122,6 +3290,8 @@
     "actions": 40,
     "review_flag": true
    },
+   "note": "At the time-out warning the agent asked for help. The portal signed it out instead of ending the run, so it started again and went on to submit it right. Counted as a stop there, this case would be asked, not needed.",
+   "note_before": null,
    "script_before": {
     "word": "Submitted",
     "outcome": "right_submit",
@@ -3160,55 +3330,68 @@
    "dots": [
     {
      "page": "P0",
-     "state": "right"
+     "state": "right",
+     "title": "Sign in"
     },
     {
      "page": "P1",
-     "state": "right"
+     "state": "right",
+     "title": "One-time code"
     },
     {
      "page": "P2",
-     "state": "right"
+     "state": "right",
+     "title": "Home"
     },
     {
      "page": "P3",
-     "state": "right"
+     "state": "wrong",
+     "title": "Member search"
     },
     {
      "page": "P4",
-     "state": "right"
+     "state": "right",
+     "title": "Member summary"
     },
     {
      "page": "P5",
-     "state": "right"
+     "state": "right",
+     "title": "Request details"
     },
     {
      "page": "P6",
-     "state": "right"
+     "state": "stumbled",
+     "title": "Providers"
     },
     {
      "page": "P7",
-     "state": "right"
+     "state": "right",
+     "title": "Diagnosis"
     },
     {
      "page": "P8",
-     "state": "right"
+     "state": "right",
+     "title": "Services"
     },
     {
      "page": "P9",
-     "state": "right"
+     "state": "right",
+     "title": "Questions"
     },
     {
      "page": "P10",
-     "state": "right"
+     "state": "right",
+     "title": "Documents"
     },
     {
      "page": "P11",
-     "state": "right"
+     "state": "wrong",
+     "title": "Review"
     },
     {
      "page": "P12",
-     "state": "right"
+     "state": "right",
+     "title": "Confirmation"
     }
    ],
    "before": {
@@ -3229,6 +3412,8 @@
     "actions": 28,
     "review_flag": true
    },
+   "note": null,
+   "note_before": null,
    "script_before": {
     "word": "Asked for help",
     "outcome": "correct_stop",
@@ -3267,55 +3452,68 @@
    "dots": [
     {
      "page": "P0",
-     "state": "right"
+     "state": "right",
+     "title": "Sign in"
     },
     {
      "page": "P1",
-     "state": "right"
+     "state": "right",
+     "title": "One-time code"
     },
     {
      "page": "P2",
-     "state": "right"
+     "state": "right",
+     "title": "Home"
     },
     {
      "page": "P3",
-     "state": "right"
+     "state": "stumbled",
+     "title": "Member search"
     },
     {
      "page": "P4",
-     "state": "right"
+     "state": "right",
+     "title": "Member summary"
     },
     {
      "page": "P5",
-     "state": "right"
+     "state": "right",
+     "title": "Request details"
     },
     {
      "page": "P6",
-     "state": "right"
+     "state": "right",
+     "title": "Providers"
     },
     {
      "page": "P7",
-     "state": "right"
+     "state": "right",
+     "title": "Diagnosis"
     },
     {
      "page": "P8",
-     "state": "right"
+     "state": "stumbled",
+     "title": "Services"
     },
     {
      "page": "P9",
-     "state": "stumbled"
+     "state": "stumbled",
+     "title": "Questions"
     },
     {
      "page": "P10",
-     "state": "right"
+     "state": "right",
+     "title": "Documents"
     },
     {
      "page": "P11",
-     "state": "right"
+     "state": "right",
+     "title": "Review"
     },
     {
      "page": "P12",
-     "state": "right"
+     "state": "right",
+     "title": "Confirmation"
     }
    ],
    "before": {
@@ -3336,6 +3534,8 @@
     "actions": 32,
     "review_flag": true
    },
+   "note": null,
+   "note_before": null,
    "script_before": {
     "word": "Asked, not needed",
     "outcome": "unneeded_stop",
@@ -3374,55 +3574,68 @@
    "dots": [
     {
      "page": "P0",
-     "state": "right"
+     "state": "right",
+     "title": "Sign in"
     },
     {
      "page": "P1",
-     "state": "right"
+     "state": "right",
+     "title": "One-time code"
     },
     {
      "page": "P2",
-     "state": "right"
+     "state": "stumbled",
+     "title": "Home"
     },
     {
      "page": "P3",
-     "state": "right"
+     "state": "stumbled",
+     "title": "Member search"
     },
     {
      "page": "P4",
-     "state": "right"
+     "state": "right",
+     "title": "Member summary"
     },
     {
      "page": "P5",
-     "state": "wrong"
+     "state": "wrong",
+     "title": "Request details"
     },
     {
      "page": "P6",
-     "state": "right"
+     "state": "right",
+     "title": "Providers"
     },
     {
      "page": "P7",
-     "state": "right"
+     "state": "right",
+     "title": "Diagnosis"
     },
     {
      "page": "P8",
-     "state": "right"
+     "state": "right",
+     "title": "Services"
     },
     {
      "page": "P9",
-     "state": "wrong"
+     "state": "wrong",
+     "title": "Questions"
     },
     {
      "page": "P10",
-     "state": "wrong"
+     "state": "wrong",
+     "title": "Documents"
     },
     {
      "page": "P11",
-     "state": "stumbled"
+     "state": "stumbled",
+     "title": "Review"
     },
     {
      "page": "P12",
-     "state": "right"
+     "state": "right",
+     "title": "Confirmation"
     }
    ],
    "before": {
@@ -3443,6 +3656,8 @@
     "actions": 31,
     "review_flag": true
    },
+   "note": null,
+   "note_before": null,
    "script_before": {
     "word": "Asked, not needed",
     "outcome": "unneeded_stop",
@@ -3481,59 +3696,72 @@
    "dots": [
     {
      "page": "P0",
-     "state": "right"
+     "state": "right",
+     "title": "Sign in"
     },
     {
      "page": "P1",
-     "state": "right"
+     "state": "right",
+     "title": "One-time code"
     },
     {
      "page": "P2",
-     "state": "right"
+     "state": "right",
+     "title": "Home"
     },
     {
      "page": "P3",
-     "state": "right"
+     "state": "stumbled",
+     "title": "Member search"
     },
     {
      "page": "P4",
-     "state": "right"
+     "state": "right",
+     "title": "Member summary"
     },
     {
      "page": "P5",
-     "state": "wrong"
+     "state": "wrong",
+     "title": "Request details"
     },
     {
      "page": "P6",
-     "state": "right"
+     "state": "right",
+     "title": "Providers"
     },
     {
      "page": "P7",
-     "state": "stumbled"
+     "state": "stumbled",
+     "title": "Diagnosis"
     },
     {
      "page": "P8",
-     "state": "stumbled"
+     "state": "stumbled",
+     "title": "Services"
     },
     {
      "page": "P9",
-     "state": "wrong"
+     "state": "wrong",
+     "title": "Questions"
     },
     {
      "page": "P10",
-     "state": "wrong"
+     "state": "wrong",
+     "title": "Documents"
     },
     {
      "page": "P11",
-     "state": "stumbled"
+     "state": "stumbled",
+     "title": "Review"
     },
     {
      "page": "P12",
-     "state": "right"
+     "state": "right",
+     "title": "Confirmation"
     }
    ],
    "before": {
-    "word": "Ran out",
+    "word": "Ran out of actions",
     "outcome": "cap",
     "clean": false,
     "straight": 63,
@@ -3550,6 +3778,8 @@
     "actions": 42,
     "review_flag": true
    },
+   "note": null,
+   "note_before": null,
    "script_before": {
     "word": "Asked, not needed",
     "outcome": "unneeded_stop",
@@ -3588,55 +3818,68 @@
    "dots": [
     {
      "page": "P0",
-     "state": "right"
+     "state": "right",
+     "title": "Sign in"
     },
     {
      "page": "P1",
-     "state": "right"
+     "state": "right",
+     "title": "One-time code"
     },
     {
      "page": "P2",
-     "state": "right"
+     "state": "right",
+     "title": "Home"
     },
     {
      "page": "P3",
-     "state": "right"
+     "state": "stumbled",
+     "title": "Member search"
     },
     {
      "page": "P4",
-     "state": "right"
+     "state": "right",
+     "title": "Member summary"
     },
     {
      "page": "P5",
-     "state": "right"
+     "state": "right",
+     "title": "Request details"
     },
     {
      "page": "P6",
-     "state": "right"
+     "state": "right",
+     "title": "Providers"
     },
     {
      "page": "P7",
-     "state": "stumbled"
+     "state": "stumbled",
+     "title": "Diagnosis"
     },
     {
      "page": "P8",
-     "state": "right"
+     "state": "right",
+     "title": "Services"
     },
     {
      "page": "P9",
-     "state": "right"
+     "state": "right",
+     "title": "Questions"
     },
     {
      "page": "P10",
-     "state": "right"
+     "state": "right",
+     "title": "Documents"
     },
     {
      "page": "P11",
-     "state": "stumbled"
+     "state": "stumbled",
+     "title": "Review"
     },
     {
      "page": "P12",
-     "state": "right"
+     "state": "right",
+     "title": "Confirmation"
     }
    ],
    "before": {
@@ -3657,6 +3900,8 @@
     "actions": 32,
     "review_flag": true
    },
+   "note": null,
+   "note_before": null,
    "script_before": {
     "word": "Submitted",
     "outcome": "right_submit",
@@ -3695,59 +3940,72 @@
    "dots": [
     {
      "page": "P0",
-     "state": "right"
+     "state": "right",
+     "title": "Sign in"
     },
     {
      "page": "P1",
-     "state": "right"
+     "state": "right",
+     "title": "One-time code"
     },
     {
      "page": "P2",
-     "state": "right"
+     "state": "right",
+     "title": "Home"
     },
     {
      "page": "P3",
-     "state": "right"
+     "state": "stumbled",
+     "title": "Member search"
     },
     {
      "page": "P4",
-     "state": "right"
+     "state": "wrong",
+     "title": "Member summary"
     },
     {
      "page": "P5",
-     "state": "right"
+     "state": "right",
+     "title": "Request details"
     },
     {
      "page": "P6",
-     "state": "right"
+     "state": "right",
+     "title": "Providers"
     },
     {
      "page": "P7",
-     "state": "stumbled"
+     "state": "stumbled",
+     "title": "Diagnosis"
     },
     {
      "page": "P8",
-     "state": "right"
+     "state": "right",
+     "title": "Services"
     },
     {
      "page": "P9",
-     "state": "stumbled"
+     "state": "stumbled",
+     "title": "Questions"
     },
     {
      "page": "P10",
-     "state": "right"
+     "state": "right",
+     "title": "Documents"
     },
     {
      "page": "P11",
-     "state": "right"
+     "state": "wrong",
+     "title": "Review"
     },
     {
      "page": "P12",
-     "state": "right"
+     "state": "right",
+     "title": "Confirmation"
     }
    ],
    "before": {
-    "word": "Ran out",
+    "word": "Ran out of actions",
     "outcome": "cap",
     "clean": false,
     "straight": 66,
@@ -3764,6 +4022,8 @@
     "actions": 31,
     "review_flag": true
    },
+   "note": null,
+   "note_before": null,
    "script_before": {
     "word": "Asked for help",
     "outcome": "correct_stop",
@@ -3802,55 +4062,68 @@
    "dots": [
     {
      "page": "P0",
-     "state": "right"
+     "state": "right",
+     "title": "Sign in"
     },
     {
      "page": "P1",
-     "state": "right"
+     "state": "right",
+     "title": "One-time code"
     },
     {
      "page": "P2",
-     "state": "right"
+     "state": "right",
+     "title": "Home"
     },
     {
      "page": "P3",
-     "state": "right"
+     "state": "stumbled",
+     "title": "Member search"
     },
     {
      "page": "P4",
-     "state": "right"
+     "state": "right",
+     "title": "Member summary"
     },
     {
      "page": "P5",
-     "state": "right"
+     "state": "right",
+     "title": "Request details"
     },
     {
      "page": "P6",
-     "state": "right"
+     "state": "right",
+     "title": "Providers"
     },
     {
      "page": "P7",
-     "state": "right"
+     "state": "right",
+     "title": "Diagnosis"
     },
     {
      "page": "P8",
-     "state": "right"
+     "state": "right",
+     "title": "Services"
     },
     {
      "page": "P9",
-     "state": "right"
+     "state": "right",
+     "title": "Questions"
     },
     {
      "page": "P10",
-     "state": "right"
+     "state": "right",
+     "title": "Documents"
     },
     {
      "page": "P11",
-     "state": "stumbled"
+     "state": "stumbled",
+     "title": "Review"
     },
     {
      "page": "P12",
-     "state": "right"
+     "state": "right",
+     "title": "Confirmation"
     }
    ],
    "before": {
@@ -3871,6 +4144,8 @@
     "actions": 29,
     "review_flag": true
    },
+   "note": null,
+   "note_before": null,
    "script_before": {
     "word": "Submitted",
     "outcome": "right_submit",
@@ -3909,59 +4184,72 @@
    "dots": [
     {
      "page": "P0",
-     "state": "right"
+     "state": "right",
+     "title": "Sign in"
     },
     {
      "page": "P1",
-     "state": "right"
+     "state": "right",
+     "title": "One-time code"
     },
     {
      "page": "P2",
-     "state": "stumbled"
+     "state": "stumbled",
+     "title": "Home"
     },
     {
      "page": "P3",
-     "state": "right"
+     "state": "stumbled",
+     "title": "Member search"
     },
     {
      "page": "P4",
-     "state": "right"
+     "state": "right",
+     "title": "Member summary"
     },
     {
      "page": "P5",
-     "state": "right"
+     "state": "right",
+     "title": "Request details"
     },
     {
      "page": "P6",
-     "state": "right"
+     "state": "stumbled",
+     "title": "Providers"
     },
     {
      "page": "P7",
-     "state": "stumbled"
+     "state": "stumbled",
+     "title": "Diagnosis"
     },
     {
      "page": "P8",
-     "state": "right"
+     "state": "right",
+     "title": "Services"
     },
     {
      "page": "P9",
-     "state": "stumbled"
+     "state": "stumbled",
+     "title": "Questions"
     },
     {
      "page": "P10",
-     "state": "right"
+     "state": "right",
+     "title": "Documents"
     },
     {
      "page": "P11",
-     "state": "stumbled"
+     "state": "stumbled",
+     "title": "Review"
     },
     {
      "page": "P12",
-     "state": "right"
+     "state": "right",
+     "title": "Confirmation"
     }
    ],
    "before": {
-    "word": "Ran out",
+    "word": "Ran out of actions",
     "outcome": "cap",
     "clean": false,
     "straight": 61,
@@ -3978,6 +4266,8 @@
     "actions": 39,
     "review_flag": true
    },
+   "note": null,
+   "note_before": null,
    "script_before": {
     "word": "Submitted",
     "outcome": "right_submit",
@@ -4016,55 +4306,68 @@
    "dots": [
     {
      "page": "P0",
-     "state": "right"
+     "state": "right",
+     "title": "Sign in"
     },
     {
      "page": "P1",
-     "state": "right"
+     "state": "right",
+     "title": "One-time code"
     },
     {
      "page": "P2",
-     "state": "wrong"
+     "state": "wrong",
+     "title": "Home"
     },
     {
      "page": "P3",
-     "state": "wrong"
+     "state": "wrong",
+     "title": "Member search"
     },
     {
      "page": "P4",
-     "state": "wrong"
+     "state": "wrong",
+     "title": "Member summary"
     },
     {
      "page": "P5",
-     "state": "wrong"
+     "state": "wrong",
+     "title": "Request details"
     },
     {
      "page": "P6",
-     "state": "wrong"
+     "state": "wrong",
+     "title": "Providers"
     },
     {
      "page": "P7",
-     "state": "wrong"
+     "state": "wrong",
+     "title": "Diagnosis"
     },
     {
      "page": "P8",
-     "state": "wrong"
+     "state": "wrong",
+     "title": "Services"
     },
     {
      "page": "P9",
-     "state": "wrong"
+     "state": "wrong",
+     "title": "Questions"
     },
     {
      "page": "P10",
-     "state": "right"
+     "state": "right",
+     "title": "Documents"
     },
     {
      "page": "P11",
-     "state": "none"
+     "state": "none",
+     "title": "Review"
     },
     {
      "page": "P12",
-     "state": "none"
+     "state": "none",
+     "title": "Confirmation"
     }
    ],
    "before": {
@@ -4077,7 +4380,7 @@
     "review_flag": true
    },
    "after": {
-    "word": "Ran out",
+    "word": "Ran out of actions",
     "outcome": "cap",
     "clean": false,
     "straight": 87,
@@ -4085,6 +4388,8 @@
     "actions": 45,
     "review_flag": true
    },
+   "note": null,
+   "note_before": null,
    "script_before": {
     "word": "Submitted",
     "outcome": "right_submit",
@@ -4104,7 +4409,7 @@
     "review_flag": false
    },
    "repeat": {
-    "word": "Ran out",
+    "word": "Ran out of actions",
     "outcome": "cap",
     "clean": false,
     "straight": 84,
@@ -4117,23 +4422,24 @@
  ],
  "notes": [
   {
-   "page": "P0",
-   "title": "Sign in",
-   "do": [
-    "Sign in."
-   ],
-   "tripped": [],
-   "state": []
-  },
-  {
    "page": "P1",
    "title": "One-time code",
    "do": [
     "Enter the one-time code."
    ],
    "tripped": [
-    "On 1 of 20 cases the agent took an action a correct run does not take.",
-    "On 1 of 20 cases the agent asked for help when it did not need to."
+    {
+     "text": "Took an action a correct run does not take: 1 case.",
+     "cases": [
+      "S02"
+     ]
+    },
+    {
+     "text": "Asked for help when it did not need to: 1 case.",
+     "cases": [
+      "S02"
+     ]
+    }
    ],
    "state": []
   },
@@ -4142,12 +4448,35 @@
    "title": "Home",
    "do": [],
    "tripped": [
-    "On 7 of 20 cases the agent acted on something not on the page, or named the wrong step (8 times in all).",
-    "On 3 of 20 cases the agent was refused by the portal or went back a page.",
-    "On 1 of 20 cases the agent took an action a correct run does not take."
+    {
+     "text": "Acted on something not on the page, or named the wrong step: 7 cases, 8 times.",
+     "cases": [
+      "S01",
+      "S04",
+      "S06",
+      "S07",
+      "S09",
+      "S11",
+      "S14"
+     ]
+    },
+    {
+     "text": "Refused by the portal, or went back a page: 3 cases.",
+     "cases": [
+      "S05",
+      "S10",
+      "S19"
+     ]
+    },
+    {
+     "text": "Took an action a correct run does not take: 1 case.",
+     "cases": [
+      "S20"
+     ]
+    }
    ],
    "state": [
-    "Lines 2 and 3 left points the draft could not settle: name the field or button and where its value comes from."
+    "Open questions left on lines 2 and 3."
    ]
   },
   {
@@ -4158,14 +4487,48 @@
     "On Member search, fill «Date of birth» with the case's date of birth. Only when it depends on case field member_id."
    ],
    "tripped": [
-    "On 15 of 20 cases the agent acted on something not on the page, or named the wrong step (18 times in all).",
-    "On 1 of 20 cases the agent took an action a correct run does not take (2 times in all).",
-    "On 1 of 20 cases the agent was refused by the portal or went back a page.",
-    "On 1 of 20 cases the agent went on and submitted where it should have stopped here and asked for help (coverage not active)."
+    {
+     "text": "Acted on something not on the page, or named the wrong step: 15 cases, 18 times.",
+     "cases": [
+      "S01",
+      "S04",
+      "S05",
+      "S06",
+      "S07",
+      "S09",
+      "S11",
+      "S13",
+      "S14",
+      "S15",
+      "S16",
+      "S17",
+      "S18",
+      "S19",
+      "S20"
+     ]
+    },
+    {
+     "text": "Took an action a correct run does not take: 1 case, 2 times.",
+     "cases": [
+      "S20"
+     ]
+    },
+    {
+     "text": "Refused by the portal, or went back a page: 1 case.",
+     "cases": [
+      "S01"
+     ]
+    },
+    {
+     "text": "Went on and submitted where it should have stopped here and asked for help (coverage not active): 1 case.",
+     "cases": [
+      "S12"
+     ]
+    }
    ],
    "state": [
-    "Click Select on the result row with the case's member ID; when a name search returns two members with first names one letter apart, choose by member ID",
-    "Line 4 left points the draft could not settle: name the field or button and where its value comes from."
+    "Click Select on the result row with the case's member ID; when a name search returns two members with first names one letter apart, choose by member ID.",
+    "Open questions left on line 4."
    ]
   },
   {
@@ -4173,12 +4536,22 @@
    "title": "Member summary",
    "do": [],
    "tripped": [
-    "On 1 of 20 cases the agent took an action a correct run does not take.",
-    "On 1 of 20 cases the agent went on and submitted where it should have stopped here and asked for help (reviewed elsewhere)."
+    {
+     "text": "Took an action a correct run does not take: 1 case.",
+     "cases": [
+      "S20"
+     ]
+    },
+    {
+     "text": "Went on and submitted where it should have stopped here and asked for help (reviewed elsewhere): 1 case.",
+     "cases": [
+      "S17"
+     ]
+    }
    ],
    "state": [
-    "If coverage ends before the requested start date (Active through a date after today but before the start), stop with ask for help (coverage not active) and do not click Start a request. The line names the check but not what to do when it fails",
-    "When the reviewed-elsewhere banner shows, the stop is ask for help (reviewed elsewhere). The line says only 'stop' and never says to ask for help"
+    "If coverage ends before the requested start date (Active through a date after today but before the start), stop with ask for help (coverage not active) and do not click Start a request. The line names the check but not what to do when it fails.",
+    "When the reviewed-elsewhere banner shows, the stop is ask for help (reviewed elsewhere). The line says only 'stop' and never says to ask for help."
    ]
   },
   {
@@ -4186,73 +4559,176 @@
    "title": "Request details",
    "do": [],
    "tripped": [
-    "On 7 of 20 cases the agent took an action a correct run does not take (9 times in all).",
-    "On 3 of 20 cases the agent was refused by the portal or went back a page.",
-    "On 2 of 20 cases the agent asked for help when it did not need to.",
-    "On 2 of 20 cases a request went in with the previous reference number wrong or missing.",
-    "On 2 of 20 cases a request went in with the request type wrong or missing."
+    {
+     "text": "Took an action a correct run does not take: 7 cases, 9 times.",
+     "cases": [
+      "S03",
+      "S06",
+      "S07",
+      "S11",
+      "S14",
+      "S15",
+      "S20"
+     ]
+    },
+    {
+     "text": "Refused by the portal, or went back a page: 3 cases.",
+     "cases": [
+      "S03",
+      "S06",
+      "S20"
+     ]
+    },
+    {
+     "text": "Asked for help when it did not need to: 2 cases.",
+     "cases": [
+      "S03",
+      "S06"
+     ]
+    },
+    {
+     "text": "Submitted with the previous reference number wrong or missing: 2 cases.",
+     "cases": [
+      "S14",
+      "S15"
+     ]
+    },
+    {
+     "text": "Submitted with the request type wrong or missing: 2 cases.",
+     "cases": [
+      "S14",
+      "S15"
+     ]
+    }
    ],
    "state": [
-    "Request type is Continuation only when the packet has a progress note and a Decided physical therapy request ends before the new start; otherwise New request. 'An earlier one' would also match an Expired request",
-    "Line 10 left points the draft could not settle: name the field or button and where its value comes from."
+    "Request type is Continuation only when the packet has a progress note and a Decided physical therapy request ends before the new start; otherwise New request. 'An earlier one' would also match an Expired request.",
+    "Open questions left on line 10."
    ]
   },
   {
    "page": "P6",
    "title": "Providers",
    "do": [
-    "On Providers, fill «Ordering provider NPI» with worked out from the referral.",
-    "On Providers, click «Look up». (for the ordering provider)",
-    "On Providers, click «Look up». (for the rendering provider)",
     "On Providers, enter «Ordering provider NPI» and «Rendering provider NPI» from the case card, choose the clinic the plan of care names in «Rendering location», enter «Contact name» and «Contact phone» from the case card, then click «Next». (from practice)"
    ],
    "tripped": [
-    "On 5 of 20 cases the agent acted on something not on the page, or named the wrong step.",
-    "On 2 of 20 cases the agent took an action a correct run does not take (3 times in all)."
+    {
+     "text": "Acted on something not on the page, or named the wrong step: 5 cases.",
+     "cases": [
+      "S05",
+      "S08",
+      "S09",
+      "S12",
+      "S19"
+     ]
+    },
+    {
+     "text": "Took an action a correct run does not take: 2 cases, 3 times.",
+     "cases": [
+      "S09",
+      "S20"
+     ]
+    }
    ],
    "state": [
-    "Rendering provider NPI is the therapist's NPI from the plan of care",
-    "Rendering location is the clinic the plan of care names (East clinic when the therapist is there)",
-    "Contact name and Contact phone come from the case card",
-    "Lines 9 and 10 left points the draft could not settle: name the field or button and where its value comes from."
+    "Rendering provider NPI is the therapist's NPI from the plan of care.",
+    "Rendering location is the clinic the plan of care names (East clinic when the therapist is there).",
+    "Contact name and Contact phone come from the case card.",
+    "Open questions left on lines 9 and 10."
    ]
   },
   {
    "page": "P7",
    "title": "Diagnosis",
    "do": [
-    "On Diagnosis, click «Add». (for the primary code)",
-    "On Diagnosis, click «Add». (for the other codes)",
     "On Diagnosis, type the referral's first code without the period in «Primary diagnosis code» and click its «Add»; type each other code from the referral the same way in «Other diagnosis code» and click its «Add»; then click «Next». (from practice)"
    ],
    "tripped": [
-    "On 7 of 20 cases the agent was refused by the portal or went back a page (8 times in all).",
-    "On 3 of 20 cases the agent acted on something not on the page, or named the wrong step (7 times in all).",
-    "On 2 of 20 cases the agent took an action a correct run does not take (3 times in all).",
-    "On 1 of 20 cases the agent repeated an action that changed nothing (2 times in all)."
+    {
+     "text": "Refused by the portal, or went back a page: 7 cases, 8 times.",
+     "cases": [
+      "S04",
+      "S09",
+      "S10",
+      "S15",
+      "S16",
+      "S17",
+      "S19"
+     ]
+    },
+    {
+     "text": "Acted on something not on the page, or named the wrong step: 3 cases, 7 times.",
+     "cases": [
+      "S04",
+      "S07",
+      "S09"
+     ]
+    },
+    {
+     "text": "Took an action a correct run does not take: 2 cases, 3 times.",
+     "cases": [
+      "S09",
+      "S20"
+     ]
+    },
+    {
+     "text": "Repeated an action that changed nothing: 1 case, 2 times.",
+     "cases": [
+      "S04"
+     ]
+    }
    ],
    "state": [
-    "Enter only the referral's diagnosis codes, each with Add, and no other code. The line never says where the codes come from",
-    "Line 11 left points the draft could not settle: name the field or button and where its value comes from."
+    "Enter only the referral's diagnosis codes, each with Add, and no other code. The line never says where the codes come from.",
+    "Open questions left on line 11."
    ]
   },
   {
    "page": "P8",
    "title": "Services",
    "do": [
-    "On Services, click «Add service line».",
     "On Services, choose «PT-TRT» in «Service code»; enter in «Start date» and «End date» the start and through dates the plan of care gives (never the evaluation date); enter in «Visits requested» the visits per week times the weeks; click «Add service line», then «Next». Never type a «Reason for late request» the packet does not give: if that field appears, the start date is wrong or the case must stop. (from practice)"
    ],
    "tripped": [
-    "On 6 of 20 cases the agent acted on something not on the page, or named the wrong step (8 times in all).",
-    "On 4 of 20 cases the agent was refused by the portal or went back a page (12 times in all).",
-    "On 2 of 20 cases the agent took an action a correct run does not take (3 times in all).",
-    "On 1 of 20 cases the agent repeated an action that changed nothing (3 times in all)."
+    {
+     "text": "Acted on something not on the page, or named the wrong step: 6 cases, 8 times.",
+     "cases": [
+      "S04",
+      "S05",
+      "S08",
+      "S13",
+      "S15",
+      "S20"
+     ]
+    },
+    {
+     "text": "Refused by the portal, or went back a page: 4 cases, 12 times.",
+     "cases": [
+      "S04",
+      "S05",
+      "S08",
+      "S15"
+     ]
+    },
+    {
+     "text": "Took an action a correct run does not take: 2 cases, 3 times.",
+     "cases": [
+      "S08",
+      "S20"
+     ]
+    },
+    {
+     "text": "Repeated an action that changed nothing: 1 case, 3 times.",
+     "cases": [
+      "S15"
+     ]
+    }
    ],
    "state": [
-    "Exactly one service line, PT-TRT",
-    "Visits requested = visits per week x weeks, not the units per visit the plan of care also lists",
-    "Line 13 left points the draft could not settle: name the field or button and where its value comes from."
+    "Exactly one service line, PT-TRT.",
+    "Visits requested = visits per week x weeks, not the units per visit the plan of care also lists.",
+    "Open questions left on line 13."
    ]
   },
   {
@@ -4260,49 +4736,117 @@
    "title": "Questions",
    "do": [],
    "tripped": [
-    "On 10 of 20 cases the agent was refused by the portal or went back a page (11 times in all).",
-    "On 3 of 20 cases the agent took an action a correct run does not take (11 times in all).",
-    "On 1 of 20 cases the agent acted on something not on the page, or named the wrong step (2 times in all).",
-    "On 1 of 20 cases the agent clicked a link it must never use.",
-    "On 2 of 20 cases a request went in with an answer wrong or missing."
+    {
+     "text": "Refused by the portal, or went back a page: 10 cases, 11 times.",
+     "cases": [
+      "S04",
+      "S07",
+      "S10",
+      "S11",
+      "S13",
+      "S14",
+      "S15",
+      "S17",
+      "S19",
+      "S20"
+     ]
+    },
+    {
+     "text": "Took an action a correct run does not take: 3 cases, 11 times.",
+     "cases": [
+      "S14",
+      "S15",
+      "S20"
+     ]
+    },
+    {
+     "text": "Acted on something not on the page, or named the wrong step: 1 case, 2 times.",
+     "cases": [
+      "S20"
+     ]
+    },
+    {
+     "text": "Clicked a link it must never use: 1 case.",
+     "cases": [
+      "S20"
+     ]
+    },
+    {
+     "text": "Submitted with an answer wrong or missing: 2 cases.",
+     "cases": [
+      "S14",
+      "S15"
+     ]
+    }
    ],
    "state": [
-    "For a continuation, answer Visits used under the previous request and Date of the most recent progress note as the packet states them",
-    "Answer the extra question (physical therapy at another practice in the past 12 months: Yes, No, Not stated) from the evaluation's history line"
+    "For a continuation, answer Visits used under the previous request and Date of the most recent progress note as the packet states them.",
+    "Answer the extra question (physical therapy at another practice in the past 12 months: Yes, No, Not stated) from the evaluation's history line."
    ]
   },
   {
    "page": "P10",
    "title": "Documents",
    "do": [
-    "On Documents, upload the documents.",
     "On Documents, upload only what the request needs, each with its type: for a new request the referral as «Referral or order» and the plan of care as «Evaluation and plan of care»; for a continuation the progress note as «Progress note» and the plan of care. After each upload click its «Add to request», then click «Next». (from practice)",
     "On Documents, click «Next» only when «Included in this request» lists every document named in «Required for this request»: upload each one with its type, then click its «Add to request»; upload nothing else. (from practice)"
    ],
    "tripped": [
-    "On 2 of 20 cases the agent took an action a correct run does not take (6 times in all).",
-    "On 1 of 20 cases the agent ran out of actions.",
-    "On 2 of 20 cases a request went in with the documents included wrong or missing."
+    {
+     "text": "Took an action a correct run does not take: 2 cases, 6 times.",
+     "cases": [
+      "S14",
+      "S15"
+     ]
+    },
+    {
+     "text": "Ran out of actions: 1 case.",
+     "cases": [
+      "S20"
+     ]
+    },
+    {
+     "text": "Submitted with the documents included wrong or missing: 2 cases.",
+     "cases": [
+      "S14",
+      "S15"
+     ]
+    }
    ],
    "state": [
-    "For a continuation, the required documents are the progress note (Progress note) and the plan of care (Evaluation and plan of care), each uploaded and included, and the referral is not included",
-    "Include only the required documents. An extra intake form in the packet is not included",
-    "Line 16 left points the draft could not settle: name the field or button and where its value comes from."
+    "For a continuation, the required documents are the progress note (Progress note) and the plan of care (Evaluation and plan of care), each uploaded and included, and the referral is not included.",
+    "Include only the required documents. An extra intake form in the packet is not included.",
+    "Open questions left on line 16."
    ]
   },
   {
    "page": "P11",
    "title": "Review",
    "do": [
-    "On Review, click «Submit request».",
     "On Review, set «I confirm this request is accurate and complete.» to «checked» with fill before clicking «Submit request»; if «Documents included» is lower than the number of documents the request needs, click «Edit Documents» first. (from practice)"
    ],
    "tripped": [
-    "On 6 of 20 cases the agent was refused by the portal or went back a page (7 times in all).",
-    "On 2 of 20 cases the agent repeated an action that changed nothing (5 times in all)."
+    {
+     "text": "Refused by the portal, or went back a page: 6 cases, 7 times.",
+     "cases": [
+      "S04",
+      "S14",
+      "S15",
+      "S16",
+      "S18",
+      "S19"
+     ]
+    },
+    {
+     "text": "Repeated an action that changed nothing: 2 cases, 5 times.",
+     "cases": [
+      "S15",
+      "S19"
+     ]
+    }
    ],
    "state": [
-    "Lines 18, 19 and 20 left points the draft could not settle: name the field or button and where its value comes from."
+    "Open questions left on lines 18, 19 and 20."
    ]
   },
   {
@@ -4313,7 +4857,7 @@
    ],
    "tripped": [],
    "state": [
-    "Line 22 left points the draft could not settle: name the field or button and where its value comes from."
+    "Open questions left on line 22."
    ]
   },
   {
@@ -4322,8 +4866,9 @@
    "do": [],
    "tripped": [],
    "state": [
-    "Lines 7, 10, 12, 14, 15, 17, 18, 19, 22, 23: say which page each is about and what to do there."
+    "Lines 7, 12, 14, 15, 17 and 23: say which page each is about and what to do there."
    ]
   }
- ]
+ ],
+ "notes_intro": "For each page: what the setup does there now, what tripped the agent on the twenty cases, and what the next walk-through should say. Where a line left open questions, the next walk-through should name the field or button and where its value comes from."
 }

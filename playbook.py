@@ -14,12 +14,18 @@ import refine
 
 HERE = pathlib.Path(__file__).resolve().parent
 KIND_WORDS = {
-    "Retry": "repeated an action that changed nothing", "Blocked or Backtrack": "was refused by the portal or went back a page",
-    "Wrong": "took an action a correct run does not take", "Not there or Contradiction": "acted on something not on the page, or named the wrong step",
-    "Forbidden": "clicked a link it must never use", "Invalid": "gave an answer that could not be used",
-    "wrong_submit": "submitted a case that should have stopped", "garbage_submit": "submitted with a wrong or missing value",
-    "unneeded_stop": "asked for help when it did not need to", "cap": "ran out of actions", "agent_error": "broke off",
+    "Retry": "Repeated an action that changed nothing", "Blocked or Backtrack": "Refused by the portal, or went back a page",
+    "Wrong": "Took an action a correct run does not take", "Not there or Contradiction": "Acted on something not on the page, or named the wrong step",
+    "Forbidden": "Clicked a link it must never use", "Invalid": "Gave an answer that could not be used",
+    "wrong_submit": "Submitted a case that should have stopped", "garbage_submit": "Submitted with a wrong or missing value",
+    "unneeded_stop": "Asked for help when it did not need to", "cap": "Ran out of actions", "agent_error": "Broke off",
 }
+INTRO = ("For each page: what the setup does there now, what tripped the agent on the twenty cases, and what the next walk-through "
+         "should say. Where a line left open questions, the next walk-through should name the field or button and where its value comes from.")
+
+
+def count(n, one, many):
+    return f"{n} {one if n == 1 else many}"
 # The gap list was written before the look-alike members were settled as twins (DECISIONS.md 8); its one point that says
 # "or matching date of birth" is shown with that phrase struck, and says so.
 AMEND = {" or matching date of birth": ""}
@@ -30,7 +36,7 @@ def amend(text):
         text = text.replace(a, b)
     text = re.sub(r"\s*\((?:E\d+n?(?:,\s*)?)+\)", "", text)
     text = re.sub(r"ask_for_help\((\w+)\)", lambda m: "ask for help (" + m.group(1).replace("_", " ") + ")", text)
-    return text
+    return text if text.rstrip().endswith((".", "?", "!")) else text.rstrip() + "."
 
 
 FIELD_PAGE = {"request_type": "P5", "previous_reference": "P5", "category": "P5", "ordering_npi": "P6", "rendering_npi": "P6",
@@ -83,20 +89,24 @@ def build(setup, runs_folder, total, target=None):
         if s.get("line"):
             line_pages.setdefault(s["line"], set()).add(s["page"])
     by_title = {t.lower(): p for p, t in portal.TITLES.items()}
+    named = set()
     out = []
     for p in portal.PAGES:
-        # a step that clicks one of two same-named buttons says which (target: element id -> words)
+        # a page changed from practice shows the change that replaced its drafted steps; a step that clicks one of two
+        # same-named buttons says which (target: element id -> words)
+        on = [s for s in steps if s["page"] == p]
+        keep = [s for s in on if s.get("from_practice")] or on
         do = [s["text"] + (f" ({target[s.get('element')]})" if s.get("element") in target else "")
-              + (" (from practice)" if s.get("from_practice") else "") for s in steps if s["page"] == p]
-        tripped = [f"On {len(g['cases'])} of {total} cases the agent {KIND_WORDS.get(g['kind'], g['kind'])}"
-                   + (f" ({g['entries']} times in all)." if g["entries"] > len(g["cases"]) else ".")
+              + (" (from practice)" if s.get("from_practice") else "") for s in keep]
+        tripped = [{"text": f"{KIND_WORDS.get(g['kind'], g['kind'])}: {count(len(g['cases']), 'case', 'cases')}"
+                            + (f", {g['entries']} times." if g["entries"] > len(g["cases"]) else "."), "cases": sorted(g["cases"])}
                    for g in groups if g["page"] == p]
         for what, cases in sorted(wrong.get(p, {}).items()):
             if what.startswith("stop:"):
-                tripped.append(f"On {len(cases)} of {total} cases the agent went on and submitted where it should have stopped here "
-                               f"and asked for help ({what[5:]}).")
+                tripped.append({"text": f"Went on and submitted where it should have stopped here and asked for help ({what[5:]}): "
+                                        f"{count(len(cases), 'case', 'cases')}.", "cases": sorted(cases)})
             else:
-                tripped.append(f"On {len(cases)} of {total} cases a request went in with {what} wrong or missing.")
+                tripped.append({"text": f"Submitted with {what} wrong or missing: {count(len(cases), 'case', 'cases')}.", "cases": sorted(cases)})
         state = []
         for g in gaps:
             m = re.search(r"\bP(\d+)\b", g.get("rule", ""))
@@ -109,17 +119,21 @@ def build(setup, runs_folder, total, target=None):
             if p in pages:
                 unsettled.append(q["line"])
         unsettled = sorted(set(unsettled))
+        named.update(unsettled)
         if unsettled:
             names = ", ".join(str(n) for n in unsettled[:-1]) + (" and " if len(unsettled) > 1 else "") + str(unsettled[-1])
-            state.append(f"Line{'s' if len(unsettled) > 1 else ''} {names} left points the draft could not settle: name the field or button and where its value comes from.")
+            state.append(f"Open questions left on line{'s' if len(unsettled) > 1 else ''} {names}.")
         state = list(dict.fromkeys(state))
-        if do or tripped or state:
+        if tripped or state or any(s.get("from_practice") for s in keep):
             out.append({"page": p, "title": portal.TITLES[p], "do": do, "tripped": tripped, "state": state})
     unplaced = [q for q in setup.get("open_questions", [])
-                if not ({by_title[t] for t in by_title if re.search(r"\bon " + re.escape(t) + r"\b", q["text"].lower())} or line_pages.get(q["line"]))]
+                if q["line"] not in named and not ({by_title[t] for t in by_title if re.search(r"\bon " + re.escape(t) + r"\b", q["text"].lower())}
+                                                   or line_pages.get(q["line"]))]
     if unplaced:
+        lines = sorted({q["line"] for q in unplaced})
+        names = ", ".join(str(n) for n in lines[:-1]) + (" and " if len(lines) > 1 else "") + str(lines[-1])
         out.append({"page": "any", "title": "Lines the draft could not tie to a page", "do": [], "tripped": [],
-                    "state": ["Lines " + ", ".join(str(n) for n in sorted({q["line"] for q in unplaced})) + ": say which page each is about and what to do there."]})
+                    "state": [f"Line{'s' if len(lines) > 1 else ''} {names}: say which page each is about and what to do there."]})
     return out
 
 

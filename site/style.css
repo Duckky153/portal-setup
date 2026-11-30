@@ -39,11 +39,12 @@ h2 { font: 400 var(--s-l)/1.25 var(--serif); letter-spacing: -0.02em; }
 .top { display: flex; align-items: baseline; gap: 18px; padding: 7px var(--gut); }
 .top .name { font-weight: 575; }
 .top .tag { color: var(--muted); font-size: var(--s-s); }
-.top .code { margin-left: auto; font-weight: 575; }
+.top .how { margin-left: auto; font-weight: 575; }
+.top .code { font-weight: 575; }
 
 /* band */
 .band { background: var(--midnight); color: var(--white); }
-.band-in { padding: 9px var(--gut) 38px; }
+.band-in { padding: 16px var(--gut) 38px; }
 .band h1 { font: 400 var(--s-xl)/1.05 var(--serif); letter-spacing: -0.035em; }
 .band p { margin: 2px 0 6px; font-size: var(--s-l); color: var(--on-dark); max-width: 60em; }
 .numbers { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: var(--gut); }
@@ -69,7 +70,7 @@ h2 { font: 400 var(--s-l)/1.25 var(--serif); letter-spacing: -0.02em; }
 .row { display: grid; grid-template-columns: 128px minmax(0, 1fr) auto; gap: 12px; padding: 3px 0; border-bottom: 1px solid var(--vanilla); align-items: baseline; }
 .row.changed { margin-left: -13px; padding-left: 10px; border-left: 3px solid var(--grape); }
 .row .page { font-weight: 575; }
-.row .acts { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.row .acts { min-width: 0; }
 .row .lines { color: var(--muted); font-size: var(--s-s); white-space: nowrap; }
 .row .from { color: var(--grape); font-size: var(--s-s); }
 .facts { margin: 8px 0 0; display: grid; gap: 2px; }
@@ -94,7 +95,7 @@ button.lrow[aria-pressed="true"] { background: var(--grape-wash); box-shadow: in
 .dot.wrong { border-radius: 0; background: linear-gradient(45deg, transparent 40%, var(--midnight) 40% 60%, transparent 60%),
   linear-gradient(-45deg, transparent 40%, var(--midnight) 40% 60%, transparent 60%); }
 .dot.asked { background: var(--grape); }
-.dot.none { box-shadow: inset 0 0 0 1.5px var(--faint); }
+.dot.none { box-shadow: inset 0 0 0 1.5px #8F8593; }
 .res { display: flex; align-items: center; gap: 7px; white-space: nowrap; min-width: 0; }
 .res .word { overflow: hidden; text-overflow: ellipsis; }
 .res .clean { color: var(--muted); font-size: var(--s-s); }
@@ -168,7 +169,7 @@ pre.pagetext { white-space: pre-wrap; font: 13px/1.4 ui-monospace, Menlo, monosp
   .numgroup { border-top: 0; }
   .num .value { font-size: 32px; }
   .grid { grid-template-columns: 1fr; margin: -28px 8px 0; padding: 12px 10px; gap: 24px; }
-  .right { order: -1; }
+  .grid > .right { order: -1; }
   .lrow { grid-template-columns: 30px minmax(0, 1fr) 112px 112px; gap: 8px; }
   .lrow .dots, .lrow.head .h-dots { display: none; }
   .row { grid-template-columns: 104px minmax(0, 1fr); }
@@ -199,3 +200,45 @@ details.okpage[open] > summary::before { content: ""; }
 .panel ol.list { list-style: none; padding-left: 0; }
 @media (max-width: 760px) { .num .value small { white-space: normal; } }
 @media (max-width: 760px) { .act { grid-template-columns: minmax(0, 1fr); } .act .verdict { white-space: normal; } }
+
+/* final review: wrapping, widths, states */
+.nw { white-space: nowrap; }
+.top, .band-in, .grid { max-width: 1520px; }
+.top, .band-in { margin-left: auto; margin-right: auto; }
+.grid { margin-left: auto; margin-right: auto; }
+.num .value small.was::before { content: " \00B7  "; }
+.num button:hover .label, .num button[aria-pressed="true"] .label { color: var(--white); text-decoration: underline; text-underline-offset: 3px; }
+.num button[aria-pressed="true"] .value { color: var(--lilac); }
+details.okpage > summary { font-size: var(--s-m); }
+.panel b { font-weight: 575; }
+.changes h2 .mark { display: inline-block; width: 3px; height: 0.9em; background: var(--grape); margin-right: 8px; vertical-align: -1px; }
+.casenote, .stopnote { margin: 0 0 8px; padding-left: 10px; border-left: 3px solid var(--grape); font-size: var(--s-s); }
+.stopnote { margin: 2px 0 4px; font-weight: 575; }
+/* below 1360 the "before" note under a band number takes its own line */
+@media (max-width: 1359px) {
+  .num .value small.was { display: block; white-space: normal; margin-top: 3px; }
+  .num .value small.was::before { content: ""; }
+}
+/* below 1280 the page stacks: band numbers in full-width rows, then the runs, then the setup and its panels */
+@media (max-width: 1279px) {
+  .numbers { grid-template-columns: 1fr; gap: 0; }
+  .numgroup.three { border-top: 0; }
+  .grid { grid-template-columns: minmax(0, 1fr); gap: 24px; }
+  .grid > .right { order: -1; }
+  .panel, .panel.runscroll { max-height: none; -webkit-mask-image: none; mask-image: none; }
+}
+@media (max-width: 760px) {
+  .lrow { padding: 7px 0; }
+  .tabs button { padding: 8px 0; }
+}
+.band p.script { max-width: none; }
+h2[tabindex="-1"]:focus { outline: none; }
+@media (max-width: 760px) {
+  .top { flex-wrap: wrap; gap: 4px 14px; }
+  .top .tag { display: none; }
+}
+.act .verdict { white-space: normal; align-items: flex-start; }
+@media (min-width: 761px) { .act .verdict { max-width: 16em; justify-self: end; } }
+.act .verdict .dot { margin-top: 4px; }
+.panel { position: relative; }
+.num .label { text-decoration: underline dotted rgba(208, 184, 255, 0.55); text-underline-offset: 3px; }

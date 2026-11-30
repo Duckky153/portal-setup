@@ -59,9 +59,27 @@ class Page(unittest.TestCase):
         self.assertGreater(seen, 0)
 
     def test_notes_name_the_button_on_their_own(self):
-        setup = json.loads((ROOT / "setups/setup-v3c.json").read_text())
+        # the drafted setup (no change from practice yet) still shows its own steps on Providers
+        setup = json.loads((ROOT / "setups/setup-v1.json").read_text())
         do = [d for n in playbook.build(setup, None, 0) if n["page"] == "P6" for d in n["do"]]
         self.assertIn("On Providers, click «Look up». (for the rendering provider)", do)
+
+    def test_notes_show_the_change_in_place_of_drafted_steps(self):
+        p6 = [n for n in self.data["notes"] if n["page"] == "P6"][0]
+        self.assertTrue(all(d.endswith("(from practice)") for d in p6["do"]))
+
+    def test_missed_stops_and_lost_requests_are_marked(self):
+        def acts(cid):
+            return [a for n in self.cases[cid]["after"] for a in n["actions"]]
+        for cid in ("S12", "S17"):
+            self.assertTrue(any(a.get("missed_stop") for a in acts(cid)), cid)
+            self.assertTrue(any(n.get("stop_here") for n in self.cases[cid]["after"]), cid)
+            self.assertIn("wrong", [d["state"] for d in [c for c in self.data["cases"] if c["id"] == cid][0]["dots"]])
+        for cid in ("S07", "S11"):
+            self.assertTrue(any(a.get("lost_help") for a in acts(cid)), cid)
+        right = [n for n in self.data["band"]["numbers"] if n["id"] == "right"][0]
+        self.assertIn("10 of 20 ended right", right["note"])
+        self.assertTrue(any(a.get("expected_category") for a in acts("S08")))
 
 
 if __name__ == "__main__":

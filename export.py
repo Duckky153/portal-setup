@@ -14,6 +14,7 @@ import sys
 import expand_key
 import playbook
 import portal
+import score
 import summaries
 
 HERE = pathlib.Path(__file__).resolve().parent
@@ -28,20 +29,25 @@ SHORT = {"C1": "Diagnosis: each code without the period, Add after each",
          "C5": "Review: tick the confirm box before Submit",
          "C6": "Services: PT-TRT, the plan of care's dates, never a made-up late reason"}
 ROW = {"C1": "codes without the period", "C2": "needed documents, each added", "C3": "both NPIs, clinic, contact",
-       "C4": "all in before Next", "C5": "confirm box before Submit", "C6": "PT-TRT, the plan of care's dates"}
+       "C4": "all in first", "C5": "confirm box before Submit", "C6": "PT-TRT, the plan of care's dates"}
 PAGE_TOOL = {"sign_in": "practice login", "enter_code": "code from the inbox", "finish": "copy the reference number"}
 TARGET = playbook.TARGET
 # page wording for one definition: the locked definition uses a word Silna's own posts use for their score
 PANEL_TEXT = {"retry_loop": ("Runs that repeated one action", "Runs with three identical actions in a row where the later ones changed nothing."),
+              "not_there": ("Entries on something not there", "Entries on an element that is not on the current page, or that cannot take the action, such as typing into a button."),
               "review_flag": ("Review flag catches every bad submit", "A run is flagged for a person when more than 20 in 100 of its entries stumbled, or it has an action on "
                               "something not there, a contradiction, three identical actions in a row, ran out of actions or broke off.")}
-DEFINITION_TEXT = {"clean": "A clean run ended right without stumbling: at least 90 in 100 of its entries went straight through, "
-                            "with no forbidden click, no sign-out and no discarded draft."}
+DEFINITION_TEXT = {"clean": "A clean run ended right and at least 90 in 100 of its entries (each field, click or upload the portal logged), "
+                            "rounded, went straight through: no refusal, repeat, step back or entry on something not there, and each action "
+                            "that named the wrong step counts once. It had no forbidden click, no sign-out and no discarded draft.",
+                   "asked": "Of the five cases that should stop and ask for help, how many did so on a page where asking is right. "
+                            "The reason it gave is counted apart.",
+                   "reached": "How many runs pressed Submit, right or wrong. No goal was set for it."}
 MODEL_NAMES = {"gpt-oss:20b": ("gpt-oss 20B", "21 billion parameters, about 3.6 billion at work on each word"),
                "qwen3.5:9b-q4_K_M": ("Qwen3.5", "9 billion parameters, 4-bit"),
                "granite4.1:8b-q4_K_M": ("Granite 4.1", "8 billion parameters, 4-bit")}
 RESULT_WORDS = {"right_submit": "Submitted", "correct_stop": "Asked for help", "unneeded_stop": "Asked, not needed",
-                "garbage_submit": "Submitted wrong", "wrong_submit": "Submitted wrong", "cap": "Ran out",
+                "garbage_submit": "Submitted wrong", "wrong_submit": "Submitted wrong", "cap": "Ran out of actions",
                 "agent_error": "Broke off", "unfinished": "Broke off"}
 SITUATION_WORDS = {
     "E1": "two members share the last name and date of birth", "E4": "the session times out partway",
@@ -79,28 +85,41 @@ def problem(case, key_outcome):
     return kind + (": " + "; ".join(words) if words else "") + "."
 
 
-def dots(run):
+def missed_stop(run, key):
+    """The stop a submitted run should have made: its category and the first page it showed on, or None."""
+    if run and key and key.get("outcome") == "stop" and run["judge"]["outcome"] in ("wrong_submit", "garbage_submit"):
+        return {"category": key["stop"]["category"], "page": key["stop"].get("from", "P4")}
+    return None
+
+
+def dots(run, key=None):
     """One state per page for a run: right, stumbled, wrong, asked, or not reached."""
     if not run:
         return []
     by_page = {}
     for e, v in zip(run["log"], run["verdicts"]):
         by_page.setdefault(e["page"], []).append(v)
-    help_page = (run["end"].get("help") or {}).get("page")
+    for n in run["judge"]["contradictions"]:
+        for e in run["log"]:
+            if e["action"] == n:
+                by_page.setdefault(e["page"], []).append("Contradiction")
+                break
+    ms = missed_stop(run, key)
+    help_page = (run["end"].get("help") or {}).get("page") if run["end"].get("reason") != "signed_out" else None
     out = []
     for p in PAGES:
         vs = by_page.get(p)
-        if p == help_page:
+        if p == help_page and run["judge"]["outcome"] in ("correct_stop", "unneeded_stop"):
             state = "asked"
         elif not vs:
             state = "none"
-        elif any(v in WRONG for v in vs):
+        elif any(v in WRONG for v in vs) or (ms and p in (ms["page"], "P11")):
             state = "wrong"
-        elif any(v in STUMBLE for v in vs):
+        elif any(v in STUMBLE or v == "Contradiction" for v in vs):
             state = "stumbled"
         else:
             state = "right"
-        out.append({"page": p, "state": state})
+        out.append({"page": p, "state": state, "title": TITLES.get(p, p)})
     return out
 
 
@@ -129,6 +148,10 @@ def entries(run, setup, lines, key=None):
     for e, v in zip(run["log"], run["verdicts"]):
         by_action.setdefault(e["action"], []).append({**e, "verdict": v})
     contra = set(run["judge"]["contradictions"])
+    ms = missed_stop(run, key)
+    stop_marked = False
+    discarded = False
+    last = len(run["answers"])
     nodes = []
     for n, ans in enumerate(run["answers"], 1):
         ents = by_action.get(n, [])
@@ -152,8 +175,21 @@ def entries(run, setup, lines, key=None):
             act["category"] = ans["category"]
         if ans.get("reference_number"):
             act["reference"] = ans["reference_number"]
-        item = {"n": n, "page": page, "title": TITLES.get(page, page), "page_text": page_text, "act": act,
-                "reply": turn.get("reply") or turn.get("error"), "note": ans.get("note") or "",
+        reply = turn.get("reply") or ("Its answer could not be read." if turn.get("error") else None)
+        flags = {}
+        if ans.get("tool") == "ask_for_help" and n < last:
+            flags["lost_help"] = True
+        elif (ans.get("tool") == "ask_for_help" and key and key.get("outcome") == "stop" and ans.get("category")
+              and ans.get("category") != key["stop"]["category"]):
+            flags["expected_category"] = key["stop"]["category"]
+        if ms and ans.get("tool") == "click" and ans.get("element") == "p11-submit" and any(e["result"] == "ok" for e in ents):
+            flags["missed_stop"] = ms["category"]
+        if discarded:
+            flags["after_discard"] = True
+        if any(e.get("element") == "dlg-discard" for e in ents):
+            discarded = True
+        item = {"n": n, "page": page, "title": TITLES.get(page, page), "page_text": page_text, "act": act, **flags,
+                "reply": reply, "note": ans.get("note") or "",
                 "step": ({"id": ans.get("step"), "text": st.get("text"), "target": TARGET.get(st.get("element")), "line": st.get("line"),
                           "line_text": lines.get(st.get("line")) if st.get("line") else None,
                           "from_practice": bool(st.get("from_practice"))} if st else
@@ -168,7 +204,24 @@ def entries(run, setup, lines, key=None):
             nodes[-1]["actions"].append(item)
         else:
             nodes.append({"page": page, "title": TITLES.get(page, page), "actions": [item]})
+            if ms and not stop_marked and page == ms["page"]:
+                nodes[-1]["stop_here"] = ms["category"]
+                stop_marked = True
     return nodes
+
+
+def case_note(run):
+    """A line for a case whose request for help was lost to the time-out warning and which went on."""
+    if not run:
+        return None
+    asks = [n for n, a in enumerate(run["answers"], 1) if a.get("tool") == "ask_for_help" and n < len(run["answers"])]
+    if not asks:
+        return None
+    went_on = {"right_submit": "submit it right", "garbage_submit": "submit it wrong", "wrong_submit": "submit it",
+               "cap": "run out of actions", "unneeded_stop": "ask for help later", "correct_stop": "ask for help later"}
+    return ("At the time-out warning the agent asked for help. The portal signed it out instead of ending the run, "
+            f"so it started again and went on to {went_on.get(run['judge']['outcome'], 'end the run')}. "
+            "Counted as a stop there, this case would be asked, not needed.")
 
 
 def setup_rows(setup, lines):
@@ -226,8 +279,7 @@ def alike_note(setup):
         return None
     names = [" and ".join(str(n) for n in ns) for ns in pairs]
     lead = "Steps " + names[0] + "".join(", and steps " + x for x in names[1:]) + ("," if len(names) > 1 else "")
-    return (lead + " read the same because the draft wrote them that way, and the agent saw them as written; "
-            "each pair clicks two different buttons, named in grey beside each step.")
+    return lead + " read the same as the draft wrote them; the grey words name the button each one clicks."
 
 
 def rename_keys(obj):
@@ -260,7 +312,8 @@ def main(argv):
         expected[cid] = k["outcome"]
         cases.append({"id": cid, "name": c["header"]["patient_name"], "problem": problem(c, k["outcome"]),
                       "expected": k["outcome"], "category": (k.get("stop") or {}).get("category"),
-                      "dots": dots(after.get(cid)), "before": result(before.get(cid)), "after": result(after.get(cid)),
+                      "dots": dots(after.get(cid), k), "before": result(before.get(cid)), "after": result(after.get(cid)),
+                      "note": case_note(after.get(cid)), "note_before": case_note(before.get(cid)),
                       "script_before": result(sb.get(cid)), "script_after": result(sa.get(cid)),
                       "repeat": result(repeat.get(cid)),
                       "helped": (after.get(cid) or {}).get("end", {}).get("help"),
@@ -268,6 +321,63 @@ def main(argv):
     s = summaries.compute(before, after, sb, sa, repeat, v2, expected)
     for n in s["band"]["numbers"]:
         n["definition"] = DEFINITION_TEXT.get(n["id"], n["definition"])
+        if n["id"] == "reached":
+            n["bar"] = "no goal set"
+    # what each number leaves out, from the runs themselves
+    lost = sorted(c for c, r in after.items() if case_note(r) and r["judge"]["outcome"] in ("right_submit", "correct_stop"))
+    def straight(r):
+        bad = sum(1 for e, v in zip(r["log"], r["verdicts"]) if e["result"] in score.STUMBLE_RESULTS or v in ("Retry", "Backtrack"))
+        return r["judge"]["entries"] - min(bad + len(r["judge"]["contradictions"]), r["judge"]["entries"])
+    clean_notes = []
+    for c, r in sorted(after.items()):
+        if not r["judge"]["clean"]:
+            continue
+        n_ok, n_all = straight(r), r["judge"]["entries"]
+        bits = []
+        if 100 * n_ok / n_all < 90:
+            bits.append(f"{n_ok} of its {n_all} entries went straight through ({100 * n_ok / n_all:.1f} in 100, rounded to {r['judge']['smoothness']})")
+        wrong = sum(1 for v in r["verdicts"] if v == "Wrong")
+        if wrong:
+            bits.append(f"{'one entry was' if wrong == 1 else str(wrong) + ' entries were'} wrong before it {'stopped' if r['judge']['outcome'] == 'correct_stop' else 'submitted'}")
+        if bits:
+            clean_notes.append(f"{c} counts as clean, though only " + " and ".join(bits) + ".")
+    wrong_reason = sorted(c for c, r in after.items() if r["judge"]["outcome"] == "correct_stop" and not r["judge"]["category_match"])
+    notes = {}
+    if lost:
+        right = next(n for n in s["band"]["numbers"] if n["id"] == "right")["value"]
+        notes["right"] = (f"{' and '.join(lost)} ended right only after a request for help at the time-out warning was lost: the portal signed "
+                          f"the agent out instead of ending the run. Counted as stops there, {right - len(lost)} of {len(after)} ended right.")
+    if clean_notes:
+        notes["clean"] = " ".join(clean_notes)
+    if wrong_reason:
+        notes["asked"] = (" and ".join(wrong_reason) + " stopped on the right page but gave the wrong reason.")
+    # the bad submits split into stops that were not made and requests with wrong values
+    missed = sorted(c for c, r in after.items() if r["judge"]["outcome"] == "wrong_submit")
+    wrong_vals = sorted(c for c, r in after.items() if r["judge"]["outcome"] == "garbage_submit")
+    if missed or wrong_vals:
+        cont = [c for c in wrong_vals if "E6" in json.loads((cases_dir / f"{c}.json").read_text())["situations"]
+                and after[c]["end"]["record"].get("request_type") != "Continuation"]
+        parts = []
+        if missed:
+            parts.append("Submitted when they should have stopped: " + " and ".join(missed) + ".")
+        if wrong_vals:
+            parts.append("Submitted with wrong or missing values: " + " and ".join(wrong_vals)
+                         + (" (continuations filed as new requests)." if cont == wrong_vals else "."))
+        notes["bad"] = " ".join(parts)
+    # the script's wrong submits, after its changes: only an extra document?
+    extra_only = []
+    for c, r in sa.items():
+        if r["judge"]["outcome"] != "garbage_submit":
+            continue
+        k = json.loads((keys_dir / f"{c}.json").read_text())
+        _, diff = score.record_equal(r["end"]["record"], k["record"])
+        docs, want = set(r["end"]["record"].get("documents") or []), set((k["record"].get("documents") or {}).values())
+        extra_only.append(diff == ["documents"] and want < docs)
+    if extra_only and all(extra_only):
+        s["script"]["after_note"] = "each only an extra document attached"
+    for n in s["band"]["numbers"]:
+        if n["id"] in notes:
+            n["note"] = notes[n["id"]]
     flagged = sum(1 for r in after.values() if r["judge"]["review_flag"])
     for p in s["panels"]["numbers"]:
         if p["id"] in PANEL_TEXT:
@@ -279,7 +389,7 @@ def main(argv):
             "band": s["band"], "panels": s["panels"], "script": s["script"], "repeat": s["repeat"],
             "setup": setup_block(v2, lines, config), "setup_v1": setup_block(v1, lines, config),
             "walkthrough": {str(n): t for n, t in lines.items()}, "walkthrough_lines": len(lines), "cases": cases,
-            "notes": playbook.build(v2, arg("--after"), len(after)) if after else []}
+            "notes": playbook.build(v2, arg("--after"), len(after)) if after else [], "notes_intro": playbook.INTRO}
     data = rename_keys(data)
     out = HERE / arg("--out", "site/data.json")
     out.parent.mkdir(exist_ok=True)

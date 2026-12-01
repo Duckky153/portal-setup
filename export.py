@@ -28,20 +28,26 @@ SHORT = {"C1": "Diagnosis: each code without the period, Add after each",
          "C4": "Documents: Next only when every required document is included",
          "C5": "Review: tick the confirm box before Submit",
          "C6": "Services: PT-TRT, the plan of care's dates, never a made-up late reason"}
-ROW = {"C1": "codes without the period", "C2": "needed documents, each added", "C3": "both NPIs, clinic, contact",
-       "C4": "all in first", "C5": "confirm box before Submit", "C6": "PT-TRT, the plan of care's dates"}
+ROW = {"C1": "codes without the period", "C2": "needed documents only, each added", "C3": "both NPIs, clinic, contact",
+       "C4": "all before Next", "C5": "confirm box before Submit", "C6": "PT-TRT, the plan of care's dates"}
 PAGE_TOOL = {"sign_in": "practice login", "enter_code": "code from the inbox", "finish": "copy the reference number"}
 TARGET = playbook.TARGET
 # page wording for one definition: the locked definition uses a word Silna's own posts use for their score
-PANEL_TEXT = {"retry_loop": ("Runs that repeated one action", "Runs with three identical actions in a row where the later ones changed nothing."),
-              "not_there": ("Entries on something not there", "Entries on an element that is not on the current page, or that cannot take the action, such as typing into a button."),
-              "review_flag": ("Review flag catches every bad submit", "A run is flagged for a person when more than 20 in 100 of its entries stumbled, or it has an action on "
+PANEL_TEXT = {"retry_loop": ("Runs that repeated one action 3 times in a row", "Runs with three identical actions in a row where the later ones changed nothing."),
+              "not_there": ("Entries on a field or button not on the page", "Entries on an element that is not on the current page, or that cannot take the action, such as typing into a button."),
+              "median_actions_right": ("Median share of actions right", None),
+              "contradictions": ("Actions that named a step from another page or action type", None),
+              "none_share": ("Actions that named no setup step", None),
+              "review_flag": ("Flag for a person caught every wrong submit", "A run is flagged for a person when more than 20 in 100 of its entries stumbled, or it has an action on "
                               "something not there, a contradiction, three identical actions in a row, ran out of actions or broke off.")}
-DEFINITION_TEXT = {"clean": "A clean run ended right and at least 90 in 100 of its entries (each field, click or upload the portal logged), "
-                            "rounded, went straight through: no refusal, repeat, step back or entry on something not there, and each action "
-                            "that named the wrong step counts once. It had no forbidden click, no sign-out and no discarded draft.",
-                   "asked": "Of the five cases that should stop and ask for help, how many did so on a page where asking is right. "
-                            "The reason it gave is counted apart.",
+DEFINITION_TEXT = {"bad": "A wrong submit is a request submitted with a wrong or missing value, or submitted when the case should have stopped.",
+                   "right": "Right means: a case that should be submitted was submitted with every value the answer key expects, or a case "
+                            "that should stop asked for help on a page where asking is right.",
+                   "clean": "Clean: the run ended right, and at least 90 in 100 of its entries (fields, clicks and uploads the portal logged; "
+                            "rounded) went through the first time, with no refusal, repeat, step back or entry on something not on the page. "
+                            "Each action that named the wrong step counts as one miss. No forbidden click, no sign-out, no discarded draft.",
+                   "asked": "Of the 5 cases that should stop and ask for help, how many asked on a page where asking is right. "
+                            "Whether the reason was right is counted separately.",
                    "reached": "How many runs pressed Submit, right or wrong. No goal was set for it."}
 MODEL_NAMES = {"gpt-oss:20b": ("gpt-oss 20B", "21 billion parameters, about 3.6 billion at work on each word"),
                "qwen3.5:9b-q4_K_M": ("Qwen3.5", "9 billion parameters, 4-bit"),
@@ -219,9 +225,9 @@ def case_note(run):
         return None
     went_on = {"right_submit": "submit it right", "garbage_submit": "submit it wrong", "wrong_submit": "submit it",
                "cap": "run out of actions", "unneeded_stop": "ask for help later", "correct_stop": "ask for help later"}
-    return ("At the time-out warning the agent asked for help. The portal signed it out instead of ending the run, "
-            f"so it started again and went on to {went_on.get(run['judge']['outcome'], 'end the run')}. "
-            "Counted as a stop there, this case would be asked, not needed.")
+    return ("The agent asked for help at the time-out warning, but the portal signed it out instead of ending the run. "
+            f"It started again and went on to {went_on.get(run['judge']['outcome'], 'end the run')}. "
+            "Counted as a stop there, this case would be \u201casked, not needed\u201d.")
 
 
 def setup_rows(setup, lines):
@@ -279,7 +285,7 @@ def alike_note(setup):
         return None
     names = [" and ".join(str(n) for n in ns) for ns in pairs]
     lead = "Steps " + names[0] + "".join(", and steps " + x for x in names[1:]) + ("," if len(names) > 1 else "")
-    return lead + " read the same as the draft wrote them; the grey words name the button each one clicks."
+    return "Steps 1 to 13 are the draft's own words; the grey words say which button a step clicks."
 
 
 def rename_keys(obj):
@@ -322,7 +328,14 @@ def main(argv):
     for n in s["band"]["numbers"]:
         n["definition"] = DEFINITION_TEXT.get(n["id"], n["definition"])
         if n["id"] == "reached":
-            n["bar"] = "no goal set"
+            n["bar"] = ""
+        if n["id"] == "bad":
+            n["label"] = "Submitted wrong"
+    # the band's sentence names who did what
+    a_right = next(n for n in s["band"]["numbers"] if n["id"] == "right")
+    a_bad = next(n for n in s["band"]["numbers"] if n["id"] == "bad")
+    s["band"]["sentence"] = (f"After {s['band']['changes']} changes from practice runs, the agent got {a_right['value']} of {a_right['of']} "
+                             f"cases right and submitted {a_bad['value']} wrong.")
     # what each number leaves out, from the runs themselves
     lost = sorted(c for c, r in after.items() if case_note(r) and r["judge"]["outcome"] in ("right_submit", "correct_stop"))
     def straight(r):
@@ -345,8 +358,8 @@ def main(argv):
     notes = {}
     if lost:
         right = next(n for n in s["band"]["numbers"] if n["id"] == "right")["value"]
-        notes["right"] = (f"{' and '.join(lost)} ended right only after a request for help at the time-out warning was lost: the portal signed "
-                          f"the agent out instead of ending the run. Counted as stops there, {right - len(lost)} of {len(after)} ended right.")
+        notes["right"] = (f"{' and '.join(lost)} count as right only because the portal lost their request for help at the time-out warning: "
+                          f"it signed the agent out instead of ending the run. Counting those requests as stops, {right - len(lost)} of {len(after)} ended right.")
     if clean_notes:
         notes["clean"] = " ".join(clean_notes)
     if wrong_reason:
@@ -381,7 +394,13 @@ def main(argv):
     flagged = sum(1 for r in after.values() if r["judge"]["review_flag"])
     for p in s["panels"]["numbers"]:
         if p["id"] in PANEL_TEXT:
-            p["label"], p["definition"] = PANEL_TEXT[p["id"]]
+            label, definition = PANEL_TEXT[p["id"]]
+            p["label"] = label
+            p["definition"] = definition or p["definition"]
+        if p["id"] == "review_flag":
+            p["bar"] = "every wrong submit"
+        if p["id"] == "median_actions_right" and isinstance(p["value"], (int, float)):
+            p["value"], p["bar"] = f"{p['value']:g}%", p["bar"] + "%"
         # a flag that catches every bad submit by flagging nearly every run is not a clean win: say how many it flagged
         if p["id"] == "review_flag" and p["value"] == "yes":
             p["value"] = f"yes, but it flagged {flagged} of {len(after)} runs"

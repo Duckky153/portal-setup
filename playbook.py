@@ -15,13 +15,13 @@ import refine
 HERE = pathlib.Path(__file__).resolve().parent
 KIND_WORDS = {
     "Retry": "Repeated an action that changed nothing", "Blocked or Backtrack": "Refused by the portal, or went back a page",
-    "Wrong": "Took an action a correct run does not take", "Not there or Contradiction": "Acted on something not on the page, or named the wrong step",
+    "Wrong": "Took an extra action", "Not there or Contradiction": "Acted on something not on the page, or named the wrong step",
     "Forbidden": "Clicked a link it must never use", "Invalid": "Gave an answer that could not be used",
     "wrong_submit": "Submitted a case that should have stopped", "garbage_submit": "Submitted with a wrong or missing value",
     "unneeded_stop": "Asked for help when it did not need to", "cap": "Ran out of actions", "agent_error": "Broke off",
 }
-INTRO = ("For each page: what the setup does there now, what tripped the agent on the twenty cases, and what the next walk-through "
-         "should say. Where a line left open questions, the next walk-through should name the field or button and where its value comes from.")
+INTRO = ("Where a walk-through line left open questions (listed in Every step), the next walk-through should name the field or button "
+         "and where its value comes from.")
 
 
 def count(n, one, many):
@@ -120,9 +120,7 @@ def build(setup, runs_folder, total, target=None):
                 unsettled.append(q["line"])
         unsettled = sorted(set(unsettled))
         named.update(unsettled)
-        if unsettled:
-            names = ", ".join(str(n) for n in unsettled[:-1]) + (" and " if len(unsettled) > 1 else "") + str(unsettled[-1])
-            state.append(f"Open questions left on line{'s' if len(unsettled) > 1 else ''} {names}.")
+        # the open-question lines per page are listed in Every step; the notes keep only the lines no page names
         state = list(dict.fromkeys(state))
         if tripped or state or any(s.get("from_practice") for s in keep):
             out.append({"page": p, "title": portal.TITLES[p], "do": do, "tripped": tripped, "state": state})

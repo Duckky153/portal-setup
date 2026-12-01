@@ -44,7 +44,7 @@ class Page(unittest.TestCase):
         self.assertEqual(steps["S07"]["target"], "for the rendering provider")
         self.assertEqual(steps["S08"]["target"], "for the primary code")
         self.assertEqual(steps["S09"]["target"], "for the other codes")
-        self.assertTrue(self.data["setup"]["alike"].startswith("Steps 6 and 7, and steps 8 and 9,"))
+        self.assertIn("grey words say which button", self.data["setup"]["alike"])
 
     def test_run_clicks_name_the_button_clicked(self):
         seen = 0

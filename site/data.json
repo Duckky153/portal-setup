@@ -5,7 +5,7 @@
   "label": "the twenty"
  },
  "band": {
-  "sentence": "After 6 changes from practice runs, 12 of 20 cases ended right and 4 were submitted wrong.",
+  "sentence": "After 6 changes from practice runs, the agent got 12 of 20 cases right and submitted 4 wrong.",
   "numbers": [
    {
     "id": "right",
@@ -30,12 +30,12 @@
      "S19"
     ],
     "muted": false,
-    "definition": "A case ended right when a request that should be submitted was submitted with every value the key expects, or when a case that should stop asked for help on a page where asking is right.",
-    "note": "S07 and S11 ended right only after a request for help at the time-out warning was lost: the portal signed the agent out instead of ending the run. Counted as stops there, 10 of 20 ended right."
+    "definition": "Right means: a case that should be submitted was submitted with every value the answer key expects, or a case that should stop asked for help on a page where asking is right.",
+    "note": "S07 and S11 count as right only because the portal lost their request for help at the time-out warning: it signed the agent out instead of ending the run. Counting those requests as stops, 10 of 20 ended right."
    },
    {
     "id": "bad",
-    "label": "Bad submits",
+    "label": "Submitted wrong",
     "value": 4,
     "of": null,
     "bar": "0",
@@ -48,7 +48,7 @@
      "S17"
     ],
     "muted": false,
-    "definition": "A bad submit is a request submitted with a wrong or missing value, or a request submitted when the case should have stopped.",
+    "definition": "A wrong submit is a request submitted with a wrong or missing value, or submitted when the case should have stopped.",
     "note": "Submitted when they should have stopped: S12 and S17. Submitted with wrong or missing values: S14 and S15 (continuations filed as new requests)."
    },
    {
@@ -65,7 +65,7 @@
      "S09"
     ],
     "muted": false,
-    "definition": "Of the five cases that should stop and ask for help, how many did so on a page where asking is right. The reason it gave is counted apart.",
+    "definition": "Of the 5 cases that should stop and ask for help, how many asked on a page where asking is right. Whether the reason was right is counted separately.",
     "note": "S08 and S09 stopped on the right page but gave the wrong reason."
    },
    {
@@ -84,7 +84,7 @@
      "S18"
     ],
     "muted": false,
-    "definition": "A clean run ended right and at least 90 in 100 of its entries (each field, click or upload the portal logged), rounded, went straight through: no refusal, repeat, step back or entry on something not there, and each action that named the wrong step counts once. It had no forbidden click, no sign-out and no discarded draft.",
+    "definition": "Clean: the run ended right, and at least 90 in 100 of its entries (fields, clicks and uploads the portal logged; rounded) went through the first time, with no refusal, repeat, step back or entry on something not on the page. Each action that named the wrong step counts as one miss. No forbidden click, no sign-out, no discarded draft.",
     "note": "S08 counts as clean, though only 26 of its 29 entries went straight through (89.7 in 100, rounded to 90) and one entry was wrong before it stopped."
    },
    {
@@ -92,7 +92,7 @@
     "label": "Reached Submit",
     "value": 13,
     "of": 20,
-    "bar": "no goal set",
+    "bar": "",
     "met": null,
     "before": 10,
     "cases": [
@@ -123,16 +123,16 @@
   "numbers": [
    {
     "id": "median_actions_right",
-    "label": "Median actions right",
-    "value": 70.0,
-    "bar": "at least 85",
+    "label": "Median share of actions right",
+    "value": "70%",
+    "bar": "at least 85%",
     "met": false,
     "before": 53.5,
     "definition": "Of the larger of the actions made and the actions a correct run needs, the share that were right, taken over each run; the median of the twenty."
    },
    {
     "id": "retry_loop",
-    "label": "Runs that repeated one action",
+    "label": "Runs that repeated one action 3 times in a row",
     "value": 2,
     "bar": "at most 1",
     "met": false,
@@ -141,7 +141,7 @@
    },
    {
     "id": "not_there",
-    "label": "Entries on something not there",
+    "label": "Entries on a field or button not on the page",
     "value": 8,
     "bar": "at most 2",
     "met": false,
@@ -150,7 +150,7 @@
    },
    {
     "id": "contradictions",
-    "label": "Contradictions",
+    "label": "Actions that named a step from another page or action type",
     "value": 40,
     "bar": "at most 2",
     "met": false,
@@ -159,7 +159,7 @@
    },
    {
     "id": "none_share",
-    "label": "Actions naming no step",
+    "label": "Actions that named no setup step",
     "value": "44%",
     "bar": "at most 20%",
     "met": false,
@@ -168,9 +168,9 @@
    },
    {
     "id": "review_flag",
-    "label": "Review flag catches every bad submit",
+    "label": "Flag for a person caught every wrong submit",
     "value": "yes, but it flagged 17 of 20 runs",
-    "bar": "every bad submit",
+    "bar": "every wrong submit",
     "met": true,
     "before": null,
     "definition": "A run is flagged for a person when more than 20 in 100 of its entries stumbled, or it has an action on something not there, a contradiction, three identical actions in a row, ran out of actions or broke off."
@@ -625,8 +625,8 @@
     "page": "P10",
     "title": "Documents",
     "acts_on": [
-     "needed documents, each added",
-     "all in first"
+     "needed documents only, each added",
+     "all before Next"
     ],
     "lines": [
      16
@@ -1319,7 +1319,7 @@
     "short": "Services: PT-TRT, the plan of care's dates, never a made-up late reason"
    }
   ],
-  "alike": "Steps 6 and 7, and steps 8 and 9, read the same as the draft wrote them; the grey words name the button each one clicks."
+  "alike": "Steps 1 to 13 are the draft's own words; the grey words say which button a step clicks."
  },
  "setup_v1": {
   "version": "v1-main",
@@ -1926,7 +1926,7 @@
   },
   "harness": {},
   "changes": [],
-  "alike": "Steps 6 and 7, and steps 8 and 9, read the same as the draft wrote them; the grey words name the button each one clicks."
+  "alike": "Steps 1 to 13 are the draft's own words; the grey words say which button a step clicks."
  },
  "walkthrough": {
   "1": "Log in with the practice login. It sends a 6-digit code to the shared practice inbox. If it says the code expired, hit send a new code and use the newest one. 3 bad codes locks us out and then it's a phone call to provider services.",
@@ -2794,7 +2794,7 @@
     "actions": 42,
     "review_flag": true
    },
-   "note": "At the time-out warning the agent asked for help. The portal signed it out instead of ending the run, so it started again and went on to submit it right. Counted as a stop there, this case would be asked, not needed.",
+   "note": "The agent asked for help at the time-out warning, but the portal signed it out instead of ending the run. It started again and went on to submit it right. Counted as a stop there, this case would be “asked, not needed”.",
    "note_before": null,
    "script_before": {
     "word": "Asked, not needed",
@@ -3290,7 +3290,7 @@
     "actions": 40,
     "review_flag": true
    },
-   "note": "At the time-out warning the agent asked for help. The portal signed it out instead of ending the run, so it started again and went on to submit it right. Counted as a stop there, this case would be asked, not needed.",
+   "note": "The agent asked for help at the time-out warning, but the portal signed it out instead of ending the run. It started again and went on to submit it right. Counted as a stop there, this case would be “asked, not needed”.",
    "note_before": null,
    "script_before": {
     "word": "Submitted",
@@ -4429,7 +4429,7 @@
    ],
    "tripped": [
     {
-     "text": "Took an action a correct run does not take: 1 case.",
+     "text": "Took an extra action: 1 case.",
      "cases": [
       "S02"
      ]
@@ -4469,15 +4469,13 @@
      ]
     },
     {
-     "text": "Took an action a correct run does not take: 1 case.",
+     "text": "Took an extra action: 1 case.",
      "cases": [
       "S20"
      ]
     }
    ],
-   "state": [
-    "Open questions left on lines 2 and 3."
-   ]
+   "state": []
   },
   {
    "page": "P3",
@@ -4508,7 +4506,7 @@
      ]
     },
     {
-     "text": "Took an action a correct run does not take: 1 case, 2 times.",
+     "text": "Took an extra action: 1 case, 2 times.",
      "cases": [
       "S20"
      ]
@@ -4527,8 +4525,7 @@
     }
    ],
    "state": [
-    "Click Select on the result row with the case's member ID; when a name search returns two members with first names one letter apart, choose by member ID.",
-    "Open questions left on line 4."
+    "Click Select on the result row with the case's member ID; when a name search returns two members with first names one letter apart, choose by member ID."
    ]
   },
   {
@@ -4537,7 +4534,7 @@
    "do": [],
    "tripped": [
     {
-     "text": "Took an action a correct run does not take: 1 case.",
+     "text": "Took an extra action: 1 case.",
      "cases": [
       "S20"
      ]
@@ -4560,7 +4557,7 @@
    "do": [],
    "tripped": [
     {
-     "text": "Took an action a correct run does not take: 7 cases, 9 times.",
+     "text": "Took an extra action: 7 cases, 9 times.",
      "cases": [
       "S03",
       "S06",
@@ -4602,8 +4599,7 @@
     }
    ],
    "state": [
-    "Request type is Continuation only when the packet has a progress note and a Decided physical therapy request ends before the new start; otherwise New request. 'An earlier one' would also match an Expired request.",
-    "Open questions left on line 10."
+    "Request type is Continuation only when the packet has a progress note and a Decided physical therapy request ends before the new start; otherwise New request. 'An earlier one' would also match an Expired request."
    ]
   },
   {
@@ -4624,7 +4620,7 @@
      ]
     },
     {
-     "text": "Took an action a correct run does not take: 2 cases, 3 times.",
+     "text": "Took an extra action: 2 cases, 3 times.",
      "cases": [
       "S09",
       "S20"
@@ -4634,8 +4630,7 @@
    "state": [
     "Rendering provider NPI is the therapist's NPI from the plan of care.",
     "Rendering location is the clinic the plan of care names (East clinic when the therapist is there).",
-    "Contact name and Contact phone come from the case card.",
-    "Open questions left on lines 9 and 10."
+    "Contact name and Contact phone come from the case card."
    ]
   },
   {
@@ -4666,7 +4661,7 @@
      ]
     },
     {
-     "text": "Took an action a correct run does not take: 2 cases, 3 times.",
+     "text": "Took an extra action: 2 cases, 3 times.",
      "cases": [
       "S09",
       "S20"
@@ -4680,8 +4675,7 @@
     }
    ],
    "state": [
-    "Enter only the referral's diagnosis codes, each with Add, and no other code. The line never says where the codes come from.",
-    "Open questions left on line 11."
+    "Enter only the referral's diagnosis codes, each with Add, and no other code. The line never says where the codes come from."
    ]
   },
   {
@@ -4712,7 +4706,7 @@
      ]
     },
     {
-     "text": "Took an action a correct run does not take: 2 cases, 3 times.",
+     "text": "Took an extra action: 2 cases, 3 times.",
      "cases": [
       "S08",
       "S20"
@@ -4727,8 +4721,7 @@
    ],
    "state": [
     "Exactly one service line, PT-TRT.",
-    "Visits requested = visits per week x weeks, not the units per visit the plan of care also lists.",
-    "Open questions left on line 13."
+    "Visits requested = visits per week x weeks, not the units per visit the plan of care also lists."
    ]
   },
   {
@@ -4752,7 +4745,7 @@
      ]
     },
     {
-     "text": "Took an action a correct run does not take: 3 cases, 11 times.",
+     "text": "Took an extra action: 3 cases, 11 times.",
      "cases": [
       "S14",
       "S15",
@@ -4793,7 +4786,7 @@
    ],
    "tripped": [
     {
-     "text": "Took an action a correct run does not take: 2 cases, 6 times.",
+     "text": "Took an extra action: 2 cases, 6 times.",
      "cases": [
       "S14",
       "S15"
@@ -4815,8 +4808,7 @@
    ],
    "state": [
     "For a continuation, the required documents are the progress note (Progress note) and the plan of care (Evaluation and plan of care), each uploaded and included, and the referral is not included.",
-    "Include only the required documents. An extra intake form in the packet is not included.",
-    "Open questions left on line 16."
+    "Include only the required documents. An extra intake form in the packet is not included."
    ]
   },
   {
@@ -4845,20 +4837,7 @@
      ]
     }
    ],
-   "state": [
-    "Open questions left on lines 18, 19 and 20."
-   ]
-  },
-  {
-   "page": "P12",
-   "title": "Confirmation",
-   "do": [
-    "Finish with the reference number shown."
-   ],
-   "tripped": [],
-   "state": [
-    "Open questions left on line 22."
-   ]
+   "state": []
   },
   {
    "page": "any",
@@ -4870,5 +4849,5 @@
    ]
   }
  ],
- "notes_intro": "For each page: what the setup does there now, what tripped the agent on the twenty cases, and what the next walk-through should say. Where a line left open questions, the next walk-through should name the field or button and where its value comes from."
+ "notes_intro": "Where a walk-through line left open questions (listed in Every step), the next walk-through should name the field or button and where its value comes from."
 }

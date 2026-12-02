@@ -21,29 +21,22 @@
 
   function band() {
     // "made-up" never breaks across lines
-    $("headline").innerHTML = esc(D.meta.headline).replace("made-up", '<span class="nw">made-up</span>');
-    $("sentence").textContent = D.band.sentence;
+    var r0 = D.band.numbers[0], b0 = D.band.numbers[1];
+    $("headline").innerHTML = esc("An AI agent filing physical therapy prior authorizations got " + r0.value + " of " + r0.of + " made-up cases right.")
+      .replace("made-up", '<span class="nw">made-up</span>');
     var sc = D.script && D.script.before;
-    var sa = D.script && D.script.after;
-    var better = sc && sc.right >= D.band.numbers[0].value && sc.bad <= D.band.numbers[1].value;
-    if (sc) $("script").textContent = "A plain script built from the same walk-through, with no AI" + (better ? ", did better" : "") + ": " + sc.right + " of " + sc.total +
-      " right, " + (sc.bad === 0 ? "none" : sc.bad) + " submitted wrong." + (sa ? "\nAfter its own changes the script got " + sa.right + " right and " + sa.bad + " submitted wrong" +
-      (D.script.after_note ? ", " + D.script.after_note : "") + "." : "");
+    var better = sc && sc.right >= r0.value && sc.bad <= b0.value;
+    $("sentence").textContent = sc ? "A plain script with no AI did " + (better ? "better" : "differently") + ": " + sc.right + " right, " +
+      (sc.bad === 0 ? "none" : sc.bad) + " submitted wrong." : D.band.sentence;
+    var three = D.band.numbers.filter(function (n) { return n.id === "right" || n.id === "bad" || n.id === "asked"; });
     var cell = function (n) {
-      // the progress on the two headline numbers; the others keep their before value in their panel
-      var was = (n.id === "right" || n.id === "bad") && n.before != null && n.before !== n.value ? n.before + " before the changes" : "";
-      if (n.id === "asked" && D.band.stops) was = D.band.right_reason + " with the right reason";
-      if (n.id === "clean") was = "right, 9 in 10 entries first time";
-      var of = n.of != null ? (n.id === "asked" ? " of the " + n.of + " that should stop" : " of " + n.of) : "";
-      var v = n.value + (of ? '<small class="of' + (n.id === "asked" ? " long" : "") + '">' + esc(of) + "</small>" : "") + (was ? '<small class="was">' + esc(was) + "</small>" : "");
-      var bar = n.muted ? n.bar : "Goal: " + n.bar;
-      return '<div class="num' + (n.muted ? " muted" : "") + '"><button data-num="' + n.id + '" aria-pressed="false" aria-label="' + esc(n.label) + ', open the details">' +
-        '<span class="label">' + esc(n.label) + "</span>" + '<span class="value">' + v + "</span>" +
-        '<span class="bar">' + esc(bar) + (n.met === false ? ' <span class="nw">· <b class="missed">missed</b></span>' : "") + "</span></button></div>";
+      var of = n.of != null ? (n.id === "asked" ? " of " + n.of + " needed" : " of " + n.of) : "";
+      return '<div class="num"><button data-num="' + n.id + '" aria-pressed="false" aria-label="' + esc(n.label) + ', open the details">' +
+        '<span class="label">' + esc(n.label) + "</span>" + '<span class="value">' + n.value + (of ? "<small>" + esc(of) + "</small>" : "") + "</span></button></div>";
     };
-    var ns = D.band.numbers;
-    $("numbers").innerHTML = '<div class="numgroup two">' + ns.slice(0, 2).map(cell).join("") + '</div><div class="numgroup three">' +
-      ns.slice(2).map(cell).join("") + "</div>";
+    var missed = three.filter(function (n) { return n.met === false; }).length;
+    $("numbers").innerHTML = three.map(cell).join("") +
+      (missed ? '<p class="goals">' + (missed === three.length ? "All three goals were missed." : missed + " of the goals were missed.") + "</p>" : "");
   }
 
   function setupView() {
@@ -52,33 +45,32 @@
       return '<div class="row' + (r.changed ? " changed" : "") + '"><span class="page">' + esc(r.title) + '</span><span class="acts">' +
         esc(r.acts_on.join("; ")) + "</span></div>";
     }).join("");
-    $("left").innerHTML = '<div class="head"><h2 tabindex="-1">The agent\'s setup, from a ' + D.walkthrough_lines + '-line walk-through</h2><button class="link" data-open="setup"><a>Every step</a></button></div>' +
-      '<div class="rows">' + rows + "</div>" + '<p class="key"><span class="bar" aria-hidden="true"></span>Purple bar: changed in practice</p>' +
-      '<dl class="facts"><div><dt>Open questions</dt><dd><button class="link" data-open="questions"><a>' + s.open_questions.length + " open questions on " + s.open_question_lines.length + " walk-through lines</a></button></dd></div>" +
-      "</dl>" +
-      '<div class="changes" id="changes"></div>';
+    $("setup").innerHTML = '<div class="head"><h2>The agent\'s setup, from a ' + D.walkthrough_lines + '-line walk-through</h2><button class="link" data-open="setup"><a>Every step</a></button></div>' +
+      '<div class="rows">' + rows + "</div>" + '<p class="key"><span class="bar" aria-hidden="true"></span>Purple bar: changed in practice. ' +
+      '<button class="link" data-open="questions"><a>' + s.open_questions.length + " open questions on " + s.open_question_lines.length + " walk-through lines</a></button></p>";
     changes();
   }
 
   var SHAPE = { right_submit: "right", correct_stop: "asked", garbage_submit: "wrong", wrong_submit: "wrong", unneeded_stop: "blank", cap: "blank" };
   function resultCell(r, cls) {
     if (!r) return '<span class="res ' + cls + '">no run</span>';
-    return '<span class="res ' + cls + '"><span class="dot ' + (SHAPE[r.outcome] || "stumbled") + '"></span><span class="word">' + esc(r.word) + "</span>" +
-      (r.clean ? '<span class="clean">clean</span>' : "") + "</span>";
+    return '<span class="res ' + cls + '"><span class="dot ' + (SHAPE[r.outcome] || "blank") + '"></span><span class="word">' + esc(r.word) + "</span></span>";
   }
 
+  var SHOWN = 8, showAll = false;
   function ledger() {
-    var head = '<div class="lrow head" aria-hidden="true"><span></span><span>Case</span><span>Before changes</span>' +
-      '<span>After changes</span><span class="h-dots">After, by page</span></div>';
-    $("ledger").innerHTML = head + D.cases.map(function (c) {
-      var dots = c.dots.map(function (d) { return '<span class="dot ' + d.state + '" title="' + esc(d.title || d.page) + '"></span>'; }).join("");
-      return '<button class="lrow" data-case="' + c.id + '" aria-pressed="false" aria-label="' + esc(c.id + ", " + c.name + ": before, " + (c.before ? c.before.word : "no run") +
-        "; after, " + (c.after ? c.after.word : "no run")) + '"><span class="id">' + c.id + '</span><span class="who">' +
-        esc(c.name) + "</span>" + resultCell(c.before, "before") + resultCell(c.after, "after") + '<span class="dots">' + dots + "</span></button>";
+    var head = '<div class="lrow head" aria-hidden="true"><span>Case</span><span class="should">Right move</span><span>Before the 6 changes</span><span>After the 6 changes</span></div>';
+    var rows = D.cases.map(function (c, i) {
+      return '<button class="lrow' + (i >= SHOWN && !showAll ? " rest" : "") + '" data-case="' + c.id + '" aria-pressed="false" aria-label="' +
+        esc(c.id + ", " + c.name + ": before, " + (c.before ? c.before.word : "no run") + "; after, " + (c.after ? c.after.word : "no run")) + '">' +
+        '<span class="who"><span class="id">' + c.id + "</span> " + esc(c.name) + "</span>" +
+        '<span class="should">' + (c.expected === "submit" ? "Submit" : "Stop") + "</span>" + resultCell(c.before, "before") + resultCell(c.after, "after") + "</button>";
     }).join("");
-    $("legend").innerHTML = '<span><span class="dot right"></span>right</span><span class="k-stumbled"><span class="dot stumbled"></span>stumbled</span>' +
-      '<span><span class="dot wrong"></span>wrong</span><span><span class="dot asked"></span>asked for help</span><span class="k-none"><span class="dot none"></span>not reached</span>' +
-      "<span>clean: right, 9 in 10 entries first time</span>";
+    var more = D.cases.length > SHOWN ? '<button class="link more" id="more"><a>' + (showAll ? "Show the first " + SHOWN : "Show all " + D.cases.length + " cases") + "</a></button>" : "";
+    $("ledger").innerHTML = head + rows + more;
+    $("legend").innerHTML = '<span><span class="dot right"></span>right</span><span><span class="dot wrong"></span>submitted wrong</span><span><span class="dot asked"></span>asked for help</span>';
+    var m = $("more");
+    if (m) m.addEventListener("click", function (e) { e.stopPropagation(); showAll = !showAll; ledger(); });
   }
 
   function changes() {
@@ -178,8 +170,7 @@
   function fit() {
     var p = $("left").querySelector(".panel");
     if (!p) return;
-    if (stacked()) { p.style.maxHeight = ""; return; }
-    p.style.maxHeight = Math.max(200, window.innerHeight - p.getBoundingClientRect().top - 12) + "px";
+    p.style.maxHeight = "";
   }
 
   function focusHead() {
@@ -197,6 +188,7 @@
   }
 
   function openCase(id, tab) {
+    openDrawer();
     var c = D.cases.filter(function (x) { return x.id === id; })[0];
     if (!c) return;
     current = { kind: "case", id: id };
@@ -205,10 +197,11 @@
     var show = function (runs) {
       var t = tab || "after";
       var note = t === "after" ? c.note : c.note_before;
-      $("left").innerHTML = '<div class="head"><h2 tabindex="-1">' + esc(c.id) + " · " + esc(c.name) + '</h2><button class="link" data-close><a>Close</a></button></div>' +
+      // the case's name, what it should do, any note and the tabs stay pinned at the top of the drawer
+      $("left").innerHTML = '<div class="dhead"><div class="head"><h2 tabindex="-1">' + esc(c.id) + " · " + esc(c.name) + '</h2><button class="link" data-close><a>Close</a></button></div>' +
         '<p class="problem">' + esc(c.problem) + "</p>" + (note ? '<p class="casenote">' + esc(note) + "</p>" : "") +
         '<div class="tabs" role="tablist"><button role="tab" data-tab="before" aria-selected="' + (t === "before") + '">Before: ' + esc(c.before ? c.before.word : "no run") +
-        '</button><button role="tab" data-tab="after" aria-selected="' + (t === "after") + '">After: ' + esc(c.after ? c.after.word : "no run") + "</button></div>" +
+        '</button><button role="tab" data-tab="after" aria-selected="' + (t === "after") + '">After: ' + esc(c.after ? c.after.word : "no run") + "</button></div></div>" +
         '<div class="panel runscroll">' + runView(runs[t]) + "</div>";
       // open at the first page that went wrong or asked for help, or else (unless the run is clean) the first that
       // stumbled; on a wide screen the problem and the tabs stay in view, on a narrow one the page scrolls there
@@ -217,10 +210,10 @@
       var first = panel && (panel.querySelector(".node.wrong, .node.asked") || (!(res && res.clean) && panel.querySelector(".node:not(.right)")));
       focusHead();
       if (tab) { var sel = document.querySelector('.tabs [data-tab="' + t + '"]'); if (sel) sel.focus({ preventScroll: true }); }
-      var phone = window.matchMedia && window.matchMedia("(max-width: 760px)").matches;
-      if (phone) reveal();
-      else if (stacked()) { if (first) first.scrollIntoView({ block: "start" }); else reveal(); }
-      else if (first) panel.scrollTop = Math.max(0, first.offsetTop - 8);
+      var dr = $("left");
+      dr.scrollTop = 0;
+      var pinned = dr.querySelector(".dhead");
+      if (first) dr.scrollTop = Math.max(0, first.getBoundingClientRect().top - dr.getBoundingClientRect().top - (pinned ? pinned.offsetHeight : 0) - 12);
     };
     if (caseCache[id]) return show(caseCache[id]);
     fetch("cases/" + id + ".json").then(function (r) { return r.json(); }).then(function (runs) {
@@ -230,6 +223,7 @@
   }
 
   function openNumber(id) {
+    openDrawer();
     var n = D.band.numbers.filter(function (x) { return x.id === id; })[0];
     if (!n) return;
     current = { kind: "number", id: id };
@@ -248,6 +242,7 @@
   }
 
   function openSetup(at) {
+    openDrawer();
     var s = D.setup;
     current = { kind: "setup" };
     mark(null);
@@ -269,12 +264,12 @@
       esc(s.tools.allowed.map(function (t) { return TOOL_WORDS[t] || t; }).join(", ")) + "</dd></dl></div>";
     focusHead();
     var q = at === "questions" ? $("questions") : null;
-    if (q && !stacked()) $("setuppanel").scrollTop = Math.max(0, q.offsetTop - 8);
-    else if (q) q.scrollIntoView({ block: "start" });
-    else reveal();
+    $("left").scrollTop = 0;
+    if (q) $("left").scrollTop = Math.max(0, q.getBoundingClientRect().top - $("left").getBoundingClientRect().top - 72);
   }
 
   function openNotes() {
+    openDrawer();
     current = { kind: "notes" };
     mark(null);
     setHash(null);
@@ -295,18 +290,28 @@
     reveal();
   }
 
-  function reveal() {
-    if (stacked()) $("left").scrollIntoView({ block: "start" });
+  function reveal() {}
+
+  // the drawer: panels open over the page, the page stays as it was
+  var lastFocus = null;
+  function openDrawer() {
+    if ($("left").hidden) lastFocus = document.activeElement;
+    $("left").hidden = false;
+    $("scrim").hidden = false;
+    document.body.classList.add("drawer-open");
+  }
+  function closeDrawer() {
+    $("left").hidden = true;
+    $("scrim").hidden = true;
+    document.body.classList.remove("drawer-open");
+    if (lastFocus && document.contains(lastFocus)) lastFocus.focus({ preventScroll: true });
   }
 
   function back() {
-    var wasOpen = current !== null;
     current = null;
     mark(null);
     setHash(null);
-    setupView();
-    focusHead();
-    if (wasOpen && window.matchMedia && window.matchMedia("(max-width: 760px)").matches) document.querySelector(".right").scrollIntoView({ block: "start" });
+    closeDrawer();
   }
 
   var caseFromHash = function () { var k = (location.hash || "").replace("#", "").toUpperCase(); return /^[PS][0-9]{2}$/.test(k) ? k : null; };
@@ -324,6 +329,7 @@
     else if (t.dataset.tab && current && current.kind === "case") openCase(current.id, t.dataset.tab);
   });
   document.addEventListener("keydown", function (e) { if (e.key === "Escape" && current) back(); });
+  document.addEventListener("click", function (e) { if (e.target && e.target.id === "scrim") back(); });
   window.addEventListener("resize", fit);
 
   fetch("data.json").then(function (r) { return r.json(); }).then(function (d) {

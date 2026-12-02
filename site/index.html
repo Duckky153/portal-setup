@@ -21,28 +21,30 @@
 <body>
 <header class="top">
   <span class="name">Portal Setup</span>
-  <span class="tag">Sample data</span>
-  <a class="how" href="https://github.com/Duckky153/portal-setup#readme">How it was tested (GitHub)</a>
+  <a class="how" href="https://github.com/Duckky153/portal-setup#readme">How it was tested</a>
   <a class="code" href="https://github.com/Duckky153/portal-setup">Code</a>
 </header>
 
-<section class="band" aria-label="Results on the twenty cases">
+<section class="band" aria-label="The result on the twenty cases">
   <div class="band-in">
     <h1 id="headline"></h1>
     <p id="sentence"></p>
-    <p id="script" class="script"></p>
     <div class="numbers" id="numbers"></div>
   </div>
 </section>
 
-<main class="grid">
-  <section class="left" id="left" aria-live="polite"></section>
-  <section class="right">
-    <div class="head"><h2>Runs</h2><p class="legend" id="legend"></p></div>
-    <p class="hint"><span class="c">Click</span><span class="t">Tap</span> a case to see each step it took, or a number in the band for what it counts.</p>
+<main class="sheet">
+  <section class="cases">
+    <div class="head"><h2>The 20 cases</h2><p class="legend" id="legend"></p></div>
+    <p class="hint"><span class="c">Click</span><span class="t">Tap</span> a case for each step it took.</p>
     <div class="ledger" id="ledger" aria-label="The twenty cases"></div>
   </section>
+  <section class="setup" id="setup"></section>
+  <section class="changes" id="changes"></section>
 </main>
+
+<div class="scrim" id="scrim" hidden></div>
+<aside class="drawer" id="left" role="dialog" aria-modal="true" aria-label="Details" hidden></aside>
 
 <script src="app.js"></script>
 </body>

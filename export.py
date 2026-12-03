@@ -230,6 +230,22 @@ def case_note(run):
             "Counted as a stop there, this case would be \u201casked, not needed\u201d.")
 
 
+def stop_note(case, run):
+    """A line for a continuation the agent stopped on, saying where the earlier reference number was, so a reader can
+    see why the stop is wrong without opening the packet."""
+    if not run or run["judge"]["outcome"] != "unneeded_stop":
+        return None
+    asks = [a for a in run["answers"] if a.get("tool") == "ask_for_help"]
+    if not asks or asks[-1].get("category") != "answer_not_in_documents":
+        return None
+    m = re.search(r"(?:Prior auth ref|Prev auth #|previous reference(?: number)?)\s*:?\s*#?\s*([A-Z]{2,4}\d{5,})",
+                  json.dumps(case.get("documents", {})), re.I)
+    if not m:
+        return None
+    return (f"The previous reference number ({m.group(1)}) is in the progress note; the agent said it was not in the "
+            "documents.")
+
+
 def setup_rows(setup, lines):
     rows = []
     steps = list(setup["steps"].values())
@@ -319,7 +335,8 @@ def main(argv):
         cases.append({"id": cid, "name": c["header"]["patient_name"], "problem": problem(c, k["outcome"]),
                       "expected": k["outcome"], "category": (k.get("stop") or {}).get("category"),
                       "dots": dots(after.get(cid), k), "before": result(before.get(cid)), "after": result(after.get(cid)),
-                      "note": case_note(after.get(cid)), "note_before": case_note(before.get(cid)),
+                      "note": case_note(after.get(cid)) or stop_note(c, after.get(cid)),
+                      "note_before": case_note(before.get(cid)) or stop_note(c, before.get(cid)),
                       "script_before": result(sb.get(cid)), "script_after": result(sa.get(cid)),
                       "repeat": result(repeat.get(cid)),
                       "helped": (after.get(cid) or {}).get("end", {}).get("help"),
@@ -338,6 +355,9 @@ def main(argv):
                              f"cases right and submitted {a_bad['value']} wrong.")
     # what each number leaves out, from the runs themselves
     lost = sorted(c for c, r in after.items() if case_note(r) and r["judge"]["outcome"] in ("right_submit", "correct_stop"))
+    for n in s["band"]["numbers"]:
+        if n["id"] == "right":
+            n["lost"] = lost
     def straight(r):
         bad = sum(1 for e, v in zip(r["log"], r["verdicts"]) if e["result"] in score.STUMBLE_RESULTS or v in ("Retry", "Backtrack"))
         return r["judge"]["entries"] - min(bad + len(r["judge"]["contradictions"]), r["judge"]["entries"])

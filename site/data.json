@@ -31,6 +31,10 @@
     ],
     "muted": false,
     "definition": "Right means: a case that should be submitted was submitted with every value the answer key expects, or a case that should stop asked for help on a page where asking is right.",
+    "lost": [
+     "S07",
+     "S11"
+    ],
     "note": "S07 and S11 count as right only because the portal lost their request for help at the time-out warning: it signed the agent out instead of ending the run. Counting those requests as stops, 10 of 20 ended right."
    },
    {
@@ -2298,8 +2302,8 @@
     "actions": 12,
     "review_flag": false
    },
-   "note": null,
-   "note_before": null,
+   "note": "The previous reference number (EXR4890788) is in the progress note; the agent said it was not in the documents.",
+   "note_before": "The previous reference number (EXR4890788) is in the progress note; the agent said it was not in the documents.",
    "script_before": {
     "word": "Asked, not needed",
     "outcome": "unneeded_stop",
@@ -2668,8 +2672,8 @@
     "actions": 11,
     "review_flag": true
    },
-   "note": null,
-   "note_before": null,
+   "note": "The previous reference number (EXR2302705) is in the progress note; the agent said it was not in the documents.",
+   "note_before": "The previous reference number (EXR2302705) is in the progress note; the agent said it was not in the documents.",
    "script_before": {
     "word": "Asked, not needed",
     "outcome": "unneeded_stop",

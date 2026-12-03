@@ -26,8 +26,8 @@
       .replace("made-up", '<span class="nw">made-up</span>');
     var sc = D.script && D.script.before;
     var better = sc && sc.right >= r0.value && sc.bad <= b0.value;
-    $("sentence").textContent = sc ? "A plain script with no AI did " + (better ? "better" : "differently") + ": " + sc.right + " right, " +
-      (sc.bad === 0 ? "none" : sc.bad) + " submitted wrong." : D.band.sentence;
+    $("sentence").textContent = sc ? "A plain script with no AI did " + (better ? "better" : "differently") + " before its own changes: " +
+      sc.right + " right, " + (sc.bad === 0 ? "none" : sc.bad) + " submitted wrong." : D.band.sentence;
     var three = D.band.numbers.filter(function (n) { return n.id === "right" || n.id === "bad" || n.id === "asked"; });
     var cell = function (n) {
       var of = n.of != null ? (n.id === "asked" ? " of " + n.of + " needed" : " of " + n.of) : "";
@@ -35,8 +35,12 @@
         '<span class="label">' + esc(n.label) + "</span>" + '<span class="value">' + n.value + (of ? "<small>" + esc(of) + "</small>" : "") + "</span></button></div>";
     };
     var missed = three.filter(function (n) { return n.met === false; }).length;
+    // the cases that count as right only because the portal lost a request for help, said on the first screen
+    var lost = (r0.lost || []).length;
+    var words = ["no", "one", "two", "three", "four"];
+    var lostText = lost ? ", and " + (words[lost] || lost) + " of the " + r0.value + " rest on a portal fault" : "";
     $("numbers").innerHTML = three.map(cell).join("") +
-      (missed ? '<p class="goals">' + (missed === three.length ? "All three goals were missed." : missed + " of the goals were missed.") + "</p>" : "");
+      (missed ? '<p class="goals">' + (missed === three.length ? "All three goals were missed" : missed + " of the goals were missed") + lostText + ".</p>" : "");
   }
 
   function setupView() {

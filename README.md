@@ -17,7 +17,7 @@ Silna's engineering blog says its next step is systems that set up, test and imp
 | Plain script, no AI, before its own changes | 13 | 0 | 5 (all with the right reason) | 13 |
 | Plain script, after its own two changes | 13 | 4 | 5 (all with the right reason) | 13 |
 
-The plain script did better. The changes from practice took the agent from 2 to 12 right and from 10 to 4 submitted wrong, on cases they never saw. All four goals, set in the spec before any run (`SPEC.md` section 10), were missed.
+The plain script, before its own changes, did better (after them it submitted 4 wrong). The changes from practice took the agent from 2 to 12 right and from 10 to 4 submitted wrong, on cases they never saw. All four headline goals set in the spec before any run (`SPEC.md` section 10) were missed: the three on the page, plus clean runs.
 
 Two of the agent's 12 rest on a fault in the test bench. In S07 and S11 the agent asked for help when the time-out warning appeared. The spec says any action at that warning signs you out, and also that asking for help ends the run; the portal followed the first rule, so the agent was signed out, started again and submitted right. Counted the second way, 10 of 20 ended right and 7 were submitted right. The page marks both cases.
 

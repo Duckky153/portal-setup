@@ -28,6 +28,23 @@ class Page(unittest.TestCase):
         cls.data = json.loads(out.read_text())
         cls.cases = {f.stem: json.loads(f.read_text()) for f in (out.parent / "cases").glob("*.json")}
 
+    def test_continuation_stops_say_where_the_reference_was(self):
+        """S03 and S06 stopped saying the previous reference number was not in the documents; their notes say where it was."""
+        by = {c["id"]: c for c in self.data["cases"]}
+        for cid, ref in (("S03", "EXR4890788"), ("S06", "EXR2302705")):
+            self.assertIn(ref, by[cid]["note"])
+            self.assertIn("progress note", by[cid]["note"])
+        noted = [c["id"] for c in self.data["cases"] if c["note"] and "previous reference number" in c["note"]]
+        self.assertEqual(sorted(noted), ["S03", "S06"])
+
+    def test_lost_requests_are_listed_for_the_first_screen(self):
+        right = next(n for n in self.data["band"]["numbers"] if n["id"] == "right")
+        self.assertEqual(right["lost"], ["S07", "S11"])
+        self.assertTrue(set(right["lost"]) <= set(right["cases"]))
+        app = (ROOT / "site" / "app.js").read_text()
+        self.assertIn("rest on a portal fault", app)
+        self.assertIn("before its own changes", app)
+
     @classmethod
     def tearDownClass(cls):
         cls.tmp.cleanup()
